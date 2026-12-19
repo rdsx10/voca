@@ -78,7 +78,9 @@ label.row{color:var(--ink);font-size:15px}
 .star{border:0;background:none;font-size:24px;color:var(--line);cursor:pointer;padding:0 4px}
 .star.on{color:var(--star)}
 .word{font-size:28px;font-weight:800;word-break:break-word}
-.ko{font-size:19px;margin:12px 0 4px;font-weight:600}
+.ko{font-size:19px;margin:12px 0 4px;font-weight:600;line-height:1.6}
+.ab{color:var(--pri);font-weight:800;margin-right:2px}
+.flash .face.kof div{margin:2px 0}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .chip{border:1px solid var(--line);background:var(--bg);border-radius:99px;padding:5px 11px;font-size:14px;cursor:pointer}
 .chip.pos{background:var(--pri2);color:var(--pri);border-color:transparent;cursor:default}
@@ -228,7 +230,7 @@ function grade(id, ok){
 }
 
 /* ---------- 사전 ---------- */
-let LC = {}; try { LC = JSON.parse(localStorage.getItem('voca-cache2')) || {}; } catch(e) {}
+let LC = {}; try { LC = JSON.parse(localStorage.getItem('voca-cache3')) || {}; } catch(e) {}
 async function fetchEn(w){
   const res = await fetch('https://api.dictionaryapi.dev/api/v2/entries/en/' + encodeURIComponent(w));
   if (res.status === 404) return null;
@@ -249,19 +251,47 @@ async function fetchEn(w){
   }
   return { phonetic, audio, pos, syn:syn.slice(0,10), ant:ant.slice(0,10) };
 }
-async function fetchKo(w){
-  const res = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(w)}&langpair=en%7Cko`);
+const POS_AB = {'명사':'n.','동사':'v.','형용사':'adj.','부사':'adv.','대명사':'pron.','전치사':'prep.','접속사':'conj.','감탄사':'int.','한정사':'det.','관사':'art.','수사':'num.','약어':'abbr.'};
+const AB_RE = /(?:^|,\s*)(n|v|adj|adv|pron|prep|conj|int|det|art|num|abbr)\.\s/g;
+const hasAb = k => /^(n|v|adj|adv|pron|prep|conj|int|det|art|num|abbr)\.\s/.test(k||'');
+/* 품사 표시가 붙은 뜻 문자열: "n. 도움, v. 돕다" */
+function koText(w){
+  const k = (w.ko||'').trim(); if (!k || hasAb(k)) return k;
+  return (w.pos||[]).length===1 && POS_AB[w.pos[0]] ? `${POS_AB[w.pos[0]]} ${k}` : k;
+}
+/* 품사별로 줄을 나눠 보여주기 */
+function koHtml(w){
+  const k = koText(w); if (!k) return '';
+  return k.split(/,\s*(?=(?:n|v|adj|adv|pron|prep|conj|int|det|art|num|abbr)\.\s)/)
+    .map(line => { const m = line.match(/^(\S+\.)\s(.*)$/); return m && hasAb(line) ? `<div><b class="ab">${esc(m[1])}</b> ${esc(m[2])}</div>` : `<div>${esc(line)}</div>`; }).join('');
+}
+const posFromKo = k => { const out=[]; for (const m of (k||'').matchAll(AB_RE)){ const name = Object.keys(POS_AB).find(x=>POS_AB[x]===m[1]+'.'); if (name && !out.includes(name)) out.push(name); } return out; };
+
+async function translate(q, w, max){
+  const res = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(q)}&langpair=en%7Cko`);
   if (!res.ok) throw new Error(res.status);
   const d = await res.json(); const out = [];
   const add = t => {
-    t = (t||'').trim().replace(/[.。]$/,'');
-    if (!t || /MYMEMORY|QUERY/i.test(t) || t.length > 25 || /[a-z]/i.test(t)) return;
-    for (const p of t.split(/\s*[,;]\s*/)) if (p && !out.includes(p)) out.push(p);
+    t = (t||'').trim().replace(/["'“”‘’]/g,'').replace(/[.。!]$/,'')
+      .replace(/^(그|그것|이)\s+/,'').replace(/(하)?기\s*위(해|하여)서?$/, (m,h)=> h ? '하다' : '다');
+    if (!t || /MYMEMORY|QUERY/i.test(t) || t.length > 15 || /[a-z]/i.test(t)) return;
+    for (const p of t.split(/\s*[,;/]\s*/)) if (p && !out.includes(p)) out.push(p);
   };
   add(d.responseData?.translatedText);
   for (const m of (d.matches||[]).sort((a,b)=>(b.match||0)-(a.match||0)))
-    if ((m.segment||'').trim().toLowerCase() === w) add(m.translation);
-  return out.slice(0,4).join(', ');
+    if ((m.segment||'').trim().toLowerCase() === q.toLowerCase()) add(m.translation);
+  return out.slice(0, max);
+}
+/* 품사마다 그 품사로 쓰일 때의 뜻을 따로 번역: 명사는 "the ~", 동사는 "to ~" */
+async function fetchKo(w, pos){
+  const ps = (pos||[]).filter(p=>POS_AB[p]).slice(0,3);
+  if (!ps.length) return (await translate(w, w, 3)).join(', ');
+  const qs = ps.map(p => p==='명사' ? `the ${w}` : p==='동사' ? `to ${w}` : w);
+  const rs = await Promise.allSettled(qs.map((q,i) => translate(q, w, i===0 ? 3 : 2)));
+  if (rs.every(r=>r.status==='rejected')) throw new Error('network');
+  const parts = [];
+  ps.forEach((p,i) => { const v = rs[i].status==='fulfilled' ? rs[i].value : []; if (v.length) parts.push(`${POS_AB[p]} ${v.join(', ')}`); });
+  return parts.join(', ');
 }
 /* 유의어·반의어: Datamuse(WordNet)에서 가져와 자주 쓰는 단어 순으로 정렬 */
 async function fetchRel(w, rel){
@@ -275,16 +305,20 @@ const uniq = a => [...new Set(a)];
 async function lookup(word){
   const w = word.trim().toLowerCase(); if (!w) return null;
   if (LC[w]) return LC[w];
-  const [en, ko, sy, an] = await Promise.allSettled([fetchEn(w), fetchKo(w), fetchRel(w,'syn'), fetchRel(w,'ant')]);
-  if (en.status==='rejected' && ko.status==='rejected') throw new Error('network');
-  const E = en.status==='fulfilled' ? en.value : null, K = ko.status==='fulfilled' ? ko.value : '';
+  const relP = Promise.allSettled([fetchRel(w,'syn'), fetchRel(w,'ant')]);
+  let E = null, enFail = false;
+  try { E = await fetchEn(w); } catch(e){ enFail = true; }
+  let K = '', koFail = false;
+  try { K = await fetchKo(w, E?.pos); } catch(e){ koFail = true; }
+  if (enFail && koFail) throw new Error('network');
+  const [sy, an] = await relP;
   const SY = sy.status==='fulfilled' ? sy.value : [], AN = an.status==='fulfilled' ? an.value : [];
   const syn = (SY.length ? SY : (E?.syn||[])).slice(0,6);
   const ant = uniq([...AN, ...(E?.ant||[])]).slice(0,6);
   const r = { word:w, ko:K, phonetic:E?.phonetic||'', audio:E?.audio||'', pos:E?.pos||[], syn, ant, found:!!E };
   if (E || K){
     LC[w] = r; const ks = Object.keys(LC); if (ks.length > 500) delete LC[ks[0]];
-    localStorage.setItem('voca-cache2', JSON.stringify(LC));
+    localStorage.setItem('voca-cache3', JSON.stringify(LC));
   }
   return r;
 }
@@ -369,8 +403,7 @@ function wordInfo(r){
   const chips = (arr, lbl) => arr?.length ? `<div class="lbl">${lbl}</div><div class="chips">${arr.map(s=>`<button class="chip" data-act="searchWord" data-w="${esc(s)}">${esc(s)}</button>`).join('')}</div>` : '';
   return `<div class="row between"><div class="grow"><div class="word">${esc(r.word)}</div><div class="muted">${esc(r.phonetic||'')}</div></div>
     <button class="icon" style="font-size:28px" data-act="speak" data-w="${esc(r.word)}" data-a="${esc(r.audio||'')}">🔊</button></div>
-    <div class="ko">${esc(r.ko || '(뜻을 찾지 못했어요)')}</div>
-    ${r.pos?.length ? `<div class="chips">${r.pos.map(p=>`<span class="chip pos">${esc(p)}</span>`).join('')}</div>` : ''}
+    <div class="ko">${koHtml(r) || '(뜻을 찾지 못했어요)'}</div>
     ${chips(r.syn,'유의어')}${chips(r.ant,'반의어')}`;
 }
 function bookOptions(sel){ return activeBooks().map(b=>`<option value="${b.id}" ${b.id===sel?'selected':''}>${esc(b.name)}</option>`).join(''); }
@@ -417,8 +450,8 @@ function renderWordList(){
 }
 function wordRow(w){
   return `<div class="wrow" data-act="openWord" data-id="${w.id}"><div class="grow">
-    <b>${esc(w.word)}</b> <span class="muted small">${esc((w.pos||[]).join(', '))}</span>
-    <div class="muted ellip">${esc(w.ko||'(뜻 없음)')}</div></div>
+    <b>${esc(w.word)}</b>
+    <div class="muted ellip">${esc(koText(w)||'(뜻 없음)')}</div></div>
     <button class="star ${w.fav?'on':''}" data-act="toggleFav" data-id="${w.id}" aria-label="즐겨찾기">★</button></div>`;
 }
 
@@ -440,8 +473,7 @@ function wordForm(w, isNew){
     <button class="btn" type="submit">뜻 찾기</button>
     ${w.word ? `<button class="icon" type="button" data-act="speak" data-w="${esc(w.word)}" data-a="${esc(w.audio||'')}">🔊</button>` : ''}</form>
   <div id="fStatus" class="muted small" style="margin-top:6px">${isNew ? '단어를 입력하고 뜻 찾기를 누르면 자동으로 채워져요.' : ''}</div>
-  <label>뜻<input id="fKo" value="${esc(w.ko||'')}"></label>
-  <label>품사<input id="fPos" value="${esc((w.pos||[]).join(', '))}"></label>
+  <label>뜻 (품사 표시: n. 명사 · v. 동사 · adj. 형용사 · adv. 부사)<input id="fKo" value="${esc(koText(w))}" placeholder="예: n. 도움, v. 돕다"></label>
   <label>유의어 (쉼표로 구분)<input id="fSyn" value="${esc((w.syn||[]).join(', '))}" autocapitalize="off"></label>
   <label>반의어 (쉼표로 구분)<input id="fAnt" value="${esc((w.ant||[]).join(', '))}" autocapitalize="off"></label>
   <label>단어장<select id="fBook" style="margin-top:4px">${bookOptions(w.bookId || UI.book)}</select></label>
@@ -453,7 +485,7 @@ function wordForm(w, isNew){
 }
 function fillForm(r, onlyEmpty){
   const set = (id, v) => { const el = $(id); if (el && (!onlyEmpty || !el.value.trim())) el.value = v; };
-  set('#fKo', r.ko||''); set('#fPos', (r.pos||[]).join(', ')); set('#fSyn', (r.syn||[]).join(', ')); set('#fAnt', (r.ant||[]).join(', '));
+  set('#fKo', r.ko||''); set('#fSyn', (r.syn||[]).join(', ')); set('#fAnt', (r.ant||[]).join(', '));
   F.phonetic = r.phonetic; F.audio = r.audio; F.looked = $('#fWord').value.trim().toLowerCase();
 }
 async function formLookup(){
@@ -470,7 +502,8 @@ async function saveWord(){
   if (!word) return toast('단어를 입력해 주세요');
   if (F.isNew && F.looked !== word && !$('#fKo').value.trim()){ await formLookup(); if (!F) return; }
   const bookId = $('#fBook').value;
-  const data = { word, ko:$('#fKo').value.trim(), pos:list($('#fPos').value), syn:list($('#fSyn').value), ant:list($('#fAnt').value), fav:$('#fFav').checked, bookId };
+  const koV = $('#fKo').value.trim();
+  const data = { word, ko:koV, pos:hasAb(koV) ? posFromKo(koV) : (F.isNew ? [] : (S.words[F.id].pos||[])), syn:list($('#fSyn').value), ant:list($('#fAnt').value), fav:$('#fFav').checked, bookId };
   if (F.isNew){
     if (wordsOf(bookId).some(w=>w.word===word)) return toast('이미 이 단어장에 있는 단어예요');
     newWord(bookId, { ...data, phonetic:F.phonetic, audio:F.audio });
@@ -582,10 +615,9 @@ function viewSession(){
   const top = `<div class="row"><button class="icon" data-act="quitStudy">✕</button><div class="bar grow"><i style="width:${st.i/total*100}%"></i></div>
     <span class="muted small">${st.i+1}/${total}</span></div>`;
   const spk = `<button class="icon" style="font-size:26px" data-act="speak" data-w="${esc(w.word)}" data-a="${esc(w.audio||'')}">🔊</button>`;
-  const posTxt = (w.pos||[]).length ? `<div class="muted small">${esc(w.pos.join(', '))}</div>` : '';
   if (st.mode==='flash'){
     const enSide = `<div class="face">${esc(w.word)}</div><div class="muted">${esc(w.phonetic||'')}</div>`;
-    const koSide = `<div class="face kof">${esc(w.ko||'(뜻 없음)')}</div>${posTxt}`;
+    const koSide = `<div class="face kof">${koHtml(w)||'(뜻 없음)'}</div>`;
     const front = st.d==='en' ? enSide : koSide, back = st.d==='en' ? koSide : enSide;
     const extra = st.flipped && w.syn?.length ? `<div class="muted small">유의어: ${esc(w.syn.slice(0,4).join(', '))}</div>` : '';
     return `${top}<section class="card flash" data-act="flip" id="flashCard">${front}${st.d==='en'||st.flipped ? spk.replace('class="icon"','class="icon spk"') : ''}
@@ -594,18 +626,18 @@ function viewSession(){
         : '<p class="muted small center">뒤집은 뒤 왼쪽/오른쪽으로 밀어도 돼요</p>'}`;
   }
   if (st.mode==='mc'){
-    const q = st.d==='en' ? `<div class="face">${esc(w.word)}</div>${spk}` : `<div class="face kof">${esc(w.ko)}</div>${posTxt}`;
+    const q = st.d==='en' ? `<div class="face">${esc(w.word)}</div>${spk}` : `<div class="face kof">${koHtml(w)}</div>`;
     const opts = st.opts.map(id=>{
       const o = S.words[id]; let cls = '';
       if (st.ans){ if (id===w.id) cls='right'; else if (id===st.ans.pick) cls='wrong'; }
-      return `<button class="opt ${cls}" data-act="mcPick" data-id="${id}" ${st.ans?'disabled':''}>${esc(st.d==='en' ? o.ko : o.word)}</button>`;
+      return `<button class="opt ${cls}" data-act="mcPick" data-id="${id}" ${st.ans?'disabled':''}>${esc(st.d==='en' ? koText(o) : o.word)}</button>`;
     }).join('');
     return `${top}<section class="card flash" style="min-height:180px">${q}</section>${opts}
       ${st.ans ? `<div class="row between"><span class="res ${st.ans.ok?'ok':'ng'}">${st.ans.ok?'정답!':'오답'}</span>${st.d==='ko'?spk:''}<button class="btn primary" data-act="nextQ">다음 →</button></div>` : ''}`;
   }
   // 스펠링
   const hint = st.hint ? `<div class="muted" style="letter-spacing:4px;font-size:20px">${esc(w.word[0] + w.word.slice(1).replace(/[a-z]/gi,'_'))}</div>` : '';
-  return `${top}<section class="card flash" style="min-height:200px"><div class="face kof">${esc(w.ko)}</div>${posTxt}${hint}</section>
+  return `${top}<section class="card flash" style="min-height:200px"><div class="face kof">${koHtml(w)}</div>${hint}</section>
     <form data-form="spell"><input id="spellIn" class="spellIn" placeholder="영어로 입력" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="done"
       value="${esc(st.ans?.val||'')}" ${st.ans?'readonly':''}></form>
     ${st.ans ? `<div class="card center"><div class="res ${st.ans.ok?'ok':'ng'}">${st.ans.ok?'정답!':'오답'}</div>
