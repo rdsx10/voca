@@ -228,7 +228,7 @@ function grade(id, ok){
 }
 
 /* ---------- 사전 ---------- */
-let LC = {}; try { LC = JSON.parse(localStorage.getItem('voca-cache')) || {}; } catch(e) {}
+let LC = {}; try { LC = JSON.parse(localStorage.getItem('voca-cache2')) || {}; } catch(e) {}
 async function fetchEn(w){
   const res = await fetch('https://api.dictionaryapi.dev/api/v2/entries/en/' + encodeURIComponent(w));
   if (res.status === 404) return null;
@@ -263,16 +263,28 @@ async function fetchKo(w){
     if ((m.segment||'').trim().toLowerCase() === w) add(m.translation);
   return out.slice(0,4).join(', ');
 }
+/* 유의어·반의어: Datamuse(WordNet)에서 가져와 자주 쓰는 단어 순으로 정렬 */
+async function fetchRel(w, rel){
+  const res = await fetch(`https://api.datamuse.com/words?rel_${rel}=${encodeURIComponent(w)}&md=f&max=40`);
+  if (!res.ok) throw new Error(res.status);
+  const data = await res.json();
+  return data.map(x => ({ w:x.word, f:parseFloat((x.tags||[]).find(t=>t.startsWith('f:'))?.slice(2)) || 0 }))
+    .filter(x => x.w !== w && x.f >= 0.5).sort((a,b) => b.f - a.f).map(x => x.w);
+}
+const uniq = a => [...new Set(a)];
 async function lookup(word){
   const w = word.trim().toLowerCase(); if (!w) return null;
   if (LC[w]) return LC[w];
-  const [en, ko] = await Promise.allSettled([fetchEn(w), fetchKo(w)]);
+  const [en, ko, sy, an] = await Promise.allSettled([fetchEn(w), fetchKo(w), fetchRel(w,'syn'), fetchRel(w,'ant')]);
   if (en.status==='rejected' && ko.status==='rejected') throw new Error('network');
   const E = en.status==='fulfilled' ? en.value : null, K = ko.status==='fulfilled' ? ko.value : '';
-  const r = { word:w, ko:K, phonetic:E?.phonetic||'', audio:E?.audio||'', pos:E?.pos||[], syn:E?.syn||[], ant:E?.ant||[], found:!!E };
+  const SY = sy.status==='fulfilled' ? sy.value : [], AN = an.status==='fulfilled' ? an.value : [];
+  const syn = (SY.length ? SY : (E?.syn||[])).slice(0,6);
+  const ant = uniq([...AN, ...(E?.ant||[])]).slice(0,6);
+  const r = { word:w, ko:K, phonetic:E?.phonetic||'', audio:E?.audio||'', pos:E?.pos||[], syn, ant, found:!!E };
   if (E || K){
     LC[w] = r; const ks = Object.keys(LC); if (ks.length > 500) delete LC[ks[0]];
-    localStorage.setItem('voca-cache', JSON.stringify(LC));
+    localStorage.setItem('voca-cache2', JSON.stringify(LC));
   }
   return r;
 }
@@ -622,7 +634,7 @@ function viewSettings(){
   <label class="row between">틀린 단어 자동 즐겨찾기<input id="setAutoFav" type="checkbox" ${S.settings.autoFav?'checked':''}></label>
   <div class="lbl">데이터</div>
   <div class="row"><button class="btn grow" data-act="exportData">백업 내보내기</button><button class="btn grow" data-act="importData">백업 가져오기</button></div>
-  <p class="muted small">사전: Free Dictionary API · 한국어 뜻: MyMemory 번역</p>
+  <p class="muted small">사전: Free Dictionary API · 유의어/반의어: Datamuse · 한국어 뜻: MyMemory 번역</p>
   <button class="btn full" data-act="closeModal">닫기</button>`;
 }
 
