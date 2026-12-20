@@ -80,6 +80,9 @@ label.row{color:var(--ink);font-size:15px}
 .word{font-size:28px;font-weight:800;word-break:break-word}
 .ko{font-size:19px;margin:12px 0 4px;font-weight:600;line-height:1.6}
 .ab{color:var(--pri);font-weight:800;margin-right:2px}
+.idi{margin:6px 0 0;font-size:15px}
+.idi b{font-weight:700;margin-right:6px}
+details summary{cursor:pointer}
 .flash .face.kof div{margin:2px 0}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .chip{border:1px solid var(--line);background:var(--bg);border-radius:99px;padding:5px 11px;font-size:14px;cursor:pointer}
@@ -230,7 +233,7 @@ function grade(id, ok){
 }
 
 /* ---------- 사전 ---------- */
-let LC = {}; try { LC = JSON.parse(localStorage.getItem('voca-cache4')) || {}; } catch(e) {}
+let LC = {}; try { LC = JSON.parse(localStorage.getItem('voca-cache5')) || {}; } catch(e) {}
 async function fetchEn(w){
   const res = await fetch('https://api.dictionaryapi.dev/api/v2/entries/en/' + encodeURIComponent(w));
   if (res.status === 404) return null;
@@ -293,7 +296,7 @@ async function fetchRel(w, rel){
 const uniq = a => [...new Set(a)];
 
 /* ---- 영어 위키낱말사전(Wiktionary)의 번역표에서 품사별 한국어 뜻 가져오기 ---- */
-const WK_POS = {Noun:'명사',Verb:'동사',Adjective:'형용사',Adverb:'부사',Pronoun:'대명사',Preposition:'전치사',Conjunction:'접속사',Interjection:'감탄사',Determiner:'한정사',Article:'관사',Numeral:'수사'};
+const WK_POS = {Noun:'명사',Verb:'동사',Adjective:'형용사',Adverb:'부사',Pronoun:'대명사',Preposition:'전치사',Conjunction:'접속사'};
 async function wikiText(page){
   const res = await fetch(`https://en.wiktionary.org/w/api.php?action=parse&page=${encodeURIComponent(page)}&prop=wikitext&format=json&formatversion=2&redirects=1&origin=*`);
   if (!res.ok) throw new Error(res.status);
@@ -322,7 +325,7 @@ function parseTrans(text, map, subs){
     if (h){
       const name = h[2].trim();
       if (WK_POS[name]) pos = WK_POS[name];
-      else if (/^(Etymology|Pronunciation|Proper noun)/.test(name)) pos = null;
+      else if (/^(Etymology|Pronunciation|Proper noun|Interjection|Determiner|Article|Numeral|Particle|Prefix|Suffix|Phrase)/.test(name)) pos = null;
       continue;
     }
     const sub = line.match(/\{\{see translation subpage(?:\|([^|}]+))?/);
@@ -344,9 +347,9 @@ async function fetchWiki(w){
   const parts = [...map].filter(([p,a]) => a.length).map(([p,a]) => `${POS_AB[p]} ${a.slice(0,8).join(', ')}`);
   return { pos, ko: parts.join(', ') };
 }
-async function lookup(word){
+async function lookupFree(word){
   const w = word.trim().toLowerCase(); if (!w) return null;
-  if (LC[w]) return LC[w];
+  if (LC[w] && !aiKey()) return LC[w];
   const relP = Promise.allSettled([fetchRel(w,'syn'), fetchRel(w,'ant')]);
   const [en, wk] = await Promise.allSettled([fetchEn(w), fetchWiki(w)]);
   const E = en.status==='fulfilled' ? en.value : null, W = wk.status==='fulfilled' ? wk.value : null;
@@ -360,10 +363,114 @@ async function lookup(word){
   const r = { word:w, ko:K, phonetic:E?.phonetic||'', audio:E?.audio||'', pos:(W?.pos?.length ? W.pos : E?.pos)||[], syn, ant, found:!!(E || W?.ko) };
   if (E || K){
     LC[w] = r; const ks = Object.keys(LC); if (ks.length > 500) delete LC[ks[0]];
-    localStorage.setItem('voca-cache4', JSON.stringify(LC));
+    localStorage.setItem('voca-cache5', JSON.stringify(LC));
   }
   return r;
 }
+/* ---- AI 사전 (Gemini): 내신·수능 기준 품사별 뜻 ---- */
+const AI_POS = {n:'명사',pron:'대명사',v:'동사',adj:'형용사',adv:'부사',prep:'전치사',conj:'접속사'};
+const aiKey = () => (S.settings.geminiKey||'').trim();
+const aiModel = () => (S.settings.geminiModel||'').trim() || 'gemini-flash-latest';
+const sleep = ms => new Promise(ok=>setTimeout(ok, ms));
+function aiPrompt(words){
+  return `너는 한국 고등학생이 내신과 수능(모의고사)을 준비할 때 쓰는 영한사전이야.
+아래 JSON 배열의 각 영어 표제어를 사전 항목으로 만들어, 같은 순서의 JSON 배열로만 답해. 다른 글은 쓰지 마.
+
+각 항목 형식:
+{"word":"표제어 그대로","senses":[{"pos":"n","ko":["뜻1","뜻2"]}],"idioms":[{"phrase":"영어 숙어","ko":"뜻"}],"phrase_ko":[],"syn":[],"ant":[]}
+
+규칙:
+1. pos는 n(명사), pron(대명사), v(동사), adj(형용사), adv(부사), prep(전치사), conj(접속사) 중에서만 써. 감탄사 등 다른 품사는 넣지 마.
+2. 품사는 그 단어가 실제로 그 품사로 쓰일 때만, 중요한 순서대로 넣고 같은 품사는 한 번만 써.
+3. ko에는 한국 영어사전과 수능 단어장에 실리는 뜻을 자주 쓰이는 순서로 빠짐없이 넣어(품사마다 최대 6개). 시험에 자주 나오는 뜻은 반드시 포함해.
+4. 뜻은 사전 표제어 형태로 써: 동사·형용사는 '처리하다', '중요한'처럼, 명사는 '과정'처럼. 조사(은/는/을/를)나 '~하기', '~하는 것' 같은 형태는 쓰지 마.
+5. idioms에는 이 단어가 들어간 숙어 중 내신·수능에 자주 나오는 것을 최대 3개 넣어. 없으면 [].
+6. 표제어 자체가 숙어나 구(띄어쓰기 포함)이면 senses와 idioms는 []로 두고, phrase_ko에 뜻을 넣어.
+7. syn, ant에는 수능 수준에서 자주 쓰는 유의어·반의어 영어 단어를 최대 4개씩 넣어. 없으면 [].
+8. 영어 단어가 아니거나 철자가 틀렸으면 senses와 phrase_ko를 []로 둬.
+
+표제어: ${JSON.stringify(words)}`;
+}
+async function aiCall(words, retry = true){
+  const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(aiModel())}:generateContent`, {
+    method:'POST', headers:{ 'Content-Type':'application/json', 'x-goog-api-key':aiKey() },
+    body: JSON.stringify({ contents:[{ role:'user', parts:[{ text:aiPrompt(words) }] }], generationConfig:{ temperature:0.2, responseMimeType:'application/json' } })
+  });
+  if (res.status === 429 && retry){ toast('AI 사용량이 많아 잠시 기다리는 중…'); await sleep(20000); return aiCall(words, false); }
+  if (!res.ok){ let m = ''; try { m = (await res.json()).error?.message || ''; } catch(e){} const err = new Error(m || ('HTTP ' + res.status)); err.status = res.status; throw err; }
+  const d = await res.json();
+  const txt = (d.candidates?.[0]?.content?.parts || []).map(p=>p.text||'').join('').trim().replace(/^```(?:json)?\s*/,'').replace(/\s*```$/,'');
+  const arr = JSON.parse(txt);
+  return Array.isArray(arr) ? arr : (arr.items || [arr]);
+}
+function aiErrMsg(e){
+  const st = e.status;
+  return st===400 || st===403 ? 'AI 키가 올바르지 않거나 사용할 수 없어요. 설정에서 키를 확인해 주세요'
+    : st===404 ? 'AI 모델을 찾지 못했어요. 설정의 모델 이름을 확인해 주세요'
+    : st===429 ? 'AI 무료 사용 한도를 넘었어요. 잠시 후 다시 시도해 주세요'
+    : 'AI 사전 연결 실패: ' + (e.message || '네트워크 오류');
+}
+function aiToEntry(a){
+  const clean = t => String(t||'').trim().replace(/[.。]$/,'');
+  const groups = new Map();
+  for (const sn of a?.senses || []){
+    const p = String(sn.pos||'').toLowerCase().replace(/\.$/,'');
+    if (!AI_POS[p]) continue;
+    const arr = groups.get(p) || [];
+    for (const k of sn.ko || []){ const c = clean(k); if (c && !arr.includes(c)) arr.push(c); }
+    groups.set(p, arr);
+  }
+  const parts = [...groups].filter(([,a]) => a.length).map(([p,a]) => `${p}. ${a.slice(0,8).join(', ')}`);
+  const ko = parts.length ? parts.join(', ') : (a?.phrase_ko || []).map(clean).filter(Boolean).join(', ');
+  return { ko, pos:[...groups.keys()].map(p=>AI_POS[p]),
+    idioms:(a?.idioms || []).filter(i=>i && i.phrase && i.ko).slice(0,4).map(i=>({ p:String(i.phrase).trim(), m:clean(i.ko) })),
+    syn:(a?.syn || []).map(String).slice(0,5), ant:(a?.ant || []).map(String).slice(0,5) };
+}
+function cachePut(w, r){
+  LC[w] = r; const ks = Object.keys(LC); if (ks.length > 800) delete LC[ks[0]];
+  try { localStorage.setItem('voca-cache5', JSON.stringify(LC)); } catch(e){}
+}
+async function aiLookup(chunk){
+  const [ai, ens] = await Promise.all([aiCall(chunk), Promise.all(chunk.map(w => w.includes(' ') ? null : fetchEn(w).catch(()=>null)))]);
+  return chunk.map((w, i) => {
+    const a = ai.find(x => String(x?.word||'').trim().toLowerCase() === w) || ai[i];
+    const e = aiToEntry(a), E = ens[i];
+    const r = { word:w, ko:e.ko, pos:e.pos, idioms:e.idioms, syn:e.syn, ant:e.ant, phonetic:E?.phonetic||'', audio:E?.audio||'', found:!!e.ko, ai:true };
+    if (r.ko) cachePut(w, r);
+    return r;
+  });
+}
+async function lookup(word){
+  const w = word.trim().toLowerCase().replace(/\s+/g,' '); if (!w) return null;
+  if (aiKey()){
+    if (LC[w]?.ai) return LC[w];
+    try { return (await aiLookup([w]))[0]; }
+    catch(e){ toast(aiErrMsg(e)); return lookupFree(w); }
+  }
+  return lookupFree(w);
+}
+/* 여러 단어 한꺼번에: AI는 15개씩 묶어서 요청 */
+async function lookupBatch(words, onProg){
+  const res = new Map(), todo = [];
+  for (const w of words){ if (aiKey() ? LC[w]?.ai : LC[w]) res.set(w, LC[w]); else todo.push(w); }
+  let done = words.length - todo.length; onProg(done);
+  if (aiKey()){
+    for (let i = 0; i < todo.length; i += 15){
+      if (Bulk.stop) break;
+      const ch = todo.slice(i, i + 15);
+      try { (await aiLookup(ch)).forEach(r => res.set(r.word, r)); }
+      catch(e){ toast(aiErrMsg(e)); for (const w of ch){ try { res.set(w, await lookupFree(w)); } catch(_){} } }
+      done += ch.length; onProg(done);
+    }
+  } else {
+    for (const w of todo){ if (Bulk.stop) break; try { res.set(w, await lookupFree(w)); } catch(e){} done++; onProg(done); await sleep(250); }
+  }
+  return res;
+}
+function idiomHtml(w){ return (w.idioms||[]).map(i=>`<div class="idi"><b>${esc(i.p)}</b> ${esc(i.m)}</div>`).join(''); }
+const idiomsToText = a => (a||[]).map(i=>`${i.p} = ${i.m}`).join('\n');
+const textToIdioms = t => String(t||'').split('\n').map(l=>{ const m = l.match(/^(.+?)\s*[=:]\s*(.+)$/); return m ? { p:m[1].trim(), m:m[2].trim() } : null; }).filter(Boolean);
+
 function speak(w, a){
   if (a){ const au = new Audio(a.startsWith('//') ? 'https:'+a : a); au.play().catch(()=>tts(w)); }
   else tts(w);
@@ -374,8 +481,8 @@ function tts(w){
 }
 function newWord(bookId, r){
   const id = uid();
-  S.words[id] = touch({ id, bookId, word:r.word.trim().toLowerCase(), ko:r.ko||'', phonetic:r.phonetic||'', audio:r.audio||'',
-    pos:r.pos||[], syn:r.syn||[], ant:r.ant||[], fav:!!r.fav, createdAt:Date.now(), srs:{iv:0,ef:2.5,due:0,reps:0,lapses:0}, stat:{c:0,w:0} });
+  S.words[id] = touch({ id, bookId, word:r.word.trim().toLowerCase().replace(/\s+/g,' '), ko:r.ko||'', phonetic:r.phonetic||'', audio:r.audio||'',
+    pos:r.pos||[], idioms:r.idioms||[], syn:r.syn||[], ant:r.ant||[], fav:!!r.fav, createdAt:Date.now(), srs:{iv:0,ef:2.5,due:0,reps:0,lapses:0}, stat:{c:0,w:0} });
   return id;
 }
 
@@ -445,7 +552,7 @@ function wordInfo(r){
   const chips = (arr, lbl) => arr?.length ? `<div class="lbl">${lbl}</div><div class="chips">${arr.map(s=>`<button class="chip" data-act="searchWord" data-w="${esc(s)}">${esc(s)}</button>`).join('')}</div>` : '';
   return `<div class="row between"><div class="grow"><div class="word">${esc(r.word)}</div><div class="muted">${esc(r.phonetic||'')}</div></div>
     <button class="icon" style="font-size:28px" data-act="speak" data-w="${esc(r.word)}" data-a="${esc(r.audio||'')}">🔊</button></div>
-    <div class="ko">${koHtml(r) || '(뜻을 찾지 못했어요)'}</div>
+    <div class="ko">${koHtml(r) || '(뜻을 찾지 못했어요)'}</div>${idiomHtml(r)}
     ${chips(r.syn,'유의어')}${chips(r.ant,'반의어')}`;
 }
 function bookOptions(sel){ return activeBooks().map(b=>`<option value="${b.id}" ${b.id===sel?'selected':''}>${esc(b.name)}</option>`).join(''); }
@@ -453,9 +560,10 @@ function resultCard(r){
   if (!r.found && !r.ko) return `<div class="card center muted">'${esc(r.word)}'을(를) 사전에서 찾지 못했어요.<br>철자를 확인해 주세요.</div>`;
   const ex = activeWords().filter(w=>w.word===r.word);
   return `<section class="card">${wordInfo(r)}
-    ${ex.length ? `<p class="muted small">이미 추가됨: ${ex.map(w=>esc(bookName(w.bookId))).join(', ')}</p>` : ''}
+    ${ex.length ? `<p class="muted small">이미 추가됨: ${ex.map(w=>esc(bookName(w.bookId))).join(', ')} · <a href="#" data-act="openWord" data-id="${ex[0].id}">저장된 뜻 고치기</a></p>` : ''}
     <div class="row" style="margin-top:14px"><select id="addBook" class="grow">${bookOptions(UI.lastBook)}</select>
-    <button class="btn primary" data-act="addFromSearch">추가</button></div></section>`;
+    <button class="btn" data-act="editFromSearch">✏️ 고쳐서 추가</button><button class="btn primary" data-act="addFromSearch">추가</button></div>
+    ${r.ai ? '' : `<p class="muted small">${aiKey() ? '' : '⚙️ 설정에서 AI 사전을 연결하면 더 정확한 뜻이 나와요.'}</p>`}</section>`;
 }
 async function doSearch(w){
   w = (w||'').trim().toLowerCase(); if (!w) return;
@@ -512,10 +620,12 @@ function closeModal(){ $('#modal').classList.remove('open'); F = null; Bulk.stop
 function wordForm(w, isNew){
   return `<h3>${isNew ? '단어 추가' : '단어 수정'}</h3>
   <form class="row" data-form="lookupWord"><input id="fWord" placeholder="영어 단어 입력" value="${esc(w.word||'')}" autocapitalize="off" autocomplete="off" spellcheck="false" enterkeyhint="search">
-    <button class="btn" type="submit">뜻 찾기</button>
+    <button class="btn" type="submit">${isNew ? '뜻 찾기' : '다시 찾기'}</button>
     ${w.word ? `<button class="icon" type="button" data-act="speak" data-w="${esc(w.word)}" data-a="${esc(w.audio||'')}">🔊</button>` : ''}</form>
-  <div id="fStatus" class="muted small" style="margin-top:6px">${isNew ? '단어를 입력하고 뜻 찾기를 누르면 자동으로 채워져요.' : ''}</div>
-  <label>뜻 (품사 표시: n. 명사 · v. 동사 · adj. 형용사 · adv. 부사)<input id="fKo" value="${esc(koText(w))}" placeholder="예: n. 도움, v. 돕다"></label>
+  <div id="fStatus" class="muted small" style="margin-top:6px">${isNew ? '단어나 숙어를 입력하고 뜻 찾기를 누르면 자동으로 채워져요.' : '틀린 뜻은 아래에서 직접 고치고 저장하면 돼요.'}</div>
+  <label>뜻<textarea id="fKo" rows="3" placeholder="예: n. 과정, 절차, v. 처리하다">${esc(koText(w))}</textarea></label>
+  <div class="muted small" style="margin-top:4px">품사 약어: n. 명사 · pron. 대명사 · v. 동사 · adj. 형용사 · adv. 부사 · prep. 전치사 · conj. 접속사 (숙어는 약어 없이)</div>
+  <label>숙어 (한 줄에 하나, "숙어 = 뜻")<textarea id="fIdi" rows="3" placeholder="in the process of = ~하는 중에" autocapitalize="off">${esc(idiomsToText(w.idioms))}</textarea></label>
   <label>유의어 (쉼표로 구분)<input id="fSyn" value="${esc((w.syn||[]).join(', '))}" autocapitalize="off"></label>
   <label>반의어 (쉼표로 구분)<input id="fAnt" value="${esc((w.ant||[]).join(', '))}" autocapitalize="off"></label>
   <label>단어장<select id="fBook" style="margin-top:4px">${bookOptions(w.bookId || UI.book)}</select></label>
@@ -527,12 +637,12 @@ function wordForm(w, isNew){
 }
 function fillForm(r, onlyEmpty){
   const set = (id, v) => { const el = $(id); if (el && (!onlyEmpty || !el.value.trim())) el.value = v; };
-  set('#fKo', r.ko||''); set('#fSyn', (r.syn||[]).join(', ')); set('#fAnt', (r.ant||[]).join(', '));
+  set('#fKo', r.ko||''); set('#fIdi', idiomsToText(r.idioms)); set('#fSyn', (r.syn||[]).join(', ')); set('#fAnt', (r.ant||[]).join(', '));
   F.phonetic = r.phonetic; F.audio = r.audio; F.looked = $('#fWord').value.trim().toLowerCase();
 }
 async function formLookup(){
-  const w = $('#fWord').value.trim().toLowerCase(); if (!w) return;
-  $('#fStatus').textContent = '찾는 중…';
+  const w = $('#fWord').value.trim().toLowerCase().replace(/\s+/g,' '); if (!w) return;
+  $('#fStatus').textContent = aiKey() ? 'AI 사전에서 찾는 중…' : '찾는 중…';
   try {
     const r = await lookup(w); if (!F) return;
     fillForm(r, false);
@@ -540,12 +650,12 @@ async function formLookup(){
   } catch(e){ if (F) $('#fStatus').textContent = '인터넷 연결이 없어 자동 입력을 못 했어요. 직접 입력해 주세요.'; }
 }
 async function saveWord(){
-  const word = $('#fWord').value.trim().toLowerCase();
+  const word = $('#fWord').value.trim().toLowerCase().replace(/\s+/g,' ');
   if (!word) return toast('단어를 입력해 주세요');
   if (F.isNew && F.looked !== word && !$('#fKo').value.trim()){ await formLookup(); if (!F) return; }
   const bookId = $('#fBook').value;
   const koV = $('#fKo').value.trim();
-  const data = { word, ko:koV, pos:hasAb(koV) ? posFromKo(koV) : (F.isNew ? [] : (S.words[F.id].pos||[])), syn:list($('#fSyn').value), ant:list($('#fAnt').value), fav:$('#fFav').checked, bookId };
+  const data = { word, ko:koV, pos:hasAb(koV) ? posFromKo(koV) : (F.isNew ? [] : (S.words[F.id].pos||[])), idioms:textToIdioms($('#fIdi').value), syn:list($('#fSyn').value), ant:list($('#fAnt').value), fav:$('#fFav').checked, bookId };
   if (F.isNew){
     if (wordsOf(bookId).some(w=>w.word===word)) return toast('이미 이 단어장에 있는 단어예요');
     newWord(bookId, { ...data, phonetic:F.phonetic, audio:F.audio });
@@ -575,20 +685,14 @@ function bulkForm(){
 }
 async function bulkGo(){
   const bookId = $('#bBook').value;
-  const items = [...new Set($('#bText').value.split(/[\n,]+/).map(x=>x.trim().toLowerCase()).filter(x=>/^[a-z][a-z' -]*$/.test(x)))];
+  const items = [...new Set($('#bText').value.split(/[\n,]+/).map(x=>x.trim().toLowerCase().replace(/\s+/g,' ')).filter(x=>/^[a-z][a-z'~. -]*$/.test(x)))];
   if (!items.length) return toast('영어 단어를 입력해 주세요');
   Bulk.stop = false; $('#bGo').disabled = true;
   let added = 0, skipped = 0; const noMean = [];
-  for (let i=0; i<items.length; i++){
-    if (Bulk.stop) break;
-    const w = items[i]; $('#bStatus').textContent = `${i+1} / ${items.length} 처리 중… (${w})`;
-    if (wordsOf(bookId).some(x=>x.word===w)){ skipped++; continue; }
-    let r = { word:w };
-    try { r = await lookup(w) || r; } catch(e){}
-    newWord(bookId, r); added++; if (!r.ko) noMean.push(w);
-    if (i % 5 === 4) save();
-    if (!LC[w]) await new Promise(ok=>setTimeout(ok, 300));
-  }
+  const fresh = items.filter(w => { if (wordsOf(bookId).some(x=>x.word===w)){ skipped++; return false; } return true; });
+  const found = await lookupBatch(fresh, n => { if ($('#bStatus')) $('#bStatus').textContent = `${n} / ${fresh.length} 뜻 찾는 중…`; });
+  if (Bulk.stop) return;
+  for (const w of fresh){ const r = found.get(w) || { word:w }; newWord(bookId, r); added++; if (!r.ko) noMean.push(w); }
   save(); UI.lastBook = bookId;
   if (Bulk.stop) return;
   $('#bGo').disabled = false; $('#bText').value = '';
@@ -655,11 +759,11 @@ function viewSession(){
   }
   const w = S.words[st.queue[st.i]], total = st.queue.length;
   const top = `<div class="row"><button class="icon" data-act="quitStudy">✕</button><div class="bar grow"><i style="width:${st.i/total*100}%"></i></div>
-    <span class="muted small">${st.i+1}/${total}</span></div>`;
+    <span class="muted small">${st.i+1}/${total}</span><button class="icon" style="font-size:18px" data-act="openWord" data-id="${w.id}" aria-label="뜻 고치기">✏️</button></div>`;
   const spk = `<button class="icon" style="font-size:26px" data-act="speak" data-w="${esc(w.word)}" data-a="${esc(w.audio||'')}">🔊</button>`;
   if (st.mode==='flash'){
     const enSide = `<div class="face">${esc(w.word)}</div><div class="muted">${esc(w.phonetic||'')}</div>`;
-    const koSide = `<div class="face kof">${koHtml(w)||'(뜻 없음)'}</div>`;
+    const koSide = `<div class="face kof">${koHtml(w)||'(뜻 없음)'}</div>${st.flipped || st.d==='ko' ? `<div class="small">${idiomHtml(w)}</div>` : ''}`;
     const front = st.d==='en' ? enSide : koSide, back = st.d==='en' ? koSide : enSide;
     const extra = st.flipped && w.syn?.length ? `<div class="muted small">유의어: ${esc(w.syn.slice(0,4).join(', '))}</div>` : '';
     return `${top}<section class="card flash" data-act="flip" id="flashCard">${front}${st.d==='en'||st.flipped ? spk.replace('class="icon"','class="icon spk"') : ''}
@@ -703,12 +807,18 @@ function viewSettings(){
   ${!FIREBASE_CONFIG ? '<p class="muted small">아직 Firebase 설정값이 없어서 이 기기에만 저장되고 있어요.</p>'
     : u ? `<p>${esc(u.email||u.displayName||'로그인됨')}<br><span class="muted small">${syncText()}</span></p><button class="btn" data-act="logout">로그아웃</button>`
     : '<p class="muted small">같은 구글 계정으로 로그인하면 폰과 태블릿이 자동으로 동기화돼요.</p><button class="btn primary full" data-act="login">구글로 로그인</button>'}
+  <div class="lbl">AI 사전 (Gemini)</div>
+  <p class="muted small">API 키를 넣으면 내신·수능 기준으로 품사별 뜻과 숙어를 정리해요. 키는 내 계정 데이터에만 저장돼요.</p>
+  <input id="setKey" type="password" placeholder="Gemini API 키 붙여넣기" value="${esc(aiKey())}" autocomplete="off" autocapitalize="off" spellcheck="false">
+  <div class="row" style="margin-top:8px"><button class="btn grow" data-act="testAI">연결 테스트</button></div>
+  <div id="aiStatus" class="muted small" style="margin-top:6px">${aiKey() ? '키가 저장되어 있어요.' : '키가 없으면 무료 사전을 써요 (정확도 낮음).'}</div>
+  <details style="margin-top:8px"><summary class="muted small">고급: 모델 이름</summary><input id="setModel" placeholder="gemini-flash-latest" value="${esc(S.settings.geminiModel||'')}" autocapitalize="off" spellcheck="false" style="margin-top:6px"></details>
   <div class="lbl">학습</div>
   <label class="row between">하루 목표 단어 수<input id="setGoal" type="number" min="5" max="500" inputmode="numeric" value="${S.settings.goal}" style="width:90px;margin:0"></label>
   <label class="row between">틀린 단어 자동 즐겨찾기<input id="setAutoFav" type="checkbox" ${S.settings.autoFav?'checked':''}></label>
   <div class="lbl">데이터</div>
   <div class="row"><button class="btn grow" data-act="exportData">백업 내보내기</button><button class="btn grow" data-act="importData">백업 가져오기</button></div>
-  <p class="muted small">한국어 뜻: 위키낱말사전(Wiktionary) · 발음·품사: Free Dictionary API · 유의어/반의어: Datamuse</p>
+  <p class="muted small">뜻: Gemini AI (키가 없으면 위키낱말사전) · 발음: Free Dictionary API · 유의어/반의어: AI 또는 Datamuse</p>
   <button class="btn full" data-act="closeModal">닫기</button>`;
 }
 
@@ -790,6 +900,17 @@ const A = {
     if (wordsOf(bookId).some(w=>w.word===r.word)) return toast('이미 이 단어장에 있어요');
     newWord(bookId, r); UI.lastBook = bookId; save(); toast(`'${bookName(bookId)}'에 추가했어요`); render();
   },
+  editFromSearch: () => {
+    const r = UI.result, bookId = $('#addBook').value;
+    F = { isNew:true, again:false, phonetic:r.phonetic, audio:r.audio, looked:r.word };
+    openModal(wordForm({ ...r, bookId, fav:false }, true));
+  },
+  testAI: async () => {
+    if (!aiKey()) return toast('먼저 API 키를 붙여넣어 주세요');
+    $('#aiStatus').textContent = '테스트 중…';
+    try { const r = await aiLookup(['process']); $('#aiStatus').textContent = `✅ 연결 성공 · process → ${r[0].ko}`; }
+    catch(e){ $('#aiStatus').textContent = '❌ ' + aiErrMsg(e); }
+  },
   newBook: () => openModal(`<h3>새 단어장</h3><form data-form="newBook"><input id="nbName" placeholder="예: 토익 Day 1" maxlength="40"></form>
     <div class="row" style="margin-top:12px"><button class="btn grow" data-act="closeModal">취소</button><button class="btn primary grow" data-act="createBook">만들기</button></div>`) || setTimeout(()=>$('#nbName')?.focus(),50),
   createBook: () => { const n = $('#nbName').value.trim(); if (!n) return toast('이름을 입력해 주세요'); const id = uid();
@@ -799,19 +920,19 @@ const A = {
   bookMenu: d => openModal(`<h3>단어장 관리</h3><label>이름<input id="rnName" value="${esc(S.books[d.id].name)}" maxlength="40"></label>
     <div class="row" style="margin-top:12px"><button class="btn danger" data-act="deleteBook" data-id="${d.id}">단어장 삭제</button><span class="grow"></span>
     <button class="btn" data-act="closeModal">취소</button><button class="btn primary" data-act="renameBook" data-id="${d.id}">저장</button></div>
-    <div class="lbl">뜻 다시 찾기</div><p class="muted small">이 단어장 모든 단어의 뜻·품사·유의어·반의어를 사전에서 새로 가져와요. 직접 고친 뜻도 바뀌어요. 즐겨찾기와 학습 기록은 그대로예요.</p>
+    <div class="lbl">뜻 다시 찾기</div><p class="muted small">이 단어장 모든 단어의 뜻·숙어·유의어·반의어를 사전에서 새로 가져와요. 직접 고친 뜻도 바뀌어요. 즐겨찾기와 학습 기록은 그대로예요.</p>
     <button class="btn full" id="rfGo" data-act="refreshBook" data-id="${d.id}">전부 다시 찾기</button><div id="rfStatus" class="muted small" style="margin-top:8px"></div>`),
   refreshBook: async d => {
     const ws = wordsOf(d.id); if (!ws.length) return toast('단어가 없어요');
-    Bulk.stop = false; $('#rfGo').disabled = true; let n = 0;
-    for (const w of ws){
-      if (Bulk.stop) return;
-      $('#rfStatus').textContent = `${n+1} / ${ws.length} 처리 중… (${w.word})`;
-      try { const r = await lookup(w.word); if (r && (r.ko || r.found)){ Object.assign(w, { ko:r.ko || w.ko, pos:r.pos, syn:r.syn, ant:r.ant, phonetic:r.phonetic || w.phonetic, audio:r.audio || w.audio }); touch(w); } } catch(e){}
-      n++; if (n % 5 === 0) save();
-      await new Promise(ok=>setTimeout(ok, 250));
-    }
-    save(); $('#rfStatus').textContent = `✅ ${n}개 단어의 뜻을 새로 가져왔어요`; $('#rfGo').disabled = false;
+    Bulk.stop = false; $('#rfGo').disabled = true;
+    const uniqW = uniq(ws.map(w=>w.word));
+    // 다시 찾기이므로 캐시를 지우고 새로 가져와요
+    uniqW.forEach(w => delete LC[w]);
+    const found = await lookupBatch(uniqW, n => { if ($('#rfStatus')) $('#rfStatus').textContent = `${n} / ${uniqW.length} 처리 중…`; });
+    if (Bulk.stop) return;
+    let n = 0;
+    for (const w of ws){ const r = found.get(w.word); if (r && r.ko){ Object.assign(w, { ko:r.ko, pos:r.pos, idioms:r.idioms||[], syn:r.syn, ant:r.ant, phonetic:r.phonetic || w.phonetic, audio:r.audio || w.audio }); touch(w); n++; } }
+    save(); $('#rfStatus').textContent = `✅ ${n}개 단어의 뜻을 새로 가져왔어요`; Bulk.stop = false; $('#rfGo').disabled = false;
   },
   renameBook: d => { const n = $('#rnName').value.trim(); if (!n) return; Object.assign(S.books[d.id], { name:n }); touch(S.books[d.id]); save(); closeModal(); },
   deleteBook: d => {
@@ -874,6 +995,8 @@ document.addEventListener('change', e => {
   if (id==='sSrc') UI.setup.src = e.target.value;
   if (id==='addBook') UI.lastBook = e.target.value;
   if (id==='setGoal'){ const g = Math.max(5, Math.min(500, +e.target.value||20)); S.settings.goal = g; touch(S.settings); save(); }
+  if (id==='setKey'){ S.settings.geminiKey = e.target.value.trim(); touch(S.settings); save(); $('#aiStatus').textContent = S.settings.geminiKey ? '키를 저장했어요. 연결 테스트를 눌러 확인해 보세요.' : '키를 지웠어요.'; }
+  if (id==='setModel'){ S.settings.geminiModel = e.target.value.trim(); touch(S.settings); save(); }
   if (id==='setAutoFav'){ S.settings.autoFav = e.target.checked; touch(S.settings); save(); }
   if (id==='importFile'){
     const file = e.target.files[0]; if (!file) return;
@@ -894,7 +1017,7 @@ document.addEventListener('keydown', e => {
 let tx = null, ty = null;
 document.addEventListener('touchstart', e => { if (UI.study?.mode==='flash'){ tx = e.touches[0].clientX; ty = e.touches[0].clientY; } }, { passive:true });
 document.addEventListener('touchend', e => {
-  if (tx===null || !UI.study || UI.study.mode!=='flash' || !UI.study.flipped){ tx = null; return; }
+  if (tx===null || !UI.study || UI.study.mode!=='flash' || !UI.study.flipped || $('#modal').classList.contains('open')){ tx = null; return; }
   const dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty; tx = null;
   if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy)*1.5){ answer(dx > 0); nextQ(); }
 });
