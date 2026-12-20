@@ -617,10 +617,61 @@ function render(){
 function softRender(){ if (UI.study || $('#modal').classList.contains('open')) UI.dirty = true; else render(); }
 
 /* 홈 */
+/* ---- 알림: 캘린더 반복 일정 + 앱 안 알림 ---- */
+const remTime = () => S.settings.remindAt || '';         // 'HH:MM'
+const remDays = () => S.settings.remindDays || 'daily';  // daily | weekdays
+function reminderDue(){
+  const t = remTime(); if (!t) return false;
+  if (remDays()==='weekdays' && [0,6].includes(new Date().getDay())) return false;
+  const [h, m] = t.split(':').map(Number), now = new Date();
+  return now.getHours()*60 + now.getMinutes() >= h*60 + m && dayN(today()) < (S.settings.goal||20);
+}
+function reminderBanner(){
+  if (!reminderDue()) return '';
+  const left = (S.settings.goal||20) - dayN(today());
+  return `<section class="card" style="border-color:var(--star);background:color-mix(in srgb,var(--star) 12%,var(--card))">
+    <div class="row between"><div><b>⏰ 단어 공부할 시간이에요!</b><div class="muted small">오늘 목표까지 ${left}개 남았어요</div></div>
+    <button class="btn primary" data-act="startReview">시작</button></div></section>`;
+}
+function checkReminder(){
+  if (!reminderDue()) return;
+  const k = 'voca-reminded-' + today(); if (localStorage.getItem(k)) return;
+  localStorage.setItem(k, '1');
+  const left = (S.settings.goal||20) - dayN(today()), body = `오늘 목표까지 ${left}개 남았어요. 지금 복습해요!`;
+  toast('⏰ ' + body);
+  if ('Notification' in window && Notification.permission === 'granted' && navigator.serviceWorker)
+    navigator.serviceWorker.ready.then(r => r.showNotification('📘 단어 공부할 시간이에요', { body, icon:'icon-192.png', tag:'voca-reminder' })).catch(()=>{});
+}
+function remStart(){
+  const [h, m] = (remTime() || '21:00').split(':').map(Number);
+  const d = new Date(); d.setHours(h, m, 0, 0);
+  if (remDays()==='weekdays') while ([0,6].includes(d.getDay())) d.setDate(d.getDate()+1);
+  return d;
+}
+const icsDate = d => `${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}T${String(d.getHours()).padStart(2,'0')}${String(d.getMinutes()).padStart(2,'0')}00`;
+const remRule = () => remDays()==='weekdays' ? 'RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR' : 'RRULE:FREQ=DAILY';
+const appUrl = () => location.origin + location.pathname.replace(/index\.html$/,'');
+function googleCalUrl(){
+  const st = remStart(), en = new Date(st.getTime() + 15*60000);
+  const q = new URLSearchParams({ action:'TEMPLATE', text:'📘 영어 단어 공부', details:'단어장 열기: ' + appUrl(),
+    dates: icsDate(st) + '/' + icsDate(en), ctz: Intl.DateTimeFormat().resolvedOptions().timeZone || 'Asia/Seoul', recur: remRule() });
+  return 'https://calendar.google.com/calendar/render?' + q.toString();
+}
+function downloadIcs(){
+  const st = remStart(), now = new Date();
+  const ics = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Voca//KO','CALSCALE:GREGORIAN','BEGIN:VEVENT',
+    'UID:voca-reminder-' + Date.now() + '@voca', 'DTSTAMP:' + icsDate(now), 'DTSTART:' + icsDate(st), 'DURATION:PT15M', remRule(),
+    'SUMMARY:📘 영어 단어 공부', 'DESCRIPTION:단어장 열기: ' + appUrl(), 'URL:' + appUrl(),
+    'BEGIN:VALARM','TRIGGER:PT0M','ACTION:DISPLAY','DESCRIPTION:단어 공부할 시간이에요!','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([ics], { type:'text/calendar' })); a.download = 'voca-alarm.ics'; a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href), 3000);
+}
+
 function viewHome(){
   const tn = dayN(today()), goal = S.settings.goal||20, due = dueWords().length, all = activeWords();
   let N=0, C=0; for (const d in S.log) for (const k in S.log[d]){ N+=S.log[d][k].n; C+=S.log[d][k].c; }
-  return `<section class="card">
+  return `${reminderBanner()}<section class="card">
     <div class="row between"><div><div class="muted small">오늘 학습</div><div class="big">${tn}<span class="muted" style="font-size:18px"> / ${goal}</span></div></div>
     <div class="streak">🔥 ${streak()}일 연속</div></div>
     <div class="bar"><i style="width:${Math.min(100, tn/goal*100)}%"></i></div>
@@ -939,6 +990,13 @@ function viewSettings(){
   <div class="row" style="margin-top:8px"><button class="btn grow" data-act="testAI">연결 테스트</button></div>
   <div id="aiStatus" class="muted small" style="margin-top:6px">${aiKey() ? '키가 저장되어 있어요.' : '키가 없으면 무료 사전을 써요 (정확도 낮음).'}</div>
   <details style="margin-top:8px"><summary class="muted small">고급: 모델 이름${aiProv()==='gemini' ? ' (느리면 gemini-flash-lite-latest)' : ''}</summary><input id="setModel" placeholder="${PROV[aiProv()].model}" value="${esc(S.settings[PROV[aiProv()].modelF]||'')}" autocapitalize="off" spellcheck="false" style="margin-top:6px"></details>
+  <div class="lbl">⏰ 공부 알림</div>
+  <div class="row"><input id="setRemAt" type="time" value="${esc(remTime() || '21:00')}" style="width:auto">
+    <select id="setRemDays" style="width:auto"><option value="daily" ${remDays()==='daily'?'selected':''}>매일</option><option value="weekdays" ${remDays()==='weekdays'?'selected':''}>평일만</option></select>
+    <label class="row" style="margin:0;gap:6px;color:var(--ink)"><input id="setRemOn" type="checkbox" ${remTime()?'checked':''}>켜기</label></div>
+  <p class="muted small">켜 두면 그 시간 이후 앱을 열었을 때 공부 알림이 떠요. 앱이 꺼져 있어도 울리게 하려면 아래로 캘린더에 등록하세요.</p>
+  <div class="row"><button class="btn grow" data-act="calGoogle">구글 캘린더에 등록</button><button class="btn grow" data-act="calIcs">삼성 캘린더용 파일</button></div>
+  <button class="btn full" data-act="notifPerm" style="margin-top:8px">${'Notification' in window && Notification.permission==='granted' ? '✅ 앱 알림 허용됨' : '앱 알림 허용하기'}</button>
   <div class="lbl">학습</div>
   <label class="row between">하루 목표 단어 수<input id="setGoal" type="number" min="5" max="500" inputmode="numeric" value="${S.settings.goal}" style="width:90px;margin:0"></label>
   <label class="row between">틀린 단어 자동 즐겨찾기<input id="setAutoFav" type="checkbox" ${S.settings.autoFav?'checked':''}></label>
@@ -1008,6 +1066,8 @@ const Sync = {
   async logout(){ if (this.fb){ await this.fb.authM.signOut(this.fb.auth); toast('로그아웃했어요. 이 기기의 데이터는 그대로 남아 있어요'); } }
 };
 addEventListener('online', ()=>{ if (Sync.ref) Sync.push(); });
+document.addEventListener('visibilitychange', () => { if (!document.hidden){ checkReminder(); if (UI.tab==='home' && !UI.study && !$('#modal').classList.contains('open')) render(); } });
+setInterval(() => { if (!document.hidden){ const had = !!$('#main .card[style*="--star"]'); checkReminder(); if (!had && reminderDue() && UI.tab==='home' && !UI.study && !$('#modal').classList.contains('open')) render(); } }, 60000);
 addEventListener('offline', ()=>{ if (Sync.ref) Sync.set('offline'); });
 
 /* ---------- 이벤트 ---------- */
@@ -1032,6 +1092,16 @@ const A = {
     openModal(wordForm({ ...r, bookId, fav:false }, true));
   },
   setProv: d => { S.settings.aiProvider = d.v; touch(S.settings); save(); $('#sheet').innerHTML = viewSettings(); },
+  calGoogle: () => { if (!$('#setRemOn').checked){ $('#setRemOn').checked = true; $('#setRemOn').dispatchEvent(new Event('change', { bubbles:true })); }
+    window.open(googleCalUrl(), '_blank'); toast('캘린더 화면에서 저장을 누르고, 알림을 "이벤트 시작 시"로 맞춰 주세요'); },
+  calIcs: () => { if (!$('#setRemOn').checked){ $('#setRemOn').checked = true; $('#setRemOn').dispatchEvent(new Event('change', { bubbles:true })); }
+    downloadIcs(); toast('받은 파일을 열어 캘린더에 추가해 주세요'); },
+  notifPerm: async () => {
+    if (!('Notification' in window)) return toast('이 브라우저는 알림을 지원하지 않아요');
+    const r = await Notification.requestPermission();
+    toast(r === 'granted' ? '알림을 허용했어요' : '알림이 차단되어 있어요. 크롬 설정에서 허용해 주세요');
+    if ($('#setGoal')) $('#sheet').innerHTML = viewSettings();
+  },
   testAI: async () => {
     if (!aiKey()) return toast('먼저 API 키를 붙여넣어 주세요');
     $('#aiStatus').textContent = '테스트 중…';
@@ -1125,6 +1195,11 @@ document.addEventListener('change', e => {
   if (id==='setGoal'){ const g = Math.max(5, Math.min(500, +e.target.value||20)); S.settings.goal = g; touch(S.settings); save(); }
   if (id==='setKey'){ S.settings[PROV[aiProv()].keyF] = e.target.value.trim(); touch(S.settings); save();  $('#aiStatus').textContent = aiKey() ? '키를 저장했어요. 연결 테스트를 눌러 확인해 보세요.' : '키를 지웠어요.'; }
   if (id==='setModel'){ S.settings[PROV[aiProv()].modelF] = e.target.value.trim(); touch(S.settings); save(); }
+  if (id==='setRemOn' || id==='setRemAt' || id==='setRemDays'){
+    S.settings.remindAt = $('#setRemOn').checked ? ($('#setRemAt').value || '21:00') : '';
+    S.settings.remindDays = $('#setRemDays').value; touch(S.settings); save();
+    toast(S.settings.remindAt ? `알림을 ${S.settings.remindDays==='weekdays'?'평일 ':'매일 '}${S.settings.remindAt}로 설정했어요` : '알림을 껐어요');
+  }
   if (id==='setAutoFav'){ S.settings.autoFav = e.target.checked; touch(S.settings); save(); }
   if (id==='importFile'){
     const file = e.target.files[0]; if (!file) return;
@@ -1153,6 +1228,7 @@ document.addEventListener('touchend', e => {
 render();
 Sync.init();
 loadDict();
+setTimeout(checkReminder, 1500);
 if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script>
 </body>

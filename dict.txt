@@ -4948,3 +4948,5074 @@ youngster|n. 젊은이, 아이|
 youth|n. 젊음, 청년기, 청년|
 zone|n. 지역, 구역|
 zoo|n. 동물원|
+a bunch of|많은, 한 다발의|
+a couple of|두서너 개의, 몇몇의|
+a great deal of|많은 양의|
+a host of|많은, 다수의|
+a large number of|많은 수의|
+a number of|많은, 다수의|
+a piece of cake|식은 죽 먹기, 아주 쉬운 일|
+a variety of|다양한|
+a wide range of|광범위한, 다양한|
+above all|무엇보다도|
+abstain from|~을 삼가다, 자제하다|
+according to|~에 따르면, ~에 따라|
+account for|~을 설명하다, (비율을) 차지하다, ~의 원인이 되다|
+accuse a of b|B 때문에 A를 비난하다, 고발하다|
+act on|~에 따라 행동하다, ~에 작용하다|
+act out|연기하다, 행동으로 표현하다|
+adapt to|~에 적응하다|
+add to|~을 늘리다, 더하다|
+add up|합계하다, 앞뒤가 맞다|
+adhere to|~을 고수하다, ~에 들러붙다|
+adjust to|~에 적응하다|
+after all|결국, 어쨌든|
+agree on|~에 대해 합의하다|
+agree to|(제안 등)에 동의하다|
+agree with|~와 의견이 같다, (음식·기후가) 맞다|
+ahead of|~보다 앞서, ~ 전에|
+ahead of time|미리, 예정보다 일찍|
+aim at|~을 목표로 하다, 겨냥하다|
+all at once|갑자기, 한꺼번에|
+all of a sudden|갑자기|
+all the same|그래도, 마찬가지로|
+all the way|내내, 줄곧|
+allow for|~을 고려하다, 참작하다|
+along with|~와 함께|
+amount to|(합계가) ~에 이르다, ~와 마찬가지다|
+and so on|기타 등등|
+answer for|~에 대해 책임지다|
+any longer|더 이상|
+apart from|~을 제외하고, ~ 외에도|
+apologize for|~에 대해 사과하다|
+appeal to|~에 호소하다, ~의 마음을 끌다|
+apply for|~에 지원하다, 신청하다|
+apply to|~에 적용되다, ~에 지원하다|
+approve of|~을 찬성하다, 인정하다|
+around the clock|24시간 내내, 밤낮으로|
+arrive at|~에 도착하다, (결론에) 이르다|
+as a matter of fact|사실은|
+as a result|결과적으로|
+as a result of|~의 결과로|
+as a rule|대개, 일반적으로|
+as a whole|전체적으로|
+as far as|~하는 한, ~까지|
+as follows|다음과 같이|
+as for|~에 관해서는|
+as good as|~와 다름없는, 거의|
+as if|마치 ~인 것처럼|
+as long as|~하는 한, ~하기만 하면|
+as of|~ 현재로, ~부터|
+as opposed to|~와는 대조적으로|
+as soon as|~하자마자|
+as though|마치 ~인 것처럼|
+as to|~에 관하여|
+as usual|평소처럼|
+as well|또한, 역시|
+as well as|~뿐만 아니라|
+ask for|~을 요청하다, 청하다|
+aside from|~ 외에는, ~을 제외하고|
+associate a with b|A를 B와 연관 짓다|
+at a distance|멀리서|
+at a glance|한눈에|
+at a loss|어쩔 줄 모르는, 당황한|
+at all costs|무슨 일이 있어도|
+at any rate|어쨌든|
+at ease|편안한, 마음 놓고|
+at first|처음에는|
+at first glance|언뜻 보기에|
+at hand|가까이에, 머지않아|
+at heart|마음속으로는, 본심은|
+at large|전체적인, 일반적인, (범인이) 잡히지 않은|
+at last|마침내|
+at least|적어도|
+at length|길게, 상세히, 마침내|
+at most|기껏해야, 많아야|
+at once|즉시, 동시에|
+at one's disposal|~의 마음대로 쓸 수 있는|
+at present|현재|
+at random|무작위로|
+at risk|위험에 처한|
+at stake|위태로운, 성패가 달린|
+at the cost of|~을 희생하여|
+at the expense of|~을 희생하여, ~의 비용으로|
+at the mercy of|~에 좌우되는, ~의 처분대로|
+at the moment|지금, 바로 그때|
+at the same time|동시에, 그러나|
+at times|때때로|
+at will|마음대로|
+attach importance to|~을 중요시하다|
+attend to|~에 주의를 기울이다, ~을 처리하다, 돌보다|
+attribute a to b|A를 B의 탓으로 돌리다, A를 B의 덕분으로 여기다|
+back and forth|앞뒤로, 왔다 갔다|
+back down|물러서다, 주장을 굽히다|
+back off|물러나다|
+back up|지지하다, 뒷받침하다, 백업하다|
+based on|~에 근거하여|
+be able to|~할 수 있다|
+be about to|막 ~하려고 하다|
+be absorbed in|~에 몰두하다|
+be accustomed to|~에 익숙하다|
+be acquainted with|~을 알고 있다, ~와 아는 사이다|
+be addicted to|~에 중독되다|
+be afraid of|~을 두려워하다|
+be anxious about|~을 걱정하다|
+be anxious for|~을 갈망하다|
+be associated with|~와 관련되다|
+be aware of|~을 알다, 인식하다|
+be based on|~에 근거하다|
+be bound to|반드시 ~하다, ~할 의무가 있다|
+be capable of|~할 수 있다, ~할 능력이 있다|
+be committed to|~에 전념하다, 헌신하다|
+be composed of|~으로 구성되다|
+be concerned about|~을 걱정하다|
+be concerned with|~와 관련되다, ~에 관심이 있다|
+be confronted with|~에 직면하다|
+be conscious of|~을 의식하다|
+be consistent with|~와 일치하다|
+be content with|~에 만족하다|
+be dedicated to|~에 헌신하다|
+be dependent on|~에 의존하다|
+be derived from|~에서 유래하다|
+be devoted to|~에 전념하다|
+be eager to|몹시 ~하고 싶어 하다|
+be engaged in|~에 종사하다, 몰두하다|
+be entitled to|~할 자격이 있다|
+be equipped with|~을 갖추고 있다|
+be exposed to|~에 노출되다|
+be familiar with|~을 잘 알다, ~에 익숙하다|
+be familiar to|~에게 잘 알려져 있다|
+be fed up with|~에 질리다, 진저리가 나다|
+be filled with|~으로 가득 차다|
+be fond of|~을 좋아하다|
+be forced to|어쩔 수 없이 ~하다|
+be free from|~이 없다|
+be full of|~으로 가득 차다|
+be good at|~을 잘하다|
+be grateful for|~에 감사하다|
+be immune to|~에 면역이 있다, ~의 영향을 받지 않다|
+be in charge of|~을 책임지다, 담당하다|
+be inclined to|~하는 경향이 있다, ~하고 싶어 하다|
+be independent of|~으로부터 독립하다|
+be indifferent to|~에 무관심하다|
+be inferior to|~보다 열등하다|
+be interested in|~에 관심이 있다|
+be involved in|~에 관여하다, 연루되다|
+be keen on|~을 아주 좋아하다, 열중하다|
+be known as|~으로 알려져 있다|
+be known for|~으로 유명하다|
+be known to|~에게 알려져 있다|
+be likely to|~할 것 같다|
+be made of|~으로 만들어지다 (재료가 보임)|
+be made from|~으로 만들어지다 (원료가 변함)|
+be obliged to|~해야 하다, ~에게 감사하다|
+be obsessed with|~에 집착하다|
+be occupied with|~으로 바쁘다|
+be opposed to|~에 반대하다|
+be prone to|~하기 쉽다|
+be proud of|~을 자랑스러워하다|
+be related to|~와 관련되다|
+be reluctant to|~하기를 꺼리다|
+be responsible for|~에 책임이 있다|
+be rich in|~이 풍부하다|
+be satisfied with|~에 만족하다|
+be similar to|~와 비슷하다|
+be subject to|~의 영향을 받기 쉽다, ~의 대상이다|
+be suitable for|~에 적합하다|
+be superior to|~보다 우수하다|
+be supposed to|~하기로 되어 있다|
+be sure to|반드시 ~하다|
+be tired of|~에 싫증 나다|
+be to blame|책임이 있다, 잘못이 있다|
+be used to -ing|~에 익숙하다|
+be used to + 동사원형|~하는 데 사용되다|
+be willing to|기꺼이 ~하다|
+be worth -ing|~할 가치가 있다|
+be worthy of|~을 받을 만하다|
+bear in mind|명심하다|
+bear out|증명하다, 뒷받침하다|
+beat around the bush|돌려서 말하다, 요점을 피하다|
+because of|~ 때문에|
+before long|머지않아, 곧|
+behind the scenes|무대 뒤에서, 남몰래|
+behind schedule|예정보다 늦게|
+believe in|~의 존재를 믿다, ~을 신뢰하다|
+belong to|~에 속하다, ~의 것이다|
+benefit from|~에서 이익을 얻다|
+beside oneself|제정신이 아닌|
+beside the point|요점에서 벗어난|
+better off|형편이 더 나은|
+beyond description|말로 표현할 수 없는|
+beyond one's control|통제할 수 없는|
+blame a for b|B를 A의 탓으로 돌리다|
+blow up|폭파하다, 부풀리다, 화를 내다|
+boast of|~을 자랑하다|
+break a habit|습관을 고치다|
+break down|고장 나다, 무너지다, 분해하다|
+break in|침입하다, 끼어들다, (신발 등을) 길들이다|
+break into|침입하다, 갑자기 ~하기 시작하다|
+break off|분리하다, 중단하다|
+break out|발생하다, 발발하다|
+break the ice|어색한 분위기를 깨다|
+break through|돌파하다|
+break up|헤어지다, 부수다, 해산하다|
+bring about|초래하다, 일으키다|
+bring back|되돌려 주다, 상기시키다|
+bring down|낮추다, 무너뜨리다|
+bring in|들여오다, 도입하다, 벌어들이다|
+bring out|끌어내다, 출시하다, 드러내다|
+bring up|기르다, (화제를) 꺼내다|
+brush up on|(지식을) 다시 공부하다|
+build up|쌓아 올리다, 증가하다, 강화하다|
+bump into|~와 우연히 마주치다, 부딪치다|
+burn out|다 타 버리다, 완전히 지치다|
+burst into|갑자기 ~하기 시작하다|
+burst into tears|울음을 터뜨리다|
+burst out laughing|웃음을 터뜨리다|
+by accident|우연히|
+by all means|반드시, 물론이죠|
+by and large|대체로|
+by chance|우연히|
+by far|훨씬, 단연|
+by hand|손으로|
+by heart|암기하여|
+by means of|~에 의하여, ~을 써서|
+by mistake|실수로|
+by nature|본래, 선천적으로|
+by no means|결코 ~ 아닌|
+by oneself|혼자서|
+by the time|~할 때쯤에는|
+by the way|그런데|
+by trial and error|시행착오를 거쳐|
+by virtue of|~ 덕분에, ~에 의하여|
+call for|~을 요구하다, 필요로 하다|
+call in|불러들이다|
+call off|취소하다|
+call on|방문하다, 요청하다|
+call up|전화하다, 상기시키다|
+calm down|진정하다, 진정시키다|
+can afford to|~할 여유가 있다|
+cannot help -ing|~하지 않을 수 없다|
+cannot help but|~하지 않을 수 없다|
+cannot ~ too|아무리 ~해도 지나치지 않다|
+care about|~에 관심을 가지다, ~을 걱정하다|
+care for|돌보다, 좋아하다|
+carry on|계속하다|
+carry out|수행하다, 실행하다|
+catch on|유행하다, 이해하다|
+catch up on|밀린 ~을 하다|
+catch up with|따라잡다|
+cheer up|기운을 내다, 격려하다|
+check in|투숙 수속을 하다, 탑승 수속을 하다|
+check out|확인하다, 퇴실하다, (책을) 대출하다|
+clean up|청소하다, 정리하다|
+clear up|(날씨가) 개다, 정리하다, 해결하다|
+cling to|~에 매달리다, 집착하다|
+close down|폐쇄하다|
+come about|일어나다, 생기다|
+come across|우연히 만나다, 우연히 발견하다, (인상을) 주다|
+come along|함께 가다, 나타나다, 진척되다|
+come by|얻다, 잠깐 들르다|
+come down with|(병에) 걸리다|
+come into being|생겨나다, 존재하게 되다|
+come into effect|효력을 발생하다|
+come out|나오다, 출시되다, 드러나다|
+come to an end|끝나다|
+come to mind|생각이 떠오르다|
+come true|실현되다|
+come up|생기다, 다가오다, 언급되다|
+come up with|생각해 내다, 제안하다|
+commit oneself to|~에 전념하다|
+compare a with b|A를 B와 비교하다|
+compare a to b|A를 B에 비유하다, A를 B와 비교하다|
+compared to|~와 비교하여|
+compensate for|~을 보상하다, 보충하다|
+compete with|~와 경쟁하다|
+complain about|~에 대해 불평하다|
+comply with|~을 따르다, 준수하다|
+concentrate on|~에 집중하다|
+conform to|~에 따르다, 순응하다|
+consist in|~에 있다|
+consist of|~으로 구성되다|
+contrary to|~와 반대로|
+contribute to|~에 기여하다, ~의 원인이 되다|
+convince a of b|A에게 B를 확신시키다|
+cope with|~에 대처하다, 대응하다|
+correspond to|~에 해당하다, 상응하다|
+correspond with|~와 일치하다, ~와 서신을 주고받다|
+count on|~에 의지하다, 기대하다|
+cover up|은폐하다, 덮다|
+cross out|줄을 그어 지우다|
+cut back on|~을 줄이다|
+cut down on|~을 줄이다|
+cut in|끼어들다|
+cut off|잘라 내다, 끊다, 차단하다|
+cut out|잘라 내다, 그만두다|
+deal with|다루다, 처리하다|
+decide on|~으로 정하다|
+dedicate oneself to|~에 헌신하다|
+depend on|~에 의존하다, ~에 달려 있다|
+deprive a of b|A에게서 B를 빼앗다|
+derive from|~에서 유래하다, 얻다|
+die of|~으로 죽다 (병, 굶주림 등)|
+die from|~으로 죽다 (부상, 부주의 등)|
+die out|멸종하다, 소멸하다|
+differ from|~와 다르다|
+dispose of|~을 처리하다, 없애다|
+distinguish a from b|A를 B와 구별하다|
+do away with|~을 없애다, 폐지하다|
+do one's best|최선을 다하다|
+do without|~ 없이 지내다|
+drop by|잠깐 들르다|
+drop in|잠깐 들르다|
+drop off|내려 주다, 줄어들다, 잠들다|
+drop out|중퇴하다, 탈락하다|
+due to|~ 때문에|
+dwell on|~을 곱씹다, 깊이 생각하다|
+each other|서로|
+earn a living|생계를 꾸리다|
+eat out|외식하다|
+either a or b|A나 B 둘 중 하나|
+end up|결국 ~하게 되다|
+engage in|~에 참여하다, 종사하다|
+enable a to b|A가 B할 수 있게 하다|
+even if|비록 ~일지라도|
+even though|비록 ~이지만|
+every other day|이틀에 한 번, 격일로|
+except for|~을 제외하고|
+expose a to b|A를 B에 노출시키다|
+face to face|마주 보고, 직접|
+fall apart|무너지다, 산산조각 나다|
+fall asleep|잠들다|
+fall behind|뒤처지다|
+fall down|넘어지다|
+fall in love with|~와 사랑에 빠지다|
+fall off|떨어지다, 감소하다|
+fall on|(날짜가) ~에 해당하다, ~에게 떨어지다|
+fall out|사이가 틀어지다, 빠지다|
+fall short of|~에 미치지 못하다|
+fall through|실패로 끝나다|
+far from|결코 ~이 아닌, ~에서 멀리|
+feel free to|마음대로 ~하다|
+feel like -ing|~하고 싶다|
+figure out|알아내다, 이해하다|
+fill in|(빈칸을) 채우다, 대신하다|
+fill out|(서류를) 작성하다|
+fill up|가득 채우다|
+find fault with|~의 흠을 잡다|
+find out|알아내다, 발견하다|
+first of all|우선, 무엇보다도|
+focus on|~에 집중하다|
+for a while|잠시 동안|
+for example|예를 들어|
+for free|무료로|
+for good|영원히|
+for instance|예를 들어|
+for lack of|~이 부족해서|
+for one thing|우선 한 가지 이유는|
+for the first time|처음으로|
+for the most part|대개, 대부분|
+for the sake of|~을 위하여|
+for the time being|당분간|
+free of charge|무료로|
+from now on|지금부터 계속|
+from scratch|처음부터, 맨손으로|
+from time to time|때때로|
+get along with|~와 잘 지내다|
+get away from|~에서 벗어나다|
+get by|그럭저럭 살아가다|
+get in touch with|~와 연락하다|
+get into|~에 들어가다, ~에 빠지다|
+get lost|길을 잃다|
+get married|결혼하다|
+get off|내리다|
+get on|타다, 잘 지내다|
+get over|극복하다, 회복하다|
+get rid of|~을 없애다, 제거하다|
+get through|통과하다, 끝내다, 견디다|
+get used to|~에 익숙해지다|
+give away|나누어 주다, 누설하다|
+give birth to|~을 낳다|
+give in|굴복하다, 제출하다|
+give off|(냄새·빛 등을) 내다, 발산하다|
+give out|나누어 주다, 바닥나다|
+give rise to|~을 일으키다, 낳다|
+give up|포기하다, 그만두다|
+give way to|~에 굴복하다, ~으로 대체되다|
+go ahead|진행하다, 그렇게 하세요|
+go along with|~에 동의하다, ~와 함께 가다|
+go by|(시간이) 지나가다|
+go for|~을 시도하다, ~을 고르다|
+go off|(알람이) 울리다, 폭발하다, 상하다|
+go on|계속하다, 일어나다|
+go out|외출하다, (불이) 꺼지다|
+go over|검토하다, 복습하다|
+go through|겪다, 경험하다, 검토하다|
+go wrong|잘못되다, 고장 나다|
+grow up|자라다, 성장하다|
+had better|~하는 게 낫다|
+hand down|물려주다|
+hand in|제출하다|
+hand out|나누어 주다|
+hand over|넘겨주다, 양도하다|
+hang out|어울려 놀다|
+hang up|전화를 끊다, 걸다|
+happen to|우연히 ~하다|
+have a hard time -ing|~하는 데 어려움을 겪다|
+have difficulty -ing|~하는 데 어려움을 겪다|
+have no choice but to|~할 수밖에 없다|
+have nothing to do with|~와 관계가 없다|
+have something to do with|~와 관계가 있다|
+have yet to|아직 ~하지 않았다|
+head for|~로 향하다|
+hear from|~에게서 소식을 듣다|
+hear of|~에 대해 듣다|
+help oneself to|~을 마음껏 먹다|
+hold back|억제하다, 참다, 망설이다|
+hold on|기다리다, 꽉 잡다|
+hold on to|~을 꽉 붙잡다, 고수하다|
+hold one's breath|숨을 참다, 마음을 졸이다|
+hold out|내밀다, 견디다|
+hold up|지연시키다, 떠받치다, 강도질하다|
+hurry up|서두르다|
+if only|~하기만 하면, ~라면 좋을 텐데|
+impose a on b|A를 B에게 부과하다, 강요하다|
+in a hurry|서둘러|
+in a sense|어떤 의미에서|
+in a way|어떤 면에서|
+in accordance with|~에 따라서|
+in addition|게다가|
+in addition to|~에 더하여, ~ 외에도|
+in advance|미리|
+in any case|어쨌든|
+in brief|간단히 말해서|
+in case|~할 경우에 대비해서|
+in case of|~의 경우에는|
+in charge of|~을 책임지는, 담당하는|
+in common|공통으로|
+in comparison with|~와 비교하여|
+in conclusion|결론적으로|
+in connection with|~와 관련하여|
+in contrast|대조적으로|
+in danger|위험에 처한|
+in demand|수요가 많은|
+in detail|자세히|
+in effect|사실상, 시행 중인|
+in fact|사실은, 실제로|
+in favor of|~에 찬성하여, ~을 위하여|
+in general|일반적으로|
+in honor of|~을 기념하여, ~에게 경의를 표하여|
+in other words|다시 말해서|
+in particular|특히|
+in person|직접|
+in place|제자리에, 준비된|
+in place of|~ 대신에|
+in practice|실제로는|
+in principle|원칙적으로|
+in proportion to|~에 비례하여|
+in public|사람들 앞에서, 공개적으로|
+in pursuit of|~을 추구하여|
+in reality|실제로는|
+in regard to|~에 관해서|
+in relation to|~와 관련하여|
+in response to|~에 응하여|
+in return|그 대가로, 답례로|
+in search of|~을 찾아서|
+in short|요컨대|
+in spite of|~에도 불구하고|
+in terms of|~의 관점에서, ~에 관해서|
+in the end|결국|
+in the long run|장기적으로|
+in the meantime|그동안에|
+in the middle of|~의 한가운데에, ~하는 중에|
+in the process of|~하는 중에|
+in time|늦지 않게, 시간 맞춰, 머지않아|
+in turn|차례로, 결국|
+in vain|헛되이|
+in view of|~을 고려하여|
+inform a of b|A에게 B를 알리다|
+insist on|~을 주장하다, 고집하다|
+instead of|~ 대신에|
+interfere with|~을 방해하다|
+it goes without saying that|~은 말할 필요도 없다|
+keep a from -ing|A가 ~하지 못하게 하다|
+keep an eye on|~을 지켜보다|
+keep in mind|명심하다|
+keep in touch with|~와 연락하다|
+keep on -ing|계속 ~하다|
+keep pace with|~와 보조를 맞추다|
+keep track of|~을 파악하다, 기록하다|
+keep up with|~을 따라가다, 뒤지지 않다|
+knock down|때려눕히다, 철거하다|
+lay off|해고하다|
+lead to|~으로 이어지다, ~을 초래하다|
+learn by heart|암기하다|
+leave behind|두고 가다, 남기다|
+leave out|빠뜨리다, 제외하다|
+let alone|~은 말할 것도 없이|
+let down|실망시키다|
+let go of|~을 놓다, 놓아주다|
+lie in|~에 있다|
+little by little|조금씩|
+live on|~을 먹고 살다, 계속 살다|
+live up to|(기대에) 부응하다|
+long for|~을 갈망하다|
+look after|돌보다|
+look back on|회상하다|
+look down on|얕보다, 경멸하다|
+look for|찾다|
+look forward to|~을 고대하다|
+look into|조사하다, 들여다보다|
+look out|조심하다|
+look over|훑어보다, 검토하다|
+look up|(사전 등에서) 찾아보다|
+look up to|존경하다|
+lose heart|낙담하다|
+lose one's temper|화를 내다|
+lose sight of|~을 시야에서 놓치다|
+lose weight|살을 빼다|
+make a decision|결정을 내리다|
+make a difference|차이를 만들다, 중요하다|
+make a living|생계를 꾸리다|
+make an effort|노력하다|
+make ends meet|수지를 맞추다, 겨우 먹고살다|
+make friends with|~와 친구가 되다|
+make fun of|~을 놀리다|
+make it|성공하다, 시간에 맞춰 가다|
+make one's way|나아가다, 가다|
+make out|이해하다, 알아보다|
+make progress|진전을 이루다|
+make room for|~을 위한 자리를 마련하다|
+make sense|이치에 맞다, 이해가 되다|
+make sure|확실히 하다|
+make the best of|~을 최대한 활용하다|
+make the most of|~을 최대한 활용하다|
+make up|구성하다, 화장하다, 화해하다, 지어내다|
+make up for|보충하다, 만회하다|
+make up one's mind|결심하다|
+make use of|~을 이용하다|
+manage to|간신히 ~하다|
+may as well|~하는 편이 낫다|
+mistake a for b|A를 B로 착각하다|
+more or less|다소, 대략|
+move on|넘어가다, 다음으로 진행하다|
+name after|~의 이름을 따서 짓다|
+neither a nor b|A도 B도 아닌|
+next to|~ 옆에, 거의|
+no doubt|틀림없이|
+no longer|더 이상 ~ 않다|
+no matter what|무엇을 ~하더라도|
+no wonder|~하는 것도 당연하다|
+not a but b|A가 아니라 B|
+not only a but also b|A뿐만 아니라 B도|
+not to mention|~은 말할 것도 없이|
+nothing but|단지, 오직|
+now and then|때때로|
+object to|~에 반대하다|
+of course|물론|
+off duty|비번인|
+on account of|~ 때문에|
+on and off|이따금, 불규칙하게|
+on average|평균적으로|
+on behalf of|~을 대신하여, ~을 위하여|
+on board|탑승한|
+on duty|근무 중인|
+on earth|도대체|
+on foot|걸어서|
+on purpose|고의로|
+on sale|할인 중인|
+on the contrary|반대로|
+on the other hand|반면에|
+on the spot|즉석에서, 현장에서|
+on the whole|대체로|
+on time|정각에|
+on top of|~의 위에, ~에 더하여|
+once in a while|가끔|
+one another|서로|
+opt for|~을 선택하다|
+originate from|~에서 비롯되다|
+out of control|통제 불능의|
+out of date|구식의|
+out of order|고장 난|
+out of reach|손이 닿지 않는|
+out of sight|보이지 않는|
+out of the question|불가능한|
+over and over|반복해서|
+owe a to b|A를 B에게 빚지다, A는 B 덕분이다|
+participate in|~에 참가하다|
+pass away|돌아가시다|
+pass by|지나가다|
+pass on|전달하다, 물려주다|
+pass out|기절하다, 나누어 주다|
+pay attention to|~에 주의를 기울이다|
+pay back|갚다|
+pay off|성공하다, 다 갚다|
+persist in|~을 고집하다|
+pick out|고르다|
+pick up|집어 들다, 태우러 가다, 익히다, 회복되다|
+play a role in|~에서 역할을 하다|
+point out|지적하다|
+prefer a to b|B보다 A를 더 좋아하다|
+prepare for|~을 준비하다|
+prevent a from -ing|A가 ~하는 것을 막다|
+prior to|~ 이전에|
+provide a with b|A에게 B를 제공하다|
+pull over|차를 길가에 세우다|
+pull up|(차를) 세우다, 끌어올리다|
+put aside|따로 떼어 두다, 무시하다|
+put away|치우다, 저축하다|
+put down|내려놓다, 적다, 진압하다|
+put forward|제안하다, 제시하다|
+put off|미루다, 연기하다|
+put on|입다, 착용하다, (체중이) 늘다|
+put out|(불을) 끄다, 내놓다|
+put up|세우다, 게시하다, 묵게 하다|
+put up with|참다, 견디다|
+range from a to b|A에서 B에 이르다|
+refer to|~을 언급하다, 참고하다, 가리키다|
+refer to a as b|A를 B라고 부르다|
+refrain from|~을 삼가다|
+regard a as b|A를 B로 여기다|
+regardless of|~에 상관없이|
+rely on|~에 의존하다|
+remind a of b|A에게 B를 생각나게 하다|
+replace a with b|A를 B로 교체하다|
+result from|~에서 비롯되다|
+result in|~을 초래하다|
+rob a of b|A에게서 B를 빼앗다|
+rule out|배제하다|
+run across|우연히 만나다|
+run into|우연히 만나다, 부딪치다|
+run out of|~이 다 떨어지다|
+run over|(차가) 치다|
+see off|배웅하다|
+see to it that|반드시 ~하도록 하다|
+seek to|~하려고 노력하다|
+set aside|따로 떼어 두다|
+set off|출발하다, 유발하다|
+set out|출발하다, 착수하다|
+set up|설립하다, 설치하다|
+settle down|정착하다, 진정하다|
+show off|자랑하다, 과시하다|
+show up|나타나다|
+shut down|폐쇄하다, 정지하다|
+side by side|나란히|
+sign up for|~에 등록하다, 신청하다|
+so far|지금까지|
+so that|~하기 위해서|
+sooner or later|조만간|
+sort out|정리하다, 해결하다|
+speak up|더 크게 말하다, 의견을 말하다|
+stand by|대기하다, 지지하다|
+stand for|나타내다, 상징하다, 지지하다|
+stand out|두드러지다|
+stand up for|~을 옹호하다|
+stay up|자지 않고 깨어 있다|
+stem from|~에서 생기다, 유래하다|
+step by step|한 걸음씩, 차근차근|
+stick to|~을 고수하다|
+stop a from -ing|A가 ~하지 못하게 하다|
+strive for|~을 위해 노력하다|
+substitute a for b|B 대신 A를 쓰다|
+succeed in|~에 성공하다|
+succeed to|~을 계승하다|
+such as|~와 같은|
+suffer from|~으로 고통받다|
+sum up|요약하다|
+take a for granted|A를 당연하게 여기다|
+take advantage of|~을 이용하다|
+take after|닮다|
+take care of|돌보다, 처리하다|
+take charge of|~을 책임지다|
+take into account|~을 고려하다|
+take off|이륙하다, 벗다, 쉬다|
+take on|떠맡다, 고용하다, (모습을) 띠다|
+take over|인수하다, 이어받다|
+take part in|~에 참가하다|
+take place|일어나다, 개최되다|
+take turns|교대로 하다|
+take up|차지하다, 시작하다|
+tell a from b|A와 B를 구별하다|
+thanks to|~ 덕분에|
+think of a as b|A를 B로 여기다|
+think over|숙고하다|
+throw away|버리다|
+to some extent|어느 정도|
+too a to b|너무 A해서 B할 수 없다|
+try on|입어 보다|
+try out|시험해 보다|
+turn down|거절하다, (소리를) 줄이다|
+turn in|제출하다|
+turn into|~으로 변하다|
+turn off|끄다|
+turn on|켜다|
+turn out|~으로 드러나다, 참석하다, 생산하다|
+turn to|~에 의지하다, ~으로 향하다|
+turn up|나타나다, (소리를) 키우다|
+up to|~까지, ~에 달려 있는|
+use up|다 써 버리다|
+used to|~하곤 했다|
+wait for|~을 기다리다|
+wake up|잠에서 깨다|
+warm up|준비 운동을 하다, 데우다|
+watch out|조심하다|
+wear out|닳다, 지치게 하다|
+when it comes to|~에 관해서라면|
+with regard to|~에 관해서|
+with respect to|~에 관하여|
+without fail|반드시|
+work out|운동하다, 해결하다, 잘되다|
+would rather|차라리 ~하겠다|
+write down|적어 두다|
+a handful of|소수의, 한 줌의|
+a matter of time|시간문제|
+a sense of humor|유머 감각|
+a series of|일련의|
+a slice of|한 조각의|
+abide by|~을 따르다, 준수하다|
+absent from|~에 결석한|
+according as|~에 따라서|
+across the board|전반적으로, 일률적으로|
+add fuel to the fire|불에 기름을 붓다, 사태를 악화시키다|
+after a while|잠시 후에|
+against all odds|모든 역경에도 불구하고|
+against one's will|본의 아니게|
+ahead of one's time|시대를 앞선|
+all but|거의, ~ 외에는 모두|
+all in all|대체로, 전반적으로|
+all over|곳곳에, 끝나서|
+all the time|항상, 내내|
+an array of|다수의, 다양한|
+and the like|기타 등등|
+anything but|결코 ~이 아닌|
+apply oneself to|~에 전념하다|
+arise from|~에서 생기다|
+as a consequence|결과적으로|
+as a token of|~의 표시로|
+as it were|말하자면|
+as such|그 자체로, 그러한 자격으로|
+as yet|아직까지|
+ask after|~의 안부를 묻다|
+assure a of b|A에게 B를 확신시키다|
+at all|(부정문) 전혀, (의문문) 조금이라도|
+at best|기껏해야, 잘해야|
+at one's best|최고 상태에|
+at the latest|늦어도|
+at the age of|~세에|
+at the beginning of|~의 처음에|
+at the end of|~의 끝에|
+at the risk of|~의 위험을 무릅쓰고|
+at worst|최악의 경우에는|
+back on track|정상 궤도로 돌아온|
+be about|~에 관한 것이다|
+be accompanied by|~을 동반하다|
+be adapted to|~에 적응되다|
+be ashamed of|~을 부끄러워하다|
+be attached to|~에 애착을 가지다, 부착되다|
+be attributed to|~의 덕분이다, ~ 탓이다|
+be badly off|가난하다|
+be blessed with|~의 복을 받다|
+be busy -ing|~하느라 바쁘다|
+be characterized by|~이 특징이다|
+be cut out for|~에 적임이다|
+be determined to|~하기로 굳게 결심하다|
+be different from|~와 다르다|
+be disappointed with|~에 실망하다|
+be distinct from|~와 구별되다|
+be doomed to|~할 운명이다|
+be equal to|~와 같다, ~을 감당할 수 있다|
+be essential to|~에 필수적이다|
+be excited about|~에 신이 나다|
+be faced with|~에 직면하다|
+be famous for|~으로 유명하다|
+be fit for|~에 적합하다|
+be good for|~에 좋다, 유익하다|
+be hard on|~에게 가혹하다|
+be in a position to|~할 위치에 있다, ~할 수 있다|
+be in harmony with|~와 조화를 이루다|
+be in the habit of|~하는 습관이 있다|
+be in trouble|곤경에 처하다|
+be intended for|~을 위해 의도되다|
+be intent on|~에 열중하다|
+be into|~에 빠져 있다, ~을 매우 좋아하다|
+be jealous of|~을 질투하다|
+be late for|~에 늦다|
+be liable to|~하기 쉽다, ~할 책임이 있다|
+be located in|~에 위치하다|
+be lost in|~에 몰두하다|
+be made up of|~으로 구성되다|
+be mad at|~에게 화가 나다|
+be noted for|~으로 유명하다|
+be on the verge of|막 ~하려는 참이다|
+be out of|~이 떨어지다|
+be packed with|~으로 가득 차다|
+be peculiar to|~ 특유의 것이다|
+be poor at|~을 못하다|
+be preoccupied with|~에 몰두하다, 정신이 팔리다|
+be qualified for|~에 자격이 있다|
+be ready to|~할 준비가 되다, 기꺼이 ~하다|
+be relevant to|~와 관련이 있다|
+be scared of|~을 무서워하다|
+be short of|~이 부족하다|
+be sick of|~에 싫증 나다|
+be situated in|~에 위치하다|
+be skeptical of|~에 회의적이다|
+be struck by|~에 감명받다, ~에 맞다|
+be stuck in|~에 갇히다, 꼼짝 못하다|
+be surrounded by|~에 둘러싸이다|
+be sensitive to|~에 민감하다|
+be through with|~을 끝내다|
+be unaware of|~을 모르다|
+be vulnerable to|~에 취약하다|
+be well off|부유하다|
+be worried about|~을 걱정하다|
+bear fruit|열매를 맺다, 결실을 맺다|
+beat oneself up|자책하다|
+become accustomed to|~에 익숙해지다|
+behind the times|시대에 뒤떨어진|
+believe it or not|믿거나 말거나|
+beyond question|의심할 여지 없이|
+beyond reach|손이 닿지 않는|
+bit by bit|조금씩|
+blow one's mind|매우 놀라게 하다|
+boil down to|결국 ~이 되다, 요약하면 ~이다|
+book in advance|미리 예약하다|
+both a and b|A와 B 둘 다|
+bounce back|회복하다|
+break a promise|약속을 어기다|
+break a record|기록을 깨다|
+break even|본전치기하다|
+break the law|법을 어기다|
+break the rules|규칙을 어기다|
+bring a to an end|A를 끝내다|
+bring a to light|A를 밝히다, 폭로하다|
+bring home to|~에게 절실히 느끼게 하다|
+bring to mind|생각나게 하다|
+build on|~을 토대로 하다|
+burn down|전소하다|
+burn the midnight oil|밤늦게까지 공부하다, 일하다|
+buy time|시간을 벌다|
+by contrast|대조적으로|
+by degrees|점차로|
+by the same token|같은 이유로|
+by turns|번갈아|
+by way of|~을 경유하여, ~으로서|
+call attention to|~에 주의를 환기하다|
+call it a day|일을 끝내다|
+can't wait to|몹시 ~하고 싶다|
+carry over|이월하다, 계속되다|
+catch a cold|감기에 걸리다|
+catch fire|불이 붙다|
+catch one's breath|숨을 돌리다|
+catch sight of|~을 발견하다|
+change one's mind|마음을 바꾸다|
+come close to|거의 ~할 뻔하다|
+come from|~ 출신이다, ~에서 나오다|
+come in handy|쓸모 있다|
+come into play|작용하기 시작하다|
+come of age|성년이 되다, 성숙하다|
+come off|떨어지다, 성공하다|
+come to|의식을 되찾다, (합계가) ~이 되다|
+come to light|밝혀지다|
+come to terms with|~을 받아들이다, ~와 타협하다|
+consider a as b|A를 B로 여기다|
+contrary to popular belief|일반적인 믿음과는 반대로|
+cost an arm and a leg|엄청나게 비싸다|
+count for much|중요하다|
+cross one's mind|생각이 떠오르다|
+cry over spilt milk|이미 엎질러진 물을 후회하다|
+cut corners|절차를 생략하다, 대충 하다|
+cut short|중단시키다, 단축하다|
+date back to|~까지 거슬러 올라가다|
+day after day|날마다|
+day by day|나날이|
+day in and day out|매일, 허구한 날|
+deal in|~을 거래하다|
+decide against|~하지 않기로 결정하다|
+depend upon|~에 의존하다|
+devote oneself to|~에 전념하다|
+die down|잦아들다|
+do harm|해를 끼치다|
+do a favor|부탁을 들어주다|
+do the dishes|설거지하다|
+down to earth|현실적인|
+draw a conclusion|결론을 내리다|
+draw attention to|~에 관심을 끌다|
+draw on|~을 이용하다, 의지하다|
+draw up|작성하다, (차가) 멈추다|
+dress up|차려입다|
+drive a crazy|A를 미치게 하다|
+drop a line|짧은 편지를 쓰다|
+dry up|말라 버리다, 고갈되다|
+each and every|하나하나 모두|
+ease off|누그러지다|
+eat up|다 먹어 치우다|
+end in|결국 ~이 되다|
+enter into|~을 시작하다, 체결하다|
+every now and then|때때로|
+every so often|가끔|
+every time|~할 때마다|
+except that|~이라는 것 외에는|
+fade away|사라지다, 희미해지다|
+fall for|~에 반하다, ~에 속다|
+fall into|~에 빠지다, ~으로 나뉘다|
+fall prey to|~의 희생물이 되다|
+fall under|~에 해당하다|
+far and away|훨씬, 단연|
+feed on|~을 먹고 살다|
+feel at home|편안하게 느끼다|
+feel sorry for|~을 안쓰럽게 여기다|
+fight off|물리치다|
+fill a with b|A를 B로 채우다|
+find one's way|길을 찾아가다|
+first and foremost|무엇보다도|
+fit in|어울리다, 들어맞다|
+for ages|오랫동안|
+for all|~에도 불구하고|
+for certain|확실히|
+for fear of|~을 두려워하여|
+for one's part|~로서는|
+for short|줄여서|
+for sure|확실히|
+for the better|좋은 쪽으로|
+for the worse|나쁜 쪽으로|
+free from|~이 없는|
+from the bottom of one's heart|진심으로|
+from then on|그때부터 계속|
+gain weight|체중이 늘다|
+get a across|A를 이해시키다|
+get ahead|앞서다, 성공하다|
+get around|돌아다니다, 피하다|
+get around to|~할 시간을 내다|
+get back|돌아오다, 되찾다|
+get down to|~에 착수하다|
+get even with|~에게 앙갚음하다|
+get in the way|방해가 되다|
+get out of|~에서 나가다, 빠져나가다|
+get over with|끝내 버리다|
+get the better of|~을 이기다|
+get together|모이다|
+get up|일어나다|
+give a hand|도와주다|
+give credit for|~을 인정하다|
+give it a try|한번 해 보다|
+give one's word|약속하다|
+go about|~을 시작하다, 처리하다|
+go after|~을 추구하다, 뒤쫓다|
+go against|~에 어긋나다, 반대하다|
+go astray|길을 잃다, 타락하다|
+go bankrupt|파산하다|
+go down|내려가다, 줄다|
+go hand in hand|밀접하게 관련되다|
+go into|~을 조사하다, ~에 들어가다|
+go on a diet|다이어트를 하다|
+go out of business|폐업하다|
+go to great lengths|무슨 짓이든 하다, 많은 노력을 하다|
+go up|오르다, 증가하다|
+go with|~와 어울리다|
+go without|~ 없이 지내다|
+grow out of|(습관 등을) 벗어나다, ~에서 생기다|
+hand in hand|손잡고, 밀접하게|
+hang around|어슬렁거리다|
+hang on|기다리다, 꽉 잡다|
+have a word with|~와 잠깐 이야기하다|
+have an effect on|~에 영향을 미치다|
+have an impact on|~에 영향을 미치다|
+have access to|~에 접근할 수 있다|
+have in common|공통점이 있다|
+have no idea|전혀 모르다|
+have trouble -ing|~하는 데 어려움을 겪다|
+head off|막다, 저지하다|
+hit the books|열심히 공부하다|
+hit the road|떠나다, 출발하다|
+hold true|사실이다, 유효하다|
+hope for|~을 바라다|
+in a row|연속으로|
+in a nutshell|간단히 말하면|
+in a word|한마디로|
+in abundance|풍부하게|
+in all|모두, 통틀어|
+in an effort to|~하려는 노력으로|
+in bulk|대량으로|
+in calm|침착하게|
+in charge|책임을 맡은|
+in comparison|비교하면|
+in consequence|그 결과|
+in debt|빚을 진|
+in depth|깊이 있게, 철저하게|
+in excess of|~을 초과하여|
+in exchange for|~ 대신에, ~와 교환으로|
+in fashion|유행하는|
+in full|전부, 생략하지 않고|
+in good shape|건강한, 상태가 좋은|
+in good condition|상태가 좋은|
+in hand|손에 쥔, 진행 중인|
+in harmony with|~와 조화를 이루어|
+in itself|그 자체로|
+in large part|대부분|
+in line with|~와 일치하여|
+in memory of|~을 기념하여|
+in need|어려움에 처한|
+in no time|곧, 즉시|
+in one's shoes|~의 입장이 되어|
+in order|순서대로, 정돈된|
+in order to|~하기 위해|
+in part|부분적으로|
+in progress|진행 중인|
+in question|문제의, 해당하는|
+in shape|건강한|
+in sum|요컨대|
+in tears|울면서|
+in that|~라는 점에서|
+in the absence of|~이 없을 때, ~이 없어서|
+in the course of|~ 동안에|
+in the dark|어둠 속에서, 모르는|
+in the distance|멀리서|
+in the event of|~할 경우에는|
+in the face of|~에 직면하여, ~에도 불구하고|
+in the first place|우선, 애초에|
+in the form of|~의 형태로|
+in the future|미래에|
+in the light of|~에 비추어|
+in the past|과거에|
+in the short term|단기적으로|
+in the wild|야생에서|
+in theory|이론상으로는|
+in this regard|이 점에서|
+in tune with|~와 조화를 이루어|
+inside out|뒤집어, 속속들이|
+it is no use -ing|~해도 소용없다|
+it takes a to b|B하는 데 A가 걸리다, 필요하다|
+jump to conclusions|성급하게 결론을 내리다|
+just around the corner|바로 가까이에, 임박한|
+just in case|만일에 대비해서|
+keep a in check|A를 억제하다|
+keep a promise|약속을 지키다|
+keep a diary|일기를 쓰다|
+keep away from|~을 멀리하다|
+keep fit|건강을 유지하다|
+keep in shape|몸매를 유지하다|
+keep one's word|약속을 지키다|
+keep quiet|조용히 하다|
+keep to oneself|혼자 지내다, 비밀로 하다|
+kill time|시간을 때우다|
+know better than to|~할 만큼 어리석지 않다|
+lag behind|뒤처지다|
+lay out|배치하다, 제시하다|
+lead a life|삶을 살다|
+learn from|~에게서 배우다|
+leave a alone|A를 내버려 두다|
+leave for|~으로 떠나다|
+lend a hand|도와주다|
+let in|들어오게 하다|
+let off|봐주다, 내려 주다|
+let out|내보내다, (소리를) 내다|
+lie down|눕다|
+light up|밝아지다, 불을 켜다|
+line up|줄을 서다, 정렬하다|
+listen to|~을 듣다|
+live with|~을 참고 받아들이다, ~와 함께 살다|
+lock up|가두다, 잠그다|
+look around|둘러보다|
+look like|~처럼 보이다|
+look on|구경하다|
+look to|~에 의지하다, ~을 기대하다|
+lose face|체면을 잃다|
+lose one's way|길을 잃다|
+lose touch with|~와 연락이 끊기다|
+major in|~을 전공하다|
+make a mistake|실수하다|
+make a point of -ing|반드시 ~하다|
+make a reservation|예약하다|
+make an appointment|약속을 잡다|
+make do with|~으로 때우다, 견디다|
+make it a rule to|~하는 것을 규칙으로 삼다|
+make oneself at home|편하게 지내다|
+make way for|~에 길을 내주다|
+mean to|~할 작정이다|
+meet the needs|요구를 충족시키다|
+mess up|망치다, 엉망으로 만들다|
+might as well|~하는 편이 낫다|
+miss out on|~을 놓치다|
+mix up|혼동하다, 섞다|
+more and more|점점 더|
+more often than not|대개, 자주|
+move in|이사 들어오다|
+move out|이사 나가다|
+much less|하물며 ~은 아니다|
+narrow down|좁히다|
+needless to say|말할 필요도 없이|
+next door|옆집에|
+no less than|~만큼이나, 자그마치|
+no more than|단지, 겨우|
+none other than|다름 아닌 바로|
+not always|항상 ~한 것은 아니다|
+not necessarily|반드시 ~인 것은 아닌|
+not to say|~라고는 할 수 없지만|
+nothing less than|바로 ~인|
+now that|~이니까|
+of importance|중요한|
+of use|쓸모 있는|
+of value|가치 있는|
+off the record|비공식적으로|
+on and on|계속해서|
+on behalf|대신하여|
+on display|전시된|
+on edge|초조한|
+on hand|가까이에, 출석하여|
+on occasion|가끔|
+on one's own|혼자서, 스스로|
+on schedule|예정대로|
+on second thought|다시 생각해 보니|
+on the basis of|~을 기반으로|
+on the move|이동 중인, 활발한|
+on the rise|증가하는|
+on the way|도중에|
+on track|순조롭게 진행 중인|
+once and for all|딱 잘라서, 최종적으로|
+one after another|차례로|
+open up|열다, 마음을 터놓다|
+other than|~ 외에|
+out of breath|숨이 찬|
+out of place|어울리지 않는|
+out of stock|품절된|
+out of the blue|갑자기, 난데없이|
+out of the ordinary|특이한|
+out of work|실직한|
+over time|시간이 지나면서|
+pass through|통과하다, 겪다|
+pay a visit|방문하다|
+pay for|~의 대가를 치르다, 지불하다|
+pay tribute to|~에 경의를 표하다|
+pick on|괴롭히다, 트집 잡다|
+pile up|쌓이다|
+play down|축소하다, 경시하다|
+plenty of|많은|
+point of view|관점|
+pose a threat|위협이 되다|
+pull off|해내다|
+pull through|회복하다, 극복하다|
+put an end to|~을 끝내다|
+put emphasis on|~을 강조하다|
+put into practice|실행에 옮기다|
+put together|조립하다, 모으다|
+quite a few|상당수의|
+rain or shine|날씨에 관계없이, 무슨 일이 있어도|
+reach out|손을 뻗다, 연락하다|
+read between the lines|숨은 뜻을 읽다|
+rest on|~에 달려 있다, 의지하다|
+right away|즉시|
+ring a bell|들어 본 기억이 나다|
+roll up|걷어 올리다|
+run a risk|위험을 무릅쓰다|
+run away|도망치다|
+run for|~에 출마하다|
+run late|늦어지다|
+rush hour|러시아워, 혼잡 시간|
+save up|저축하다|
+say goodbye to|~에게 작별 인사를 하다|
+search for|~을 찾다|
+see through|간파하다|
+sell out|매진되다|
+send out|발송하다|
+serve as|~의 역할을 하다|
+set an example|모범을 보이다|
+set free|풀어 주다|
+set in|시작되다|
+settle in|적응하다|
+shake hands|악수하다|
+shed light on|~을 밝히다, 해명하다|
+show around|구경시켜 주다|
+shy away from|~을 피하다|
+sit up|자지 않고 있다, 똑바로 앉다|
+slow down|속도를 줄이다|
+so as to|~하기 위해서|
+so to speak|말하자면|
+something like|~ 같은 것|
+speak ill of|~을 험담하다|
+speak of|~에 대해 말하다|
+spend a on b|A를 B에 쓰다|
+spring up|갑자기 생겨나다|
+stand a chance|가능성이 있다|
+stay away from|~을 멀리하다|
+stay in shape|건강을 유지하다|
+stay out of|~에 관여하지 않다|
+step down|사임하다|
+step in|개입하다|
+stick out|튀어나오다, 두드러지다|
+stick with|~을 계속하다|
+stumble upon|우연히 발견하다|
+take a break|휴식을 취하다|
+take a chance|모험을 하다|
+take a look at|~을 보다|
+take a risk|위험을 무릅쓰다|
+take action|조치를 취하다|
+take apart|분해하다|
+take back|취소하다, 반품하다|
+take effect|효력을 발생하다|
+take in|받아들이다, 섭취하다, 속이다|
+take into consideration|~을 고려하다|
+take measures|조치를 취하다|
+take notes|필기하다|
+take notice of|~에 주목하다|
+take pains|수고하다, 애쓰다|
+take pride in|~을 자랑스러워하다|
+take root|뿌리를 내리다|
+take seriously|진지하게 받아들이다|
+take steps|조치를 취하다|
+take the initiative|주도권을 잡다|
+take time|시간이 걸리다|
+talk a into b|A를 설득해서 B하게 하다|
+talk a out of b|A를 설득해서 B하지 않게 하다|
+tap into|~을 활용하다|
+tear down|허물다|
+tell the difference|차이를 구별하다|
+that is to say|즉, 다시 말해|
+the other day|며칠 전에|
+the rest of|~의 나머지|
+these days|요즘|
+think twice|신중히 생각하다|
+throw up|토하다|
+tie up|묶다, 꼼짝 못하게 하다|
+to begin with|우선, 첫째로|
+to one's surprise|놀랍게도|
+to the point|적절한, 요점을 찌르는|
+trace back to|~까지 거슬러 올라가다|
+trade off|맞바꾸다, 절충하다|
+turn around|돌아서다, 호전되다|
+turn away|돌려보내다, 외면하다|
+turn over|뒤집다, 넘기다|
+under control|통제되는|
+under construction|공사 중인|
+under no circumstances|어떤 경우에도 ~ 않다|
+under pressure|압박을 받는|
+under way|진행 중인|
+up and down|위아래로, 오르락내리락|
+up to date|최신의|
+upside down|거꾸로|
+vary from a to b|A에서 B까지 다양하다|
+wash away|씻어 내다|
+watch over|지켜보다, 보살피다|
+what is more|게다가|
+when it comes down to it|결국, 요컨대|
+whether a or b|A이든 B이든|
+win over|설득하다, 자기편으로 만들다|
+wipe out|전멸시키다, 완전히 없애다|
+with ease|쉽게|
+with the exception of|~을 제외하고|
+without delay|지체 없이|
+without doubt|의심할 여지 없이|
+word for word|한 마디 한 마디, 그대로|
+work on|~에 공을 들이다, 작업하다|
+worry about|~을 걱정하다|
+wrap up|마무리하다|
+yield to|~에 굴복하다, 양보하다|
+abbreviate|v. 줄여 쓰다, 단축하다|
+abbreviation|n. 약어, 생략|
+abdomen|n. 배, 복부|
+abide|v. 참다, 견디다, 머무르다|
+abnormality|n. 이상, 기형|
+abolition|n. 폐지|
+abound|v. 풍부하다, 많이 있다|
+absenteeism|n. 무단결석, 결근|
+abstain|v. 삼가다, 기권하다|
+absurdity|n. 불합리, 어리석음|
+abundantly|adv. 풍부하게|
+abusive|adj. 모욕적인, 학대하는|
+academically|adv. 학업적으로, 학문적으로|
+accessory|n. 액세서리, 부속품, 공범|
+acclaim|n. 찬사, 갈채, v. 찬사를 보내다|
+accountability|n. 책임, 의무|
+accountant|n. 회계사|
+accumulative|adj. 누적되는|
+accusatory|adj. 비난하는|
+acid rain|n. 산성비|
+acknowledgment|n. 인정, 감사|
+acoustic|adj. 음향의, 청각의|
+acquit|v. 무죄를 선고하다|
+activation|n. 활성화|
+acupuncture|n. 침술|
+adaptable|adj. 적응할 수 있는|
+addictive|adj. 중독성의|
+additive|n. 첨가물|
+adept|adj. 능숙한|be adept at=~에 능숙하다
+adherence|n. 고수, 준수|
+adjacent|adj. 인접한, 가까운|
+adjoin|v. 인접하다|
+administrative|adj. 관리의, 행정의|
+admirer|n. 숭배자, 팬|
+adorn|v. 꾸미다, 장식하다|
+adrenaline|n. 아드레날린|
+advent|n. 출현, 도래|
+adversary|n. 적, 상대방|
+adversity|n. 역경|
+advisable|adj. 바람직한, 권할 만한|
+advisory|adj. 자문의, 고문의|
+advocacy|n. 옹호, 지지|
+aerial|adj. 공중의, 항공의|
+aerobic|adj. 유산소의|
+affiliate|v. 제휴하다, 가입시키다, n. 계열사|
+affirm|v. 단언하다, 확언하다|
+affirmative|adj. 긍정의, 동의하는|
+affluent|adj. 부유한, 풍부한|
+afflict|v. 괴롭히다|
+aftermath|n. 여파, 결과|
+aggravate|v. 악화시키다, 화나게 하다|
+aggregate|n. 총합, adj. 총계의, v. 합계하다|
+agile|adj. 민첩한, 기민한|
+agility|n. 민첩성|
+agitate|v. 동요시키다, 선동하다|
+agony|n. 극심한 고통|
+agrarian|adj. 농업의, 토지의|
+ailment|n. 질병, 병|
+airborne|adj. 공기로 운반되는, 비행 중인|
+alienate|v. 소외시키다, 멀어지게 하다|
+alienation|n. 소외|
+align|v. 정렬하다, 일치시키다|
+allege|v. (증거 없이) 주장하다|
+alleged|adj. 주장된, 혐의를 받는|
+allegedly|adv. 주장한 바에 의하면|
+alleviate|v. 완화하다, 덜다|
+allot|v. 할당하다, 배분하다|
+allude|v. 암시하다, 넌지시 말하다|allude to=~을 암시하다
+allure|n. 매력, v. 유혹하다|
+amass|v. 모으다, 축적하다|
+ambivalent|adj. 양면적인, 상반된 감정을 가진|
+amenity|n. 편의 시설|
+amiable|adj. 상냥한, 붙임성 있는|
+amid|prep. ~의 한가운데에, ~ 중에|
+amplify|v. 증폭시키다, 확대하다|
+analogous|adj. 유사한|
+analytical|adj. 분석적인|
+anatomy|n. 해부학, 구조|
+anchor|n. 닻, 앵커, v. 정박시키다, 고정하다|
+animate|v. 생기를 불어넣다, adj. 살아 있는|
+annex|v. 합병하다, n. 별관|
+annihilate|v. 전멸시키다|
+annotate|v. 주석을 달다|
+anomaly|n. 이례, 변칙|
+antagonist|n. 적대자, 반대자|
+antarctic|adj. 남극의|
+antibiotic|n. 항생제|
+antibody|n. 항체|
+antidote|n. 해독제, 해결책|
+antiquity|n. 고대, 유물|
+antisocial|adj. 반사회적인, 비사교적인|
+apathy|n. 무관심, 냉담|
+appall|v. 질겁하게 하다|
+appalling|adj. 끔찍한, 형편없는|
+appease|v. 달래다, 진정시키다|
+append|v. 덧붙이다, 첨부하다|
+appetizer|n. 전채 요리|
+apprehend|v. 체포하다, 이해하다|
+apprehension|n. 걱정, 불안, 체포|
+apprehensive|adj. 걱정하는, 불안한|
+apprentice|n. 견습생, 도제|
+aquatic|adj. 물의, 수생의|
+arbitrarily|adv. 임의로, 독단적으로|
+archaic|adj. 고대의, 구식의|
+archipelago|n. 군도|
+arctic|adj. 북극의|
+ardent|adj. 열렬한, 열정적인|
+arduous|adj. 몹시 힘든|
+arid|adj. 매우 건조한, 메마른|
+aristocrat|n. 귀족|
+arms|n. 무기|
+array|n. 배열, 다수, v. 배열하다|
+arrogance|n. 오만|
+articulation|n. 표현, 발음, 관절|
+artisan|n. 장인, 기능 보유자|
+ascertain|v. 확인하다, 알아내다|
+ascribe|v. ~의 탓으로 돌리다|ascribe A to B=A를 B의 탓으로 돌리다
+aspiring|adj. 장차 ~가 되려는, 포부가 있는|
+assassinate|v. 암살하다|
+assent|n. 동의, v. 동의하다|
+assimilate|v. 동화하다, 흡수하다|
+assimilation|n. 동화, 흡수|
+astound|v. 크게 놀라게 하다|
+astray|adv. 길을 잃고|go astray=길을 잃다
+asylum|n. 망명, 보호 시설|
+asymmetry|n. 비대칭|
+atheist|n. 무신론자|
+atrocity|n. 잔학 행위|
+attentively|adv. 주의 깊게|
+attest|v. 증명하다|
+attic|n. 다락방|
+attribution|n. 귀인, 속성 부여|
+audible|adj. 들리는|
+audit|n. 회계 감사, v. 감사하다|
+augment|v. 늘리다, 증가시키다|
+auspicious|adj. 상서로운, 길조의|
+austere|adj. 엄격한, 소박한|
+authenticity|n. 진짜임, 진정성|
+authoritarian|adj. 권위주의적인|
+authoritative|adj. 권위 있는|
+autograph|n. (유명인의) 사인|
+avail|n. 이익, v. 도움이 되다|to no avail=헛되이
+avalanche|n. 눈사태, 쇄도|
+avert|v. 피하다, 막다, (눈을) 돌리다|
+aviation|n. 항공|
+avid|adj. 열렬한, 열심인|
+awaken|v. 깨우다, 일깨우다|
+awfully|adv. 몹시, 지독하게|
+axis|n. 축|
+backbone|n. 척추, 중추|
+backlash|n. 반발|
+baffle|v. 당황하게 하다|
+balcony|n. 발코니|
+bait|n. 미끼|
+bamboo|n. 대나무|
+banish|v. 추방하다|
+banner|n. 현수막|
+banquet|n. 연회|
+barbarian|n. 야만인|
+barren|adj. 척박한, 불모의|
+barter|n. 물물 교환, v. 물물 교환하다|
+batch|n. 한 묶음, 일괄|
+bead|n. 구슬|
+beforehand|adv. 미리|
+behold|v. 보다|
+belittle|v. 얕잡아 보다, 하찮게 여기다|
+beloved|adj. 사랑받는, 소중한|
+benevolent|adj. 자비로운, 인정 많은|
+bequeath|v. 유증하다, 물려주다|
+bewilder|v. 당황하게 하다|
+bilingual|adj. 2개 국어를 하는|
+biodiversity|n. 생물 다양성|
+biochemical|adj. 생화학의|
+biodegradable|adj. 생분해성의|
+blatant|adj. 노골적인, 뻔한|
+bleak|adj. 암울한, 황량한|
+blister|n. 물집|
+blizzard|n. 눈보라|
+bloodstream|n. 혈류|
+blueprint|n. 청사진, 계획|
+bluntly|adv. 직설적으로|
+blush|v. 얼굴을 붉히다|
+bodily|adj. 신체의|
+bolster|v. 강화하다, 북돋우다|
+bombard|v. 퍼붓다, 폭격하다|
+bondage|n. 속박|
+bonfire|n. 모닥불|
+booming|adj. 호황의, 쾅 하고 울리는|
+botany|n. 식물학|
+bountiful|adj. 풍부한, 너그러운|
+bout|n. 한바탕, (병의) 발병|
+boycott|n. 불매 운동, v. 불매 운동을 하다|
+brag|v. 자랑하다|
+breach|n. 위반, 파괴, v. 위반하다|
+breadth|n. 폭, 너비|
+breakage|n. 파손|
+breathtaking|adj. 숨이 막히는 듯한, 놀라운|
+breeding|n. 번식, 사육|
+bribe|n. 뇌물, v. 뇌물을 주다|
+brink|n. 직전, 가장자리|on the brink of=~ 직전에
+brittle|adj. 부서지기 쉬운|
+brochure|n. 소책자|
+brutality|n. 잔인성|
+buffer|n. 완충 장치, 완충물|
+bulky|adj. 부피가 큰|
+burdensome|adj. 부담스러운|
+burrow|n. 굴, v. 굴을 파다|
+bypass|v. 우회하다, 무시하다, n. 우회로|
+byproduct|n. 부산물|
+calamity|n. 재앙, 재난|
+calcium|n. 칼슘|
+calibrate|v. 눈금을 매기다, 조정하다|
+calligraphy|n. 서예|
+camouflage|n. 위장, v. 위장하다|
+candid|adj. 솔직한|
+canine|adj. 개의|
+canopy|n. 덮개, 숲의 윗부분|
+captivate|v. 사로잡다, 매혹하다|
+captive|n. 포로, adj. 사로잡힌|
+captivity|n. 감금, 사로잡힘|in captivity=사육 상태에서
+carbohydrate|n. 탄수화물|
+cardiac|adj. 심장의|
+caregiver|n. 돌보는 사람, 간병인|
+caricature|n. 풍자 만화, 캐리커처|
+carnivore|n. 육식 동물|
+carnivorous|adj. 육식성의|
+cartoonist|n. 만화가|
+cascade|n. 작은 폭포, v. 폭포처럼 흐르다|
+casualty|n. 사상자, 피해자|
+catalyst|n. 촉매, 촉매제|
+categorize|v. 분류하다|
+caterpillar|n. 애벌레|
+cathedral|n. 대성당|
+causal|adj. 인과의|
+cavity|n. 구멍, 충치|
+celestial|adj. 하늘의, 천체의|
+censor|v. 검열하다, n. 검열관|
+censorship|n. 검열|
+centralize|v. 중앙 집중화하다|
+cereal|n. 곡물, 시리얼|
+certify|v. 증명하다, 자격증을 주다|
+chamber|n. 방, 회의실, 의회|
+charitable|adj. 자선의, 너그러운|
+chatter|v. 수다 떨다|
+checkup|n. 건강 검진|
+chronological|adj. 연대순의|
+chronically|adv. 만성적으로|
+chunk|n. 덩어리, 상당한 양|
+circumference|n. 둘레, 원주|
+circumvent|v. 피하다, 우회하다|
+civility|n. 정중함, 예의|
+clarification|n. 설명, 해명|
+cleanse|v. 깨끗이 하다|
+clientele|n. 고객층|
+climatic|adj. 기후의|
+clinch|v. 매듭짓다, 성사시키다|
+clutter|n. 잡동사니, v. 어지르다|
+coarse|adj. 거친, 굵은, 상스러운|
+coastline|n. 해안선|
+coexist|v. 공존하다|
+coexistence|n. 공존|
+cognition|n. 인지, 인식|
+coherent|adj. 일관성 있는, 논리적인|
+cohesion|n. 결속, 응집력|
+collaborative|adj. 공동의, 협력하는|
+collectively|adv. 집합적으로, 공동으로|
+colloquial|adj. 구어체의|
+colonial|adj. 식민지의|
+colonize|v. 식민지로 만들다|
+combustion|n. 연소|
+commemorate|v. 기념하다|
+commence|v. 시작하다|
+commend|v. 칭찬하다, 추천하다|
+commentary|n. 논평, 해설|
+commentator|n. 해설자, 논평가|
+commonplace|adj. 아주 흔한, n. 흔한 일|
+communal|adj. 공동의, 공용의|
+commuter|n. 통근자|
+compartment|n. 칸, 구획|
+compatibility|n. 양립성, 호환성|
+compile|v. 편집하다, 모으다|
+complacent|adj. 자기만족적인, 안주하는|
+composite|adj. 합성의, 복합의, n. 합성물|
+composure|n. 침착, 평정|
+comprehensible|adj. 이해할 수 있는|
+compulsive|adj. 강박적인, 충동적인|
+computation|n. 계산|
+conceit|n. 자만심|
+conceivable|adj. 상상할 수 있는|
+concentrated|adj. 집중된, 농축된|
+concession|n. 양보, 인정, 영업권|
+condense|v. 압축하다, 응결시키다|
+condolence|n. 애도, 조의|
+conducive|adj. ~에 도움이 되는|be conducive to=~에 도움이 되다
+confer|v. 수여하다, 상의하다|
+configuration|n. 배열, 구성, 설정|
+confinement|n. 감금, 제한|
+confiscate|v. 압수하다, 몰수하다|
+congregate|v. 모이다|
+conjecture|n. 추측, v. 추측하다|
+connotation|n. 함축, 내포|
+conscientious|adj. 양심적인, 성실한|
+consecutive|adj. 연속적인|
+consensual|adj. 합의에 의한|
+conservationist|n. 환경 보호 활동가|
+consolidate|v. 통합하다, 강화하다|
+conspicuous|adj. 눈에 잘 띄는|
+conspiracy|n. 음모|
+constellation|n. 별자리|
+constituent|n. 구성 요소, 유권자, adj. 구성하는|
+constitutional|adj. 헌법의|
+contemplation|n. 사색, 숙고|
+contend|v. 주장하다, 다투다|contend with=~와 씨름하다
+contention|n. 주장, 논쟁|
+contestant|n. 참가자, 경쟁자|
+contingent|adj. ~에 달려 있는, 우발적인|be contingent on=~에 달려 있다
+contour|n. 윤곽, 등고선|
+contraction|n. 수축, 축약|
+contradictory|adj. 모순되는|
+contrive|v. 고안하다, 꾸미다|
+convene|v. 소집하다, 모이다|
+converge|v. 모이다, 수렴하다|
+convergence|n. 수렴, 집중|
+conversely|adv. 반대로, 역으로|
+convertible|adj. 전환 가능한|
+cordial|adj. 다정한, 진심 어린|
+cornerstone|n. 초석, 기초|
+coronation|n. 대관식|
+corps|n. 군단, 단체|
+corpse|n. 시체|
+correlate|v. 상관관계가 있다|
+corridor|n. 복도, 통로|
+corrosion|n. 부식|
+cosmetic|adj. 화장의, 겉치레의, n. 화장품|
+cosmic|adj. 우주의|
+cosmopolitan|adj. 세계적인, 국제적인|
+counteract|v. 대응하다, 상쇄하다|
+counterfeit|adj. 위조의, n. 위조품|
+counterproductive|adj. 역효과를 낳는|
+courteous|adj. 공손한, 정중한|
+covet|v. 탐내다|
+cozy|adj. 아늑한|
+cram|v. 밀어 넣다, 벼락치기 공부하다|
+cranky|adj. 짜증을 내는|
+credential|n. 자격, 자격증|
+creed|n. 신념, 교리|
+crisp|adj. 바삭바삭한, 상쾌한|
+crooked|adj. 구부러진, 부정직한|
+crucially|adv. 결정적으로|
+crumble|v. 바스러지다, 무너지다|
+cultivated|adj. 경작된, 교양 있는|
+cumbersome|adj. 크고 무거운, 번거로운|
+cumulative|adj. 누적되는|
+cunning|adj. 교활한|
+curator|n. 큐레이터, 관리자|
+curb|v. 억제하다, n. 억제, 연석|
+curiously|adv. 호기심에서, 이상하게도|
+custody|n. 양육권, 구금|
+customary|adj. 관례적인, 습관적인|
+customize|v. 주문 제작하다, 맞추다|
+cutting-edge|adj. 최첨단의|
+cyclical|adj. 순환하는|
+dazzle|v. 눈부시게 하다, 감탄시키다|
+dearth|n. 부족, 결핍|
+debase|v. 떨어뜨리다, 저하시키다|
+debilitate|v. 쇠약하게 하다|
+debut|n. 데뷔, 첫 출연|
+deceased|adj. 사망한|
+decimal|adj. 십진법의, n. 소수|
+decipher|v. 해독하다|
+decisively|adv. 결정적으로, 단호하게|
+declaration|n. 선언, 신고|
+decode|v. 해독하다|
+decompose|v. 분해하다, 부패하다|
+decomposition|n. 분해, 부패|
+deduce|v. 추론하다, 연역하다|
+deduct|v. 공제하다, 빼다|
+deduction|n. 추론, 공제|
+defer|v. 연기하다, 따르다|defer to=~의 의견에 따르다
+defiance|n. 반항, 도전|
+deficient|adj. 부족한, 결핍된|
+deforestation|n. 삼림 벌채|
+defy|v. 반항하다, 무시하다, 불가능하게 하다|
+degenerate|v. 퇴보하다, 악화되다|
+degrade|v. 저하시키다, 비하하다, 분해되다|
+dehydrate|v. 탈수 상태가 되다, 건조시키다|
+dehydration|n. 탈수|
+deity|n. 신|
+delegation|n. 대표단, 위임|
+delinquent|adj. 비행의, 체납된, n. 비행 청소년|
+delusion|n. 망상, 착각|
+democratize|v. 민주화하다|
+demolition|n. 철거, 파괴|
+denote|v. 의미하다, 나타내다|
+denounce|v. 비난하다, 고발하다|
+deplete|v. 고갈시키다|
+depletion|n. 고갈, 감소|
+deploy|v. 배치하다, 사용하다|
+deport|v. 추방하다|
+depreciate|v. 가치가 떨어지다|
+deprivation|n. 박탈, 결핍|
+deregulation|n. 규제 완화|
+deride|v. 조롱하다|
+desalination|n. 담수화|
+descent|n. 하강, 혈통, 내리막|
+desolate|adj. 황량한, 쓸쓸한|
+despise|v. 경멸하다|
+destined|adj. ~할 운명인|
+detain|v. 구금하다, 붙들다|
+detergent|n. 세제|
+detrimental|adj. 해로운|
+devour|v. 게걸스럽게 먹다, 탐독하다|
+dexterity|n. 손재주, 기민함|
+diabetes|n. 당뇨병|
+dichotomy|n. 이분법, 양분|
+dictator|n. 독재자|
+dictatorship|n. 독재|
+diffuse|v. 확산시키다, 퍼뜨리다, adj. 분산된|
+diffusion|n. 확산, 전파|
+dignified|adj. 위엄 있는|
+digress|v. 주제에서 벗어나다|
+dilute|v. 희석하다, 약화시키다|
+diminution|n. 감소|
+dire|adj. 대단히 심각한, 끔찍한|
+disapprove|v. 찬성하지 않다|disapprove of=~에 반대하다
+disarm|v. 무장 해제하다|
+discern|v. 분별하다, 알아차리다|
+discerning|adj. 안목 있는|
+disciple|n. 제자|
+disclosure|n. 폭로, 공개|
+discontent|n. 불만|
+discord|n. 불화, 불일치|
+discourse|n. 담론, 담화|
+discredit|v. 신용을 떨어뜨리다|
+discreet|adj. 신중한, 분별 있는|
+discrepancy|n. 차이, 불일치|
+discrete|adj. 별개의, 분리된|
+discretion|n. 재량, 신중|
+discriminate|v. 차별하다, 구별하다|
+disdain|n. 경멸, v. 경멸하다|
+disguise|v. 변장하다, 숨기다, n. 변장|
+dismal|adj. 우울한, 형편없는|
+dismantle|v. 해체하다, 분해하다|
+dismay|n. 실망, 당황, v. 당황하게 하다|
+disparity|n. 차이, 불균형|
+dispatch|v. 파견하다, 발송하다, n. 파견, 발송|
+dispel|v. 없애다, 떨쳐 버리다|
+dispense|v. 나누어 주다, 조제하다|dispense with=~ 없이 지내다
+disperse|v. 흩어지다, 해산시키다|
+displace|v. 대체하다, 쫓아내다|
+displacement|n. 이동, 대체, 강제 퇴거|
+disposable|adj. 일회용의, 처분 가능한|
+disposition|n. 기질, 성향, 배치|
+disregard|v. 무시하다, n. 무시|
+disrespect|n. 무례, 결례|
+dissatisfaction|n. 불만|
+disseminate|v. 퍼뜨리다, 보급하다|
+dissent|n. 반대 의견, v. 반대하다|
+dissipate|v. 흩어지다, 낭비하다|
+dissolution|n. 해산, 해체, 용해|
+dissuade|v. 단념시키다|dissuade A from -ing=A가 ~하지 않도록 설득하다
+distill|v. 증류하다, 추출하다|
+distinctly|adv. 뚜렷하게, 분명히|
+distraught|adj. 몹시 상심한|
+diverge|v. 갈라지다, 벗어나다|
+divergence|n. 분기, 차이|
+divergent|adj. 다른, 갈라지는|
+diversify|v. 다양화하다|
+divert|v. 방향을 바꾸다, 전환하다, (주의를) 돌리다|
+dividend|n. 배당금, 이익|
+divinity|n. 신성, 신|
+dizzy|adj. 어지러운|
+docile|adj. 유순한, 다루기 쉬운|
+dogma|n. 교리, 독단적 신념|
+dogmatic|adj. 독단적인|
+domesticate|v. 길들이다, 재배하다|
+domestication|n. 가축화, 작물화|
+dormant|adj. 휴면기의, 잠자는|
+downfall|n. 몰락, 붕괴|
+downside|n. 불리한 면, 단점|
+downturn|n. 하락, 침체|
+drastically|adv. 대폭, 극적으로|
+dreadful|adj. 끔찍한, 지독한|
+drowsy|adj. 졸리는|
+dubious|adj. 의심스러운, 수상한|
+durable|adj. 내구성이 있는, 오래가는|
+dwindle|v. 줄어들다|
+dynasty|n. 왕조|
+earnestly|adv. 진지하게, 열심히|
+eccentric|adj. 별난, 괴짜의, n. 괴짜|
+eclectic|adj. 절충적인, 다양한|
+ecstasy|n. 황홀감, 무아지경|
+edible|adj. 먹을 수 있는|
+edifice|n. 건물, 체계|
+efficacy|n. 효능, 효험|
+egalitarian|adj. 평등주의의|
+egocentric|adj. 자기중심적인|
+elated|adj. 크게 기뻐하는|
+elasticity|n. 탄력성|
+electorate|n. 유권자|
+elicit|v. 이끌어 내다, 유도하다|
+eligible|adj. 자격이 있는, 적격의|be eligible for=~할 자격이 있다
+eloquent|adj. 웅변의, 유창한|
+elusive|adj. 찾기 힘든, 이해하기 어려운|
+emancipate|v. 해방하다|
+embark|v. 승선하다, 착수하다|embark on=~에 착수하다
+embed|v. 박아 넣다, 내재시키다|
+embellish|v. 장식하다, 꾸미다|
+emblem|n. 상징, 표장|
+embryo|n. 배아|
+emigrate|v. 이민 가다, 이주하다|
+emigration|n. 이민, 이주|
+eminent|adj. 저명한, 탁월한|
+emotive|adj. 감정을 자극하는|
+empathetic|adj. 공감하는|
+empathize|v. 공감하다|empathize with=~에 공감하다
+emphatic|adj. 강조된, 단호한|
+emulate|v. 모방하다, 본받다|
+enchant|v. 매혹하다|
+enclose|v. 동봉하다, 둘러싸다|
+enclosure|n. 울타리를 친 장소, 동봉물|
+encompass|v. 포함하다, 둘러싸다|
+encyclopedia|n. 백과사전|
+endangerment|n. 위험에 빠뜨림|
+endorse|v. 지지하다, 승인하다, 보증하다|
+endorsement|n. 지지, 보증, 홍보|
+endowment|n. 기부금, 타고난 재능|
+endurance|n. 인내, 지구력|
+engrave|v. 새기다|
+engross|v. 몰두시키다|be engrossed in=~에 몰두하다
+engulf|v. 집어삼키다, 휩싸다|
+enigma|n. 수수께끼|
+enlighten|v. 계몽하다, 이해시키다|
+enlightenment|n. 깨달음, 계몽|
+enlist|v. 입대하다, 협력을 얻다|
+enmity|n. 적대감|
+enrage|v. 격분하게 하다|
+enrollment|n. 등록, 입학|
+ensue|v. 뒤따르다|
+entail|v. 수반하다|
+entangle|v. 얽히게 하다|
+enterprising|adj. 진취적인|
+enthusiast|n. 열광적인 팬, 애호가|
+entice|v. 유인하다, 꾀다|
+entrust|v. 맡기다|entrust A with B=A에게 B를 맡기다
+enumerate|v. 열거하다|
+envious|adj. 부러워하는|be envious of=~을 부러워하다
+envision|v. 상상하다, 마음속에 그리다|
+ephemeral|adj. 수명이 짧은, 덧없는|
+epic|n. 서사시, adj. 서사시적인, 장대한|
+epitome|n. 전형, 요약|
+equate|v. 동일시하다|equate A with B=A를 B와 동일시하다
+equilibrium|n. 평형, 균형|
+equitable|adj. 공평한, 공정한|
+equity|n. 공평, 자기 자본, 주식|
+eradicate|v. 근절하다, 박멸하다|
+erratic|adj. 불규칙한, 변덕스러운|
+erroneous|adj. 잘못된|
+escalate|v. 확대되다, 악화되다|
+escort|v. 호위하다, 바래다주다, n. 호위대|
+esoteric|adj. 난해한, 소수만 이해하는|
+espionage|n. 간첩 행위|
+esteemed|adj. 존경받는|
+ethnicity|n. 민족성|
+etiquette|n. 예의, 에티켓|
+euphoria|n. 행복감, 희열|
+evacuation|n. 피난, 대피|
+evade|v. 피하다, 회피하다|
+evaporation|n. 증발|
+evasion|n. 회피, 탈세|
+evenly|adv. 고르게, 균등하게|
+everlasting|adj. 영원한|
+evict|v. 쫓아내다, 퇴거시키다|
+exacerbate|v. 악화시키다|
+exasperate|v. 몹시 화나게 하다|
+excavate|v. 발굴하다|
+excavation|n. 발굴|
+exceedingly|adv. 대단히, 몹시|
+excerpt|n. 발췌, 인용|
+excrete|v. 배설하다|
+exemplary|adj. 모범적인|
+exemplify|v. 예증하다, ~의 좋은 예가 되다|
+exempt|adj. 면제된, v. 면제하다|be exempt from=~이 면제되다
+exhale|v. 숨을 내쉬다|
+exhaustion|n. 탈진, 고갈|
+exhaustive|adj. 철저한, 완전한|
+exhilarating|adj. 아주 신나는|
+exorbitant|adj. 터무니없는, 과도한|
+expansive|adj. 광범위한, 포괄적인|
+expatriate|n. 국외 거주자|
+expedite|v. 촉진하다|
+expiration|n. 만료|
+explicitly|adv. 명시적으로|
+exponential|adj. 기하급수적인|
+exponentially|adv. 기하급수적으로|
+exquisite|adj. 매우 아름다운, 정교한|
+extant|adj. 현존하는|
+exterminate|v. 몰살하다, 박멸하다|
+extracurricular|adj. 과외의, 정규 교과 외의|
+extravagant|adj. 낭비하는, 사치스러운|
+extrinsic|adj. 외적인, 비본질적인|
+extrovert|n. 외향적인 사람|
+exuberant|adj. 활기 넘치는, 무성한|
+fable|n. 우화|
+facade|n. 건물의 정면, 겉모습|
+facet|n. 측면, 면|
+fallacy|n. 오류, 잘못된 생각|
+fallible|adj. 틀리기 쉬운|
+falsify|v. 위조하다, 반증하다|
+falter|v. 흔들리다, 비틀거리다, 머뭇거리다|
+famished|adj. 몹시 배고픈|
+fanatic|n. 광신자, 열광자|
+fascination|n. 매혹, 매력|
+fatality|n. 사망자, 치사율|
+fathom|v. 이해하다, 헤아리다|
+feasible|adj. 실현 가능한|
+feasibility|n. 실현 가능성|
+feeble|adj. 아주 약한, 미미한|
+felony|n. 중죄|
+ferment|v. 발효시키다, n. 동요|
+fermentation|n. 발효|
+ferocious|adj. 사나운, 맹렬한|
+fertility|n. 비옥함, 생식력|
+fertilize|v. 비료를 주다, 수정시키다|
+fervent|adj. 열렬한|
+feudal|adj. 봉건 제도의|
+fiddle|v. 만지작거리다, n. 바이올린|
+fidelity|n. 충실, 정확도|
+figurative|adj. 비유적인|
+filial|adj. 자식의|filial piety=효도
+finite|adj. 유한한|
+fiscal|adj. 재정의, 회계의|
+fishery|n. 어업, 어장|
+fixation|n. 집착, 고정|
+flammable|adj. 불에 잘 타는, 가연성의|
+flatter|v. 아첨하다, 돋보이게 하다|
+flattery|n. 아첨|
+flaunt|v. 과시하다|
+flawless|adj. 흠 없는, 완벽한|
+fleeting|adj. 순식간의, 덧없는|
+flicker|v. 깜박이다, n. 깜박임|
+flimsy|adj. 얇은, 엉성한, 설득력 없는|
+flip|v. 홱 뒤집다, 넘기다|
+fluctuate|v. 변동하다, 오르내리다|
+fluctuation|n. 변동|
+fluorescent|adj. 형광성의|
+flutter|v. 펄럭이다, 두근거리다|
+foe|n. 적|
+foliage|n. 나뭇잎|
+folklore|n. 민속, 민간전승|
+footage|n. 장면, 화면|
+footprint|n. 발자국, (환경에 미치는) 영향|carbon footprint=탄소 발자국
+forage|v. 먹이를 찾아다니다|
+forefront|n. 선두, 최전선|
+forego|v. 포기하다, 앞서다|
+foremost|adj. 가장 중요한, 최고의|
+foresee|v. 예견하다|
+foreseeable|adj. 예측할 수 있는|
+foresight|n. 선견지명|
+forfeit|v. 몰수당하다, 잃다|
+forge|v. 구축하다, 위조하다, n. 대장간|
+forgery|n. 위조|
+formidable|adj. 가공할, 만만찮은|
+forthcoming|adj. 다가오는, 곧 나올|
+fortify|v. 강화하다, 요새화하다|
+fortress|n. 요새|
+fossil fuel|n. 화석 연료|
+foul|adj. 더러운, 불쾌한, n. 반칙|
+fracture|n. 골절, 균열, v. 골절되다|
+fragmentation|n. 분열, 파편화|
+fragrance|n. 향기, 향수|
+fragrant|adj. 향기로운|
+frail|adj. 노쇠한, 연약한|
+franchise|n. 가맹점, 선거권|
+frantic|adj. 정신없는, 미친 듯한|
+fraudulent|adj. 사기의|
+freight|n. 화물|
+frenzy|n. 광란, 열광|
+frigid|adj. 몹시 추운, 냉담한|
+frivolous|adj. 경박한, 하찮은|
+frontal|adj. 정면의, 앞쪽의|
+frugal|adj. 절약하는, 검소한|
+fruitful|adj. 성과 있는, 열매가 많은|
+fruitless|adj. 성과 없는|
+fumes|n. 매연, 가스|
+furnace|n. 용광로, 난로|
+futile|adj. 헛된, 소용없는|
+galvanize|v. 자극하다, 활기를 띠게 하다|
+garment|n. 의복|
+gauge|n. 계기, 척도, v. 측정하다, 판단하다|
+gender equality|n. 성 평등|
+genealogy|n. 족보, 계보|
+generic|adj. 일반적인, 포괄적인, 상표 등록이 안 된|
+genocide|n. 대량 학살|
+germ|n. 세균, 싹|
+germinate|v. 싹트다, 발아하다|
+gigantic|adj. 거대한|
+gist|n. 요지, 골자|
+glacial|adj. 빙하의, 얼음같이 찬|
+glamorous|adj. 화려한, 매력적인|
+glare|v. 노려보다, 눈부시게 빛나다, n. 노려봄, 눈부신 빛|
+gleam|v. 어슴푸레 빛나다, n. 반짝임|
+glitter|v. 반짝이다|
+gloom|n. 어둠, 우울|
+glorify|v. 미화하다, 찬양하다|
+gorge|n. 협곡|
+gourmet|n. 미식가, adj. 고급의|
+gracious|adj. 상냥한, 품위 있는|
+gradient|n. 경사도, 기울기|
+granary|n. 곡창 지대, 곡물 창고|
+graphic|adj. 생생한, 그래픽의|
+gratify|v. 기쁘게 하다, 만족시키다|
+gratification|n. 만족, 충족|delayed gratification=만족 지연
+gravitate|v. 끌리다|gravitate toward=~에 끌리다
+gravitational|adj. 중력의|
+graze|v. 풀을 뜯다, 스치다|
+grievance|n. 불만, 고충|
+grim|adj. 암울한, 엄숙한|
+groan|v. 신음하다, n. 신음|
+groundbreaking|adj. 획기적인|
+grumble|v. 투덜거리다|
+guise|n. 외관, 겉모습|under the guise of=~을 가장하여
+gullible|adj. 잘 속는|
+gust|n. 돌풍|
+habitual|adj. 습관적인|
+hallmark|n. 특징, 품질 보증 마크|
+hallucination|n. 환각|
+hamper|v. 방해하다|
+handful|n. 한 줌, 소수|
+handicraft|n. 수공예|
+haphazard|adj. 무계획적인, 되는 대로의|
+harass|v. 괴롭히다|
+harassment|n. 괴롭힘|
+hardy|adj. 강인한, 내한성의|
+harness|v. 이용하다, 마구를 채우다, n. 마구|
+hasten|v. 재촉하다, 서두르다|
+hatch|v. 부화하다, (계획을) 꾸미다|
+haughty|adj. 오만한|
+haul|v. 끌다, 운반하다|
+hazardous|adj. 위험한|
+headway|n. 진전|make headway=진전을 보이다
+hectic|adj. 정신없이 바쁜|
+hedge|n. 울타리, 대비책, v. 대비하다|
+heed|v. 주의를 기울이다, n. 주의|
+hefty|adj. 무거운, 많은|
+hemisphere|n. 반구|
+herbivore|n. 초식 동물|
+hereditary|adj. 유전적인, 세습되는|
+heredity|n. 유전|
+heresy|n. 이단|
+heroism|n. 영웅적 행위|
+heterogeneous|adj. 이질적인, 다양한|
+heuristic|adj. 발견에 도움이 되는, n. 어림짐작|
+hibernate|v. 동면하다|
+hibernation|n. 동면|
+hideous|adj. 끔찍한, 흉측한|
+hinder|v. 방해하다, 저해하다|
+hindrance|n. 방해, 장애|
+hindsight|n. 뒤늦은 깨달음|in hindsight=돌이켜 보면
+hinge|n. 경첩, v. ~에 달려 있다|hinge on=~에 달려 있다
+holistic|adj. 전체론적인, 총체적인|
+homogeneous|adj. 동질의, 균질의|
+honorable|adj. 명예로운|
+hormonal|adj. 호르몬의|
+hospitable|adj. 친절한, 환대하는|
+hospitalize|v. 입원시키다|
+hostage|n. 인질|
+humane|adj. 인도적인, 자비로운|
+humanitarian|adj. 인도주의적인, n. 인도주의자|
+humanities|n. 인문학|
+humiliate|v. 굴욕감을 주다|
+humiliation|n. 굴욕|
+humility|n. 겸손|
+hunch|n. 예감, 직감|
+hybrid|n. 잡종, 혼합물, adj. 혼합의|
+hydrate|v. 수분을 공급하다|
+hypocrisy|n. 위선|
+hypocrite|n. 위선자|
+hypothesize|v. 가설을 세우다|
+hypothetical|adj. 가설의, 가정의|
+hysteria|n. 히스테리, 광란|
+iconic|adj. 상징적인, 아이콘의|
+idealism|n. 이상주의|
+idealistic|adj. 이상주의적인|
+idealize|v. 이상화하다|
+idiom|n. 숙어, 관용구|
+idiosyncratic|adj. 특유한, 기이한|
+idol|n. 우상|
+ignite|v. 불을 붙이다, 점화하다, 촉발하다|
+illegible|adj. 읽기 어려운|
+illegitimate|adj. 불법의, 사생아의|
+illiterate|adj. 문맹의, 글을 모르는|
+illiteracy|n. 문맹|
+illogical|adj. 비논리적인|
+illusory|adj. 환상에 불과한|
+imbalance|n. 불균형|
+immaterial|adj. 중요하지 않은, 무형의|
+immeasurable|adj. 헤아릴 수 없는|
+immensely|adv. 엄청나게|
+imminent|adj. 임박한|
+immobile|adj. 움직이지 않는|
+immoral|adj. 부도덕한|
+immortal|adj. 불멸의|
+immunity|n. 면역, 면제|
+impartial|adj. 공정한, 편견 없는|
+impasse|n. 막다른 상황, 교착 상태|
+impeccable|adj. 흠 잡을 데 없는|
+impede|v. 방해하다|
+impediment|n. 장애|
+imperial|adj. 제국의, 황제의|
+imperialism|n. 제국주의|
+impersonal|adj. 비인격적인, 개인과 관계없는|
+impetus|n. 자극, 추진력|
+implant|v. 심다, 이식하다, n. 이식물|
+implausible|adj. 믿기 어려운|
+impoverished|adj. 빈곤한|
+imprecise|adj. 부정확한|
+imprint|n. 자국, 흔적, v. 각인시키다|
+improbable|adj. 있을 것 같지 않은|
+impromptu|adj. 즉흥적인|
+improper|adj. 부적절한|
+improvise|v. 즉흥적으로 하다|
+impudent|adj. 뻔뻔한, 무례한|
+inaccessible|adj. 접근하기 어려운|
+inactive|adj. 활동하지 않는|
+inadvertently|adv. 무심코, 우연히|
+inanimate|adj. 무생물의|
+inappropriate|adj. 부적절한|
+inaugurate|v. 취임시키다, 개시하다|
+inborn|adj. 타고난|
+incapable|adj. ~할 수 없는|be incapable of=~할 수 없다
+incarnation|n. 화신, 구현|
+incessant|adj. 끊임없는|
+incidence|n. 발생률, 발생 정도|
+incision|n. 절개|
+incite|v. 선동하다, 자극하다|
+incoherent|adj. 일관성 없는|
+incompatible|adj. 양립할 수 없는|
+incompetent|adj. 무능한|
+incomplete|adj. 불완전한|
+incomprehensible|adj. 이해할 수 없는|
+inconceivable|adj. 상상할 수 없는|
+inconsistent|adj. 일관성 없는, 모순되는|
+inconvenience|n. 불편, v. 불편하게 하다|
+inconvenient|adj. 불편한|
+incorrectly|adv. 잘못되게|
+increment|n. 증가, 증가량|
+incremental|adj. 증가하는, 점진적인|
+incur|v. (손실 등을) 초래하다, 입다|
+incurable|adj. 불치의|
+indebted|adj. 빚진, 신세를 진|be indebted to=~에게 신세를 지다
+indefinitely|adv. 무기한으로|
+indicative|adj. 나타내는, 암시하는|be indicative of=~을 나타내다
+indict|v. 기소하다|
+indignation|n. 분개|
+indispensable|adj. 필수적인, 없어서는 안 될|
+indistinguishable|adj. 구별할 수 없는|
+induction|n. 귀납법, 유도, 취임|
+indulgence|n. 탐닉, 관대함|
+industrious|adj. 근면한|
+industrialization|n. 산업화|
+ineffective|adj. 효과 없는|
+inefficient|adj. 비효율적인|
+inept|adj. 서투른|
+inert|adj. 비활성의, 움직이지 않는|
+inertia|n. 관성, 무력증|
+inevitability|n. 불가피성|
+inexorable|adj. 거침없는, 막을 수 없는|
+inexpensive|adj. 비싸지 않은|
+inexplicable|adj. 설명할 수 없는|
+infamous|adj. 악명 높은|
+infancy|n. 유아기, 초창기|
+infest|v. 들끓다, 만연하다|
+infinitely|adv. 무한히, 대단히|
+infinity|n. 무한대|
+inflammation|n. 염증|
+inflate|v. 부풀리다, 과장하다|
+inflict|v. (고통 등을) 가하다|
+influx|n. 유입|
+informative|adj. 유익한, 정보를 주는|
+infringe|v. 침해하다, 위반하다|
+infuriate|v. 격분하게 하다|
+ingenious|adj. 기발한, 독창적인|
+ingenuity|n. 독창성, 재주|
+ingest|v. 섭취하다|
+inhale|v. 숨을 들이쉬다, 흡입하다|
+inhibition|n. 억제, 거리낌|
+inhospitable|adj. 살기 힘든, 불친절한|
+inhumane|adj. 비인간적인|
+injection|n. 주사, 주입|
+innate|adj. 타고난, 선천적인|
+innumerable|adj. 셀 수 없이 많은|
+inquisitive|adj. 호기심이 많은, 캐묻기 좋아하는|
+insane|adj. 미친, 정신 이상의|
+insatiable|adj. 만족할 줄 모르는|
+inscribe|v. 새기다|
+inscription|n. 새겨진 글, 비문|
+insecure|adj. 불안정한, 자신 없는|
+insecurity|n. 불안, 자신 없음|
+insensitive|adj. 무감각한, 둔감한|
+inseparable|adj. 분리할 수 없는|
+insignificant|adj. 사소한, 중요하지 않은|
+insistent|adj. 고집하는, 끈질긴|
+insomnia|n. 불면증|
+instability|n. 불안정|
+instill|v. 주입하다, 서서히 불어넣다|
+instinctively|adv. 본능적으로|
+insulate|v. 단열하다, 절연하다, 보호하다|
+insulation|n. 단열, 절연|
+insulin|n. 인슐린|
+insurmountable|adj. 극복할 수 없는|
+insurgent|n. 반란군|
+intake|n. 섭취, 흡입|
+intangible|adj. 무형의, 만질 수 없는|
+intellectually|adv. 지적으로|
+intelligible|adj. 이해할 수 있는|
+interchangeable|adj. 교환할 수 있는|
+interconnected|adj. 상호 연결된|
+interdependence|n. 상호 의존|
+interdependent|adj. 상호 의존적인|
+interdisciplinary|adj. 학제 간의|
+intermittent|adj. 간헐적인|
+interplay|n. 상호 작용|
+interrogate|v. 심문하다|
+intersection|n. 교차로, 교차점|
+intimacy|n. 친밀함|
+intimidate|v. 겁을 주다, 위협하다|
+intolerable|adj. 견딜 수 없는|
+intolerance|n. 편협, 과민증|
+intoxicate|v. 취하게 하다|
+intricate|adj. 복잡한, 정교한|
+intrigue|v. 흥미를 불러일으키다, n. 음모|
+intriguing|adj. 아주 흥미로운|
+introspection|n. 자기 성찰|
+introvert|n. 내성적인 사람|
+introverted|adj. 내성적인|
+intruder|n. 침입자|
+invalid|adj. 무효한, n. 병약자|
+invariably|adv. 변함없이, 언제나|
+inventory|n. 재고, 목록|
+inverse|adj. 반대의, 역의|
+invert|v. 뒤집다|
+invertebrate|n. 무척추동물|
+invoke|v. 불러일으키다, 들먹이다, 발동하다|
+involuntary|adj. 무의식적인, 비자발적인|
+irrigate|v. 물을 대다, 관개하다|
+irrigation|n. 관개|
+irritable|adj. 짜증을 잘 내는|
+irritation|n. 짜증, 자극|
+irresistible|adj. 저항할 수 없는, 거부할 수 없는|
+irresponsible|adj. 무책임한|
+irreversible|adj. 되돌릴 수 없는|
+itinerary|n. 여행 일정|
+jeopardize|v. 위태롭게 하다|
+jeopardy|n. 위험|in jeopardy=위험에 처한
+jolt|v. 덜컹거리다, 충격을 주다|
+judicial|adj. 사법의, 재판의|
+judicious|adj. 현명한, 신중한|
+juggle|v. 저글링하다, 동시에 하다|
+jurisdiction|n. 관할권, 사법권|
+juvenile|adj. 청소년의, n. 청소년|
+juxtapose|v. 나란히 놓다, 병치하다|
+kin|n. 친척, 친족|
+kinetic|adj. 운동의, 활동적인|
+kinship|n. 친족 관계, 연대감|
+knack|n. 요령, 재주|
+laborious|adj. 힘든, 많은 노력이 필요한|
+lament|v. 애통해하다, 한탄하다, n. 애도|
+landlord|n. 집주인, 지주|
+landslide|n. 산사태, 압도적 승리|
+lapse|n. 실수, 경과, v. 소멸하다, 빠지다|
+latent|adj. 잠재적인, 숨어 있는|
+lateral|adj. 옆의, 측면의|
+lavish|adj. 호화로운, 아끼지 않는, v. 아낌없이 주다|
+lawsuit|n. 소송|
+layman|n. 비전문가, 문외한|
+lease|n. 임대차 계약, v. 임대하다|
+legislate|v. 법률을 제정하다|
+legislature|n. 입법부|
+legitimacy|n. 합법성, 정당성|
+lengthy|adj. 너무 긴, 장황한|
+lenient|adj. 관대한|
+lethal|adj. 치명적인|
+lethargic|adj. 무기력한|
+leverage|n. 영향력, 지렛대 작용, v. 활용하다|
+levy|v. 부과하다, n. 세금|
+liability|n. 책임, 부채, 골칫거리|
+liberation|n. 해방|
+lifeless|adj. 생명 없는, 활기 없는|
+limp|v. 절뚝거리다, adj. 축 늘어진|
+lineage|n. 혈통, 계보|
+linger|v. 남아 있다, 오래 머물다|
+liquidate|v. 청산하다|
+literate|adj. 글을 읽고 쓸 줄 아는|
+livelihood|n. 생계|
+livestock|n. 가축|
+loath|adj. 싫어하는|be loath to=~하기를 꺼리다
+loathe|v. 몹시 싫어하다|
+locomotive|n. 기관차|
+lodge|v. 숙박하다, 제기하다, n. 오두막|
+lofty|adj. 고상한, 높은|
+logistics|n. 물류, 실행 계획|
+loneliness|n. 외로움|
+longitude|n. 경도|
+longitudinal|adj. 경도의, 종단적인|
+lucrative|adj. 수익성이 좋은|
+ludicrous|adj. 터무니없는|
+lull|v. 진정시키다, n. 소강상태|
+luminous|adj. 빛나는, 야광의|
+lure|v. 유혹하다, 꾀다, n. 유혹, 미끼|
+lush|adj. 무성한, 풍부한|
+lyric|n. 서정시, (pl.) 가사, adj. 서정적인|
+magnate|n. 거물, 실력자|
+magnetism|n. 자기, 매력|
+magnification|n. 확대|
+maiden|adj. 처음의, 미혼의, n. 처녀|
+mainland|n. 본토|
+majestic|adj. 장엄한, 위엄 있는|
+majesty|n. 장엄함, 폐하|
+malfunction|n. 오작동, 고장, v. 오작동하다|
+malice|n. 악의|
+malicious|adj. 악의적인|
+malignant|adj. 악성의, 악의에 찬|
+malnutrition|n. 영양실조|
+mammoth|adj. 거대한, n. 매머드|
+mandate|n. 권한, 명령, v. 명령하다, 의무화하다|
+maneuver|n. 책략, 기동, v. 조종하다, 움직이다|
+mania|n. 열광, 광기|
+manifest|v. 나타내다, 드러내다, adj. 명백한|
+manifestation|n. 표현, 징후, 발현|
+manifesto|n. 선언문|
+mantle|n. 맨틀, 망토, 책임|
+marginal|adj. 미미한, 주변부의|
+marginalize|v. 소외시키다|
+maritime|adj. 바다의, 해양의|
+markedly|adv. 현저하게|
+martial|adj. 전쟁의, 군대의|martial arts=무술
+masculine|adj. 남성적인|
+massacre|n. 대학살|
+mastery|n. 숙달, 지배|
+materialism|n. 물질주의|
+materialistic|adj. 물질주의적인|
+maternal|adj. 어머니의, 모성의|
+matrix|n. 모체, 기반, 행렬|
+maxim|n. 격언, 금언|
+meager|adj. 빈약한, 메마른|
+meaningless|adj. 무의미한|
+measurable|adj. 측정할 수 있는|
+medicinal|adj. 약용의, 약효가 있는|
+mediocre|adj. 평범한, 보통 수준의|
+mediocrity|n. 평범함|
+melancholy|n. 우울, adj. 우울한|
+mellow|adj. 부드러운, 원숙한|
+memoir|n. 회고록|
+memorial|n. 기념비, adj. 기념의|
+menace|n. 위협, v. 위협하다|
+mentality|n. 사고방식|
+mercantile|adj. 상업의|
+mercenary|n. 용병|
+mercury|n. 수은|
+merger|n. 합병|
+meticulous|adj. 꼼꼼한, 세심한|
+metabolic|adj. 신진대사의|
+metabolism|n. 신진대사|
+metropolis|n. 대도시, 주요 도시|
+microorganism|n. 미생물|
+migratory|adj. 이주하는|migratory bird=철새
+milestone|n. 중요한 단계, 이정표|
+militant|adj. 호전적인, n. 투사|
+mimic|v. 흉내 내다, 모방하다, n. 흉내쟁이|
+mimicry|n. 흉내, 모방|
+mindset|n. 사고방식|
+miniature|adj. 소형의, n. 축소 모형|
+mining|n. 채굴, 광업|
+mischief|n. 장난, 해악|
+mischievous|adj. 장난이 심한, 해로운|
+misconception|n. 오해, 잘못된 생각|
+misconduct|n. 위법 행위, 비행|
+miser|n. 구두쇠|
+misfortune|n. 불운, 불행|
+misguided|adj. 잘못 이해한, 오도된|
+misinterpret|v. 잘못 해석하다|
+misplace|v. 잘못 두다, 둔 곳을 잊다|
+misrepresent|v. 잘못 전하다, 왜곡하다|
+missionary|n. 선교사|
+mistrust|n. 불신, v. 불신하다|
+misunderstand|v. 오해하다|
+misunderstanding|n. 오해|
+misuse|n. 오용, 남용, v. 오용하다|
+mitigate|v. 완화하다, 경감하다|
+mobilize|v. 동원하다|
+mockery|n. 조롱|
+moderation|n. 절제, 적당함|in moderation=적당히
+modernize|v. 현대화하다|
+modernization|n. 현대화|
+modestly|adv. 겸손하게, 적당히|
+module|n. 모듈, 단위|
+molecular|adj. 분자의|
+momentary|adj. 순간적인|
+momentous|adj. 중대한|
+monarchy|n. 군주제|
+monastery|n. 수도원|
+monetary|adj. 통화의, 금전의|
+monopolize|v. 독점하다|
+monotony|n. 단조로움|
+monumental|adj. 기념비적인, 엄청난|
+moralistic|adj. 교훈적인, 도덕주의적인|
+morbid|adj. 병적인, 소름 끼치는|
+mortgage|n. 담보 대출|
+motif|n. 주제, 모티프|
+motionless|adj. 움직이지 않는|
+mourning|n. 애도|
+mundane|adj. 평범한, 일상적인|
+mutation|n. 돌연변이, 변화|
+mute|adj. 무언의, 소리를 낼 수 없는, v. 소리를 줄이다|
+mutually|adv. 서로, 상호 간에|
+mythology|n. 신화|
+narcissism|n. 자기도취|
+nationalism|n. 민족주의, 국가주의|
+nationwide|adj. 전국적인, adv. 전국적으로|
+naturalist|n. 박물학자|
+nausea|n. 메스꺼움|
+nauseous|adj. 메스꺼운|
+naval|adj. 해군의|
+navigator|n. 항해사|
+needy|adj. 가난한, 궁핍한|
+negligence|n. 부주의, 과실|
+negligent|adj. 부주의한, 태만한|
+negligible|adj. 무시해도 될 정도의, 사소한|
+neutralize|v. 무효화하다, 중화하다|
+newcomer|n. 신참, 새로 온 사람|
+niche|n. 틈새, 적소|
+nimble|adj. 민첩한|
+nitrogen|n. 질소|
+nocturnal|adj. 야행성의, 밤의|
+nomad|n. 유목민|
+nomadic|adj. 유목의, 방랑하는|
+nominal|adj. 명목상의, 아주 적은|
+nomination|n. 지명, 추천|
+nonprofit|adj. 비영리의|
+nonviolent|adj. 비폭력의|
+normative|adj. 규범적인|
+nostalgia|n. 향수, 그리움|
+nostalgic|adj. 향수를 불러일으키는|
+notation|n. 표기법|
+noteworthy|adj. 주목할 만한|
+notwithstanding|prep. ~에도 불구하고|
+nourishment|n. 영양분, 자양물|
+novice|n. 초보자|
+noxious|adj. 유독한, 해로운|
+nuance|n. 미묘한 차이, 뉘앙스|
+nullify|v. 무효로 하다|
+numb|adj. 감각이 없는, 멍한|
+numerical|adj. 수의, 수치상의|
+nursing|n. 간호|
+nurturing|adj. 보살피는, 양육하는|
+nutritional|adj. 영양의|
+oath|n. 맹세, 선서|
+obedience|n. 복종|
+objectivity|n. 객관성|
+obligatory|adj. 의무적인|
+obliterate|v. 완전히 없애다|
+oblivion|n. 망각|
+oblivious|adj. 의식하지 못하는|be oblivious to=~을 의식하지 못하다
+obscurity|n. 무명, 모호함|
+observant|adj. 관찰력 있는, 준수하는|
+observatory|n. 관측소, 천문대|
+obsolete|adj. 쓸모없게 된, 구식의|
+obstinate|adj. 고집 센, 완강한|
+obstruct|v. 막다, 방해하다|
+obstruction|n. 방해, 장애물|
+occupant|n. 거주자, 점유자|
+odyssey|n. 긴 여정|
+offset|v. 상쇄하다, n. 상쇄|
+offshore|adj. 근해의, 역외의|
+ominous|adj. 불길한|
+omission|n. 생략, 누락|
+omnipresent|adj. 어디에나 있는|
+omnivore|n. 잡식 동물|
+onset|n. 시작, 발병|
+onward|adv. 앞으로, 계속해서|
+opaque|adj. 불투명한, 이해하기 힘든|
+operational|adj. 운영의, 가동할 준비가 된|
+opportunistic|adj. 기회주의적인|
+oppression|n. 억압|
+oppressive|adj. 억압적인, 숨 막히는|
+optic|adj. 눈의, 시각의|
+optical|adj. 시각의, 광학의|
+optimize|v. 최적화하다|
+optimum|adj. 최적의|
+opulent|adj. 호화로운, 부유한|
+oracle|n. 신탁, 현인|
+orator|n. 연설가|
+orchard|n. 과수원|
+ordeal|n. 시련, 고난|
+ore|n. 광석|
+organizational|adj. 조직의|
+ornamental|adj. 장식용의|
+orthodox|adj. 정통의, 전통적인|
+oscillate|v. 진동하다, 동요하다|
+ostensibly|adv. 표면상으로|
+ostracize|v. 배척하다, 추방하다|
+outburst|n. 폭발, 분출|
+outcast|n. 따돌림받는 사람|
+outdated|adj. 구식의, 시대에 뒤진|
+outgoing|adj. 외향적인, 사교적인, 떠나는|
+outgrow|v. ~보다 더 커지다, (습관 등을) 벗어나다|
+outing|n. 소풍, 나들이|
+outlaw|v. 불법화하다, n. 무법자|
+outnumber|v. ~보다 수가 많다|
+outperform|v. 능가하다|
+outpost|n. 전초 기지|
+outrageous|adj. 터무니없는, 너무나 충격적인|
+outright|adv. 노골적으로, 완전히, adj. 노골적인, 완전한|
+outset|n. 시작, 착수|at the outset=처음에
+outskirts|n. 변두리, 교외|
+outspoken|adj. 거침없이 말하는|
+outweigh|v. ~보다 더 크다, 능가하다|
+overcrowded|adj. 너무 붐비는|
+overdue|adj. 기한이 지난, 늦은|
+overflow|v. 넘치다, n. 범람|
+overhaul|v. 점검하다, 정비하다, n. 점검|
+overhead|adj. 머리 위의, n. 간접비|
+overhear|v. 우연히 듣다|
+overjoyed|adj. 매우 기뻐하는|
+overload|v. 과부하를 주다, n. 과부하|
+override|v. 무효로 하다, 우선하다|
+overrun|v. 들끓다, 초과하다|
+oversight|n. 간과, 감독|
+overstate|v. 과장하다|
+overt|adj. 공공연한, 명백한|
+overtime|n. 초과 근무, adv. 시간 외로|
+overturn|v. 뒤집다, 번복하다|
+overview|n. 개관, 개요|
+overweight|adj. 과체중의|
+overwork|v. 과로하다, n. 과로|
+oxidation|n. 산화|
+pact|n. 협정, 조약|
+painstaking|adj. 공들인, 세심한|
+palatable|adj. 맛있는, 받아들일 만한|
+paleontologist|n. 고생물학자|
+palpable|adj. 감지할 수 있는, 뚜렷한|
+pandemic|n. 세계적 유행병, adj. 전국적으로 유행하는|
+panorama|n. 전경|
+paperwork|n. 서류 작업|
+parable|n. 우화, 비유|
+paralysis|n. 마비|
+parameter|n. 매개 변수, 한도|
+paramount|adj. 가장 중요한|
+paranoia|n. 편집증|
+paraphrase|v. 바꾸어 말하다, n. 의역|
+parasite|n. 기생충, 기생 동물|
+parasitic|adj. 기생하는|
+parental|adj. 부모의|
+parish|n. 교구|
+parity|n. 동등, 동격|
+parliamentary|adj. 의회의|
+partake|v. 참여하다, 먹다|
+partiality|n. 편파, 편애|
+particulate|n. 미립자|
+passerby|n. 행인|
+pastoral|adj. 목가적인, 전원의|
+paternal|adj. 아버지의, 부계의|
+pathetic|adj. 불쌍한, 한심한|
+pathogen|n. 병원균|
+patriotic|adj. 애국적인|
+patriotism|n. 애국심|
+patron|n. 후원자, 고객|
+patronize|v. 후원하다, 단골로 다니다, 깔보다|
+paucity|n. 부족, 결핍|
+peasant|n. 농부, 소작농|
+pedagogy|n. 교육학, 교수법|
+pediatric|adj. 소아과의|
+peer review|n. 동료 평가|
+penalize|v. 처벌하다, 불리하게 하다|
+pending|adj. 미결의, 임박한, prep. ~까지|
+pendulum|n. 진자, 추|
+perceivable|adj. 인지할 수 있는|
+perceptible|adj. 감지할 수 있는|
+perceptive|adj. 통찰력 있는|
+perennial|adj. 영원한, 다년생의|
+perfectionist|n. 완벽주의자|
+peril|n. 위험|
+perilous|adj. 위험한|
+perimeter|n. 둘레, 주변|
+peripheral|adj. 주변의, 지엽적인|
+perish|v. 죽다, 소멸하다|
+perishable|adj. 잘 상하는|
+permeate|v. 스며들다, 퍼지다|
+permissible|adj. 허용되는|
+permissive|adj. 허용하는, 관대한|
+perpetrate|v. (범죄를) 저지르다|
+perpetrator|n. 가해자, 범인|
+perpetual|adj. 영원한, 끊임없는|
+perpetuate|v. 영속시키다|
+perplex|v. 당혹하게 하다|
+perplexed|adj. 당혹한|
+persecute|v. 박해하다|
+persecution|n. 박해|
+perseverance|n. 인내, 끈기|
+persevere|v. 인내하다, 끈기 있게 계속하다|
+personify|v. 의인화하다, 구현하다|
+pertain|v. 관련되다, 속하다|pertain to=~와 관련되다
+pertinent|adj. 적절한, 관련 있는|
+pervasive|adj. 만연한, 스며드는|
+pessimism|n. 비관주의|
+pessimist|n. 비관주의자|
+pesticide|n. 살충제, 농약|
+petrol|n. 휘발유|
+petroleum|n. 석유|
+petty|adj. 사소한, 쩨쩨한|
+pharmaceutical|adj. 제약의, n. 의약품|
+pharmacy|n. 약국, 약학|
+philanthropist|n. 자선가|
+philanthropy|n. 자선 활동|
+phobia|n. 공포증|
+photosynthesis|n. 광합성|
+physiological|adj. 생리학의, 생리적인|
+physiology|n. 생리학, 생리 기능|
+pigment|n. 색소, 안료|
+pilgrim|n. 순례자|
+pilgrimage|n. 순례|
+pinnacle|n. 정점, 절정|
+pitfall|n. 함정, 위험|
+pivotal|adj. 중추적인, 중심이 되는|
+placebo|n. 위약|placebo effect=위약 효과
+placid|adj. 차분한, 평온한|
+plagiarism|n. 표절|
+plague|n. 전염병, 재앙, v. 괴롭히다|
+plaintiff|n. 원고, 고소인|
+plantation|n. 대농장, 재배지|
+plasticity|n. 가소성, 유연성|
+plateau|n. 고원, 정체기, v. 정체 상태에 이르다|
+plea|n. 간청, 탄원, 답변|
+plead|v. 간청하다, 변론하다|
+plight|n. 곤경, 역경|
+plow|n. 쟁기, v. 갈다|
+plummet|v. 곤두박질치다, 급락하다|
+plunge|v. 급락하다, 뛰어들다, n. 급락, 뛰어듦|
+pluralism|n. 다원주의|
+poignant|adj. 가슴 아픈, 통렬한|
+polarize|v. 양극화하다|
+polarization|n. 양극화|
+polished|adj. 세련된, 윤이 나는|
+pollinate|v. 수분하다|
+pollination|n. 수분|
+ponder|v. 숙고하다|
+populous|adj. 인구가 많은|
+porous|adj. 구멍이 많은, 다공성의|
+portfolio|n. 작품집, 서류 가방, 투자 자산 구성|
+posterity|n. 후대, 후손|
+posture|n. 자세, 태도|
+potent|adj. 강력한, 효능 있는|
+practicality|n. 실용성|
+pragmatic|adj. 실용적인|
+pragmatism|n. 실용주의|
+precarious|adj. 불안정한, 위태로운|
+precaution|n. 예방 조치, 조심|
+precipitation|n. 강수, 강수량|
+preconception|n. 선입견|
+precursor|n. 선구자, 전조|
+predetermined|adj. 미리 결정된|
+predicament|n. 곤경|
+predispose|v. ~하는 경향을 갖게 하다|be predisposed to=~하는 경향이 있다
+predisposition|n. 경향, 성향|
+predominant|adj. 우세한, 지배적인|
+predominantly|adv. 대개, 주로|
+preeminent|adj. 탁월한|
+preface|n. 서문|
+prejudiced|adj. 편견을 가진|
+premier|n. 수상, adj. 최고의|
+preoccupation|n. 몰두, 집착|
+preoccupied|adj. 몰두한, 정신이 팔린|
+preschool|n. 유치원, 유아원|
+prescriptive|adj. 규범적인, 지시하는|
+presentable|adj. 남 앞에 내놓을 만한|
+preservative|n. 방부제|
+prestigious|adj. 명망 있는, 일류의|
+presumably|adv. 아마, 짐작건대|
+presumption|n. 추정, 가정|
+pretext|n. 구실, 핑계|
+prevailing|adj. 우세한, 일반적인|
+prevalence|n. 유행, 보급|
+preventive|adj. 예방의|
+priceless|adj. 대단히 귀중한|
+primate|n. 영장류|
+primordial|adj. 원시의, 근원적인|
+principled|adj. 원칙에 입각한|
+prioritize|v. 우선순위를 매기다, 우선시하다|
+pristine|adj. 원래 상태 그대로의, 깨끗한|
+privatize|v. 민영화하다|
+privileged|adj. 특권을 가진|
+proactive|adj. 사전 대책을 강구하는, 주도적인|
+probe|v. 조사하다, 탐사하다, n. 조사, 탐사선|
+proclaim|v. 선언하다, 공표하다|
+procrastinate|v. 미루다, 꾸물거리다|
+procrastination|n. 미루는 버릇|
+procure|v. 구하다, 조달하다|
+prodigy|n. 영재, 신동|
+proficiency|n. 숙달, 능숙|
+proficient|adj. 능숙한|
+profitability|n. 수익성|
+profusion|n. 풍부, 다량|
+prognosis|n. 예후, 예상|
+progression|n. 진행, 진전|
+prohibition|n. 금지|
+prohibitive|adj. 엄두를 못 낼 만큼 비싼, 금지하는|
+proliferate|v. 급증하다, 확산되다|
+proliferation|n. 급증, 확산|
+prolific|adj. 다작의, 다산의|
+prolong|v. 연장하다|
+prolonged|adj. 장기적인, 오래 계속되는|
+promotional|adj. 판촉의, 홍보의|
+pronounced|adj. 뚜렷한, 두드러진|
+propaganda|n. 선전, 선동|
+propagate|v. 전파하다, 번식시키다|
+propel|v. 나아가게 하다, 추진하다|
+propensity|n. 성향, 경향|
+prophecy|n. 예언|
+prophet|n. 예언자|
+proponent|n. 지지자, 옹호자|
+proportional|adj. 비례하는|
+proposition|n. 명제, 제안|
+proprietor|n. 소유주, 경영자|
+prose|n. 산문|
+prosecute|v. 기소하다, 수행하다|
+prosecution|n. 기소, 검찰 측|
+prosecutor|n. 검사|
+prospective|adj. 장래의, 유망한|
+prosthetic|adj. 인공 기관의, 보철의|
+protagonist|n. 주인공, 지지자|
+protocol|n. 규약, 의례, 계획서|
+prototype|n. 원형, 시제품|
+protracted|adj. 오래 끄는, 장기화된|
+proverbial|adj. 속담에 나오는, 유명한|
+provincial|adj. 지방의, 편협한|
+provisional|adj. 임시의, 잠정적인|
+provocative|adj. 도발적인, 자극적인|
+prowess|n. 기량, 솜씨|
+proximity|n. 근접, 가까움|
+prudent|adj. 신중한, 현명한|
+pseudonym|n. 필명, 가명|
+psyche|n. 정신, 마음|
+puberty|n. 사춘기|
+punctuality|n. 시간 엄수|
+punctuation|n. 구두점|
+pungent|adj. 톡 쏘는, 얼얼한|
+purify|v. 정화하다|
+purity|n. 순수함, 청결|
+purposeful|adj. 목적 있는, 결단력 있는|
+pursuant|adj. ~에 따른|
+qualitative|adj. 질적인|
+quantify|v. 수량화하다|
+quantitative|adj. 양적인|
+quarantine|n. 격리, v. 격리하다|
+quarry|n. 채석장, 사냥감|
+quench|v. (갈증을) 풀다, (불을) 끄다|
+query|n. 질문, 의문, v. 질문하다|
+questionable|adj. 의심스러운|
+queue|n. 줄, 대기 행렬, v. 줄을 서다|
+quota|n. 할당량, 몫|
+radiant|adj. 빛나는, 환한|
+radiate|v. 방출하다, 발산하다|
+radioactive|adj. 방사성의|
+radius|n. 반지름, 반경|
+rampant|adj. 만연하는, 걷잡을 수 없는|
+ramification|n. 파장, 영향|
+rancid|adj. 상한 냄새가 나는|
+ransom|n. 몸값|
+rapport|n. 친밀한 관계, 유대|
+rapture|n. 황홀|
+ratify|v. 비준하다, 승인하다|
+rationale|n. 이유, 근거|
+rationality|n. 합리성|
+rationalize|v. 합리화하다|
+ravage|v. 황폐하게 하다, 파괴하다|
+readiness|n. 준비, 기꺼이 함|
+reaffirm|v. 재확인하다|
+realism|n. 현실주의, 사실주의|
+reap|v. 거두다, 수확하다|
+reassess|v. 재평가하다|
+rebellious|adj. 반항적인|
+rebound|v. 다시 튀어 오르다, 회복하다, n. 반동, 회복|
+rebuke|v. 꾸짖다, n. 비난|
+recede|v. 물러나다, 약해지다|
+receptive|adj. 수용적인, 잘 받아들이는|
+receptor|n. 수용체, 감각 기관|
+recess|n. 휴식, 휴회|
+reciprocal|adj. 상호 간의, 호혜적인|
+reciprocate|v. 보답하다|
+reciprocity|n. 호혜, 상호 이익|
+recital|n. 연주회, 낭독|
+recite|v. 암송하다, 열거하다|
+reckon|v. 생각하다, 계산하다|
+reclaim|v. 되찾다, 개간하다, 재활용하다|
+recluse|n. 은둔자|
+recollect|v. 기억해 내다|
+recollection|n. 기억, 회상|
+reconciliation|n. 화해, 조화|
+reconstruct|v. 재건하다, 재구성하다|
+reconstruction|n. 재건, 재구성|
+recount|v. 이야기하다, 재검표하다|
+recourse|n. 의지, 의지할 수단|
+rectify|v. 바로잡다|
+recur|v. 되풀이되다, 재발하다|
+recurrence|n. 재발, 되풀이|
+recurrent|adj. 되풀이되는|
+redeem|v. 상환하다, 만회하다, 구원하다|
+redefine|v. 재정의하다|
+redistribute|v. 재분배하다|
+redistribution|n. 재분배|
+redress|v. 바로잡다, n. 시정, 배상|
+referee|n. 심판|
+referendum|n. 국민 투표|
+refinement|n. 개선, 세련|
+reflective|adj. 사색적인, 반사하는|
+reflex|n. 반사 작용|
+refreshment|n. 다과, 원기 회복|
+refutation|n. 반박|
+refute|v. 반박하다, 논박하다|
+regain|v. 되찾다, 회복하다|
+regenerate|v. 재생시키다|
+regeneration|n. 재생|
+regimen|n. 식이 요법, 처방 계획|
+regress|v. 퇴보하다|
+regression|n. 퇴보, 회귀|
+regrettable|adj. 유감스러운|
+regulatory|adj. 규제의, 조절하는|
+rehabilitate|v. 재활시키다, 회복시키다|
+rehabilitation|n. 재활, 복구|
+rehearse|v. 리허설하다, 예행연습하다|
+reimburse|v. 상환하다, 변제하다|
+reinforcement|n. 강화, 보강, (pl.) 증원군|
+reinstate|v. 복귀시키다|
+reiterate|v. 반복하다, 되풀이하다|
+rejoice|v. 크게 기뻐하다|
+rekindle|v. 다시 불러일으키다|
+relapse|n. 재발, v. 재발하다|
+relentless|adj. 끊임없는, 가차 없는|
+relic|n. 유물, 유적|
+relinquish|v. 포기하다, 내주다|
+relish|v. 즐기다, 좋아하다, n. 즐거움|
+relocate|v. 이전하다, 이동시키다|
+relocation|n. 이전, 재배치|
+reminiscent|adj. 연상시키는|be reminiscent of=~을 연상시키다
+remnant|n. 나머지, 잔재|
+remorse|n. 후회, 양심의 가책|
+remuneration|n. 보수, 보상|
+renaissance|n. 부흥, 르네상스|
+render|v. ~하게 하다, 제공하다, 표현하다|
+rendition|n. 연주, 해석, 번역|
+renounce|v. 포기하다, 단념하다|
+renovate|v. 개조하다, 보수하다|
+renovation|n. 개조, 보수|
+renown|n. 명성|
+repel|v. 물리치다, 쫓아 버리다, 혐오감을 주다|
+repellent|n. 방충제, adj. 혐오스러운|
+repercussion|n. 영향, 반향|
+repertoire|n. 레퍼토리, 목록|
+replenish|v. 다시 채우다, 보충하다|
+replicate|v. 복제하다, 반복하다|
+replication|n. 복제, 반복|
+repository|n. 저장소, 보관소|
+reprimand|v. 질책하다, n. 질책|
+reproach|v. 비난하다, 꾸짖다, n. 비난|
+reproductive|adj. 생식의, 번식의|
+reptile|n. 파충류|
+repulsive|adj. 혐오스러운|
+reputable|adj. 평판이 좋은|
+reputed|adj. ~이라고 알려진|
+requisite|adj. 필요한, n. 필수품|
+rescind|v. 철회하다, 폐지하다|
+residual|adj. 남은, 잔여의|
+residue|n. 잔여물, 찌꺼기|
+resilience|n. 회복력, 탄력성|
+resilient|adj. 회복력 있는, 탄력 있는|
+resolute|adj. 단호한, 확고한|
+resonance|n. 울림, 공명, 반향|
+resonate|v. 울려 퍼지다, 공명하다, 공감을 불러일으키다|
+resourceful|adj. 지략 있는, 재치 있는|
+respiration|n. 호흡|
+respite|n. 일시적 중단, 휴식|
+restorative|adj. 회복시키는|
+restrained|adj. 절제된, 차분한|
+resurgence|n. 재기, 부활|
+resurrect|v. 부활시키다|
+retaliate|v. 보복하다|
+retaliation|n. 보복|
+retardation|n. 지연, 지체|
+retention|n. 보유, 유지, 기억|
+reticent|adj. 말을 잘 안 하는, 과묵한|
+retina|n. 망막|
+retort|v. 반박하다, n. 말대꾸|
+retract|v. 철회하다, 집어넣다|
+retrieval|n. 회수, 검색|
+retrospect|n. 회상|in retrospect=돌이켜 보면
+retrospective|adj. 회고하는, 소급하는|
+revere|v. 숭배하다, 존경하다|
+reverence|n. 숭배, 존경|
+reversal|n. 반전, 역전|
+reversible|adj. 되돌릴 수 있는|
+revert|v. 되돌아가다|revert to=~으로 되돌아가다
+revitalize|v. 활성화하다, 새로운 활력을 주다|
+revoke|v. 취소하다, 철회하다|
+revolt|n. 반란, 저항, v. 반란을 일으키다|
+rhetorical|adj. 수사적인|rhetorical question=수사 의문문
+ridicule|n. 조롱, v. 조롱하다|
+rigor|n. 엄격함, 철저함|
+rigorous|adj. 엄격한, 철저한|
+riparian|adj. 강기슭의|
+ripe|adj. 익은, 무르익은|
+ripen|v. 익다, 숙성하다|
+ripple|n. 잔물결, 파급 효과, v. 파문을 일으키다|ripple effect=파급 효과
+rite|n. 의식|rite of passage=통과 의례
+robotic|adj. 로봇의, 기계적인|
+rodent|n. 설치류|
+rotten|adj. 썩은|
+roam|v. 돌아다니다, 배회하다|
+rudimentary|adj. 기초적인, 미발달의|
+rugged|adj. 바위투성이의, 강인한, 튼튼한|
+ruthless|adj. 무자비한, 인정사정없는|
+sabotage|n. 고의적 방해, v. 방해하다|
+sacrificial|adj. 희생의|
+safeguard|v. 보호하다, n. 보호 장치|
+saga|n. 대하소설, 긴 이야기|
+salient|adj. 두드러진, 현저한|
+saliva|n. 침, 타액|
+salvage|v. 구조하다, 회수하다, n. 구조|
+salvation|n. 구원|
+sanctuary|n. 보호 구역, 피난처, 성역|
+sanitary|adj. 위생의, 위생적인|
+sanitation|n. 위생 시설, 공중위생|
+sanity|n. 온전한 정신|
+sarcasm|n. 비꼼, 빈정댐|
+sarcastic|adj. 빈정대는|
+saturate|v. 흠뻑 적시다, 포화 상태로 만들다|
+saturated|adj. 포화된|
+savage|adj. 야만적인, 잔인한|
+savor|v. 음미하다, 맛보다|
+savvy|adj. 요령 있는, 정통한|
+scant|adj. 거의 없는, 부족한|
+scapegoat|n. 희생양|
+scent|n. 향기, 냄새|
+scorn|n. 경멸, v. 경멸하다|
+scrap|n. 조각, 폐품, v. 폐기하다|
+scrape|v. 긁다, 문지르다|
+scribble|v. 휘갈겨 쓰다|
+scrutinize|v. 면밀히 조사하다|
+scrutiny|n. 정밀 조사|
+sculptor|n. 조각가|
+seasoned|adj. 경험 많은, 양념한|
+secluded|adj. 외딴, 한적한|
+secrete|v. 분비하다, 숨기다|
+secretion|n. 분비, 분비물|
+sect|n. 종파, 분파|
+secular|adj. 세속적인, 비종교적인|
+sedentary|adj. 앉아서 하는, 정착성의|
+sediment|n. 퇴적물, 침전물|
+seduce|v. 유혹하다|
+seemingly|adv. 겉보기에는|
+seep|v. 스며 나오다|
+segregate|v. 분리하다, 차별하다|
+segregation|n. 분리, 차별|
+seismic|adj. 지진의|
+selectively|adv. 선택적으로|
+self-centered|adj. 자기중심적인|
+self-conscious|adj. 남의 시선을 의식하는, 자의식이 강한|
+self-control|n. 자제력|
+self-discipline|n. 자기 훈련, 자제|
+self-esteem|n. 자존감|
+self-evident|adj. 자명한|
+self-sufficient|adj. 자급자족하는|
+semantic|adj. 의미의, 의미론의|
+senile|adj. 노쇠한, 노망난|
+sensational|adj. 선풍적인, 선정적인|
+sensibility|n. 감성, 감수성|
+sentimental|adj. 감상적인|
+sequel|n. 속편, 결과|
+sequential|adj. 순차적인|
+serene|adj. 고요한, 평온한|
+serenity|n. 고요함, 평온|
+serial|adj. 연속적인, n. 연재물|
+sermon|n. 설교|
+servitude|n. 노예 상태, 예속|
+setback|n. 차질, 좌절|
+sever|v. 자르다, 끊다|
+severity|n. 심각함, 엄격함|
+sewage|n. 하수, 오물|
+shaky|adj. 흔들리는, 불안정한|
+shatter|v. 산산조각 내다, 박살 내다|
+shelve|v. 보류하다, 선반에 얹다|
+shepherd|n. 양치기|
+shipment|n. 선적, 수송품|
+shiver|v. 떨다, n. 전율|
+shortcut|n. 지름길|
+shove|v. 밀치다|
+shred|n. 조각, 약간, v. 갈가리 찢다|
+shrewd|adj. 영리한, 약삭빠른|
+shrug|v. 어깨를 으쓱하다|shrug off=무시하다
+shun|v. 피하다, 멀리하다|
+sibling rivalry|n. 형제간 경쟁|
+siege|n. 포위 공격|
+signify|v. 의미하다, 나타내다|
+silhouette|n. 실루엣, 윤곽|
+simplistic|adj. 지나치게 단순화한|
+sincerity|n. 성실, 진심|
+singular|adj. 단수의, 뛰어난, 기이한|
+sinister|adj. 사악한, 불길한|
+skeptic|n. 회의론자|
+skepticism|n. 회의론, 회의적인 태도|
+skyrocket|v. 급등하다|
+slack|adj. 느슨한, 부진한|
+slander|n. 비방, 중상|
+slaughter|n. 도살, 대학살, v. 도살하다|
+slavish|adj. 노예 같은, 독창성 없는|
+sleek|adj. 매끈한, 윤이 나는|
+slogan|n. 구호, 표어|
+sloppy|adj. 엉성한, 대충 하는|
+sluggish|adj. 부진한, 느릿느릿한|
+slumber|n. 잠, v. 잠자다|
+slump|v. 급락하다, 털썩 앉다, n. 급락, 슬럼프|
+smash|v. 박살 내다, 부딪치다|
+smother|v. 숨 막히게 하다, 억누르다|
+smuggle|v. 밀수하다|
+snatch|v. 잡아채다|
+sneak|v. 살금살금 가다, 몰래 하다|
+sneeze|v. 재채기하다, n. 재채기|
+sniff|v. 코를 킁킁거리다, 냄새를 맡다|
+sobriety|n. 술에 취하지 않은 상태, 진지함|
+socialism|n. 사회주의|
+socioeconomic|adj. 사회 경제적인|
+solemn|adj. 엄숙한, 진지한|
+solicit|v. 간청하다, 요청하다|
+solidarity|n. 연대, 결속|
+solidify|v. 굳히다, 확고히 하다|
+soluble|adj. 녹는, 해결할 수 있는|
+solvent|n. 용매, adj. 지불 능력이 있는|
+somber|adj. 침울한, 어두운|
+soothe|v. 달래다, 완화하다|
+soothing|adj. 진정시키는, 위로하는|
+sophistication|n. 세련, 정교함|
+sovereignty|n. 주권, 통치권|
+spacious|adj. 넓은|
+sparse|adj. 드문, 희박한|
+spatial|adj. 공간의|
+spawn|v. 낳다, 알을 낳다, n. 알|
+specialty|n. 전문, 특산품|
+specification|n. 명세, 사양|
+spectacle|n. 장관, 구경거리, (pl.) 안경|
+speculation|n. 추측, 투기|
+speculative|adj. 추측의, 투기적인|
+spinal|adj. 척추의|
+splendor|n. 화려함, 장관|
+sporadic|adj. 산발적인, 이따금 일어나는|
+spur|v. 박차를 가하다, 자극하다, n. 자극|on the spur of the moment=충동적으로
+squander|v. 낭비하다|
+squash|v. 짓누르다, 으깨다|
+stagnant|adj. 정체된, 고여 있는|
+stagnate|v. 정체되다, 침체되다|
+stagnation|n. 침체, 정체|
+stakeholder|n. 이해 관계자, 주주|
+stalk|n. 줄기, v. 몰래 따라가다, 스토킹하다|
+stall|v. 멈추다, 지연시키다, n. 가판대, 마구간|
+stamina|n. 체력, 지구력|
+stance|n. 입장, 자세|
+standardize|v. 표준화하다|
+standstill|n. 정지, 막힘|
+staple|n. 주요 산물, 주식, adj. 주요한|
+startling|adj. 놀라운|
+stark|adj. 삭막한, 뚜렷한, 완전한|
+stately|adj. 위풍당당한, 위엄 있는|
+stationary|adj. 움직이지 않는, 정지된|
+stationery|n. 문구류|
+statistically|adv. 통계적으로|
+stature|n. 키, 지위, 명성|
+statute|n. 법령, 법규|
+steadfast|adj. 확고한, 변함없는|
+stereotypical|adj. 고정 관념의, 정형화된|
+sterile|adj. 살균한, 불임의, 불모의|
+sterilize|v. 살균하다, 불임으로 만들다|
+stern|adj. 엄격한, 단호한|
+stigma|n. 오명, 낙인|
+stimulant|n. 자극제, 흥분제|
+stimulation|n. 자극|
+stipulate|v. 규정하다, 명기하다|
+stockpile|n. 비축량, v. 비축하다|
+stoic|adj. 금욕적인, 냉정한|
+stomachache|n. 복통|
+stranded|adj. 오도 가도 못하는, 좌초된|
+strangle|v. 목을 조르다, 억압하다|
+stratify|v. 계층화하다|
+stratum|n. 층, 계층|
+streamline|v. 간소화하다, 능률화하다|
+strenuous|adj. 몹시 힘든, 격렬한|
+stride|n. 큰 걸음, 진전, v. 성큼성큼 걷다|make strides=진전을 이루다
+strife|n. 갈등, 불화|
+stringent|adj. 엄중한, 엄격한|
+stroll|v. 거닐다, 산책하다, n. 산책|
+structural|adj. 구조상의, 구조적인|
+stunning|adj. 굉장히 아름다운, 깜짝 놀랄|
+stunt|v. 성장을 방해하다, n. 묘기, 곡예|
+sturdy|adj. 튼튼한, 견고한|
+subconscious|adj. 잠재의식의, n. 잠재의식|
+subdue|v. 진압하다, 억누르다|
+subjectivity|n. 주관성|
+sublime|adj. 숭고한, 절묘한|
+submerge|v. 잠기게 하다, 물속에 넣다|
+submission|n. 제출, 복종|
+submissive|adj. 순종적인|
+subordinate|adj. 하위의, 종속된, n. 부하, v. 종속시키다|
+subscriber|n. 구독자, 가입자|
+subscription|n. 구독, 구독료, 가입|
+subsidiary|adj. 부수적인, n. 자회사|
+subsidize|v. 보조금을 주다|
+subsidy|n. 보조금|
+subsist|v. 근근이 살아가다, 존재하다|
+subsistence|n. 생계, 최저 생활|
+substantiate|v. 입증하다|
+substitution|n. 대체, 교체|
+subtlety|n. 미묘함|
+subversive|adj. 전복시키는, 파괴적인|
+succinct|adj. 간결한, 간명한|
+succumb|v. 굴복하다, 무릎을 꿇다|succumb to=~에 굴복하다
+suffice|v. 충분하다|
+suffrage|n. 투표권, 참정권|
+suitability|n. 적합성|
+summon|v. 소환하다, 부르다, (용기 등을) 내다|
+superficially|adv. 피상적으로|
+superfluous|adj. 불필요한, 남아도는|
+superintendent|n. 감독관, 관리자|
+superstition|n. 미신|
+superstitious|adj. 미신적인|
+supervision|n. 감독, 관리|
+supplementary|adj. 보충의, 추가의|
+supposedly|adv. 아마, 추정상|
+supremacy|n. 우월, 패권|
+surge|n. 급증, 밀려듦, v. 급증하다, 밀려들다|
+surreal|adj. 초현실적인|
+surrogate|adj. 대리의, n. 대리인|
+surveillance|n. 감시|
+susceptible|adj. 영향을 받기 쉬운, 민감한|be susceptible to=~에 걸리기 쉽다
+suspense|n. 긴장감, 미결|
+sustenance|n. 생계, 영양물|
+swamp|n. 늪, 습지, v. 쇄도하다, 압도하다|
+swarm|n. 무리, 떼, v. 떼 지어 다니다|
+sway|v. 흔들리다, 동요시키다, n. 흔들림, 영향력|
+sweeping|adj. 전면적인, 광범위한|
+symmetric|adj. 대칭적인|
+symmetry|n. 대칭, 균형|
+synchronize|v. 동시에 발생하다, 동기화하다|
+syndrome|n. 증후군|
+synergy|n. 시너지, 상승 효과|
+synonym|n. 동의어, 유의어|
+synonymous|adj. 같은 뜻의, 동의어의|
+synopsis|n. 개요, 줄거리|
+synthesize|v. 합성하다, 종합하다|
+tacit|adj. 무언의, 암묵적인|
+tactful|adj. 재치 있는, 요령 있는|
+tactical|adj. 전술적인|
+tactile|adj. 촉각의|
+taint|v. 더럽히다, 오염시키다, n. 오점|
+tally|n. 기록, 계산, v. 일치하다, 계산하다|
+tangible|adj. 유형의, 실체적인, 만질 수 있는|
+tangle|v. 엉키다, n. 엉킴|
+tantalize|v. 감질나게 하다|
+tariff|n. 관세|
+taxation|n. 과세, 세제|
+tedious|adj. 지루한, 싫증 나는|
+teem|v. 바글거리다, 풍부하다|teem with=~으로 바글거리다
+telecommunication|n. 원격 통신|
+telling|adj. 효과적인, 의미심장한|
+temperamental|adj. 신경질적인, 기질적인|
+temperate|adj. 온화한, 절제하는|temperate zone=온대
+tempest|n. 폭풍우, 대소동|
+tenacious|adj. 끈질긴, 집요한|
+tenacity|n. 끈기, 고집|
+tenant|n. 세입자, 임차인|
+tentative|adj. 잠정적인, 머뭇거리는|
+tenure|n. 재임 기간, 종신 재직권|
+terminate|v. 끝내다, 종료하다|
+termination|n. 종료, 해고|
+terminology|n. 용어, 전문 용어|
+terrain|n. 지형, 지역|
+terrestrial|adj. 육지의, 지구의|
+testament|n. 증거, 유언|
+testify|v. 증언하다, 증명하다|
+testimony|n. 증언, 증거|
+textual|adj. 원문의, 본문의|
+theorize|v. 이론을 세우다|
+therapeutic|adj. 치료의, 치료상의|
+thereafter|adv. 그 후에|
+thermometer|n. 온도계|
+thesis|n. 논문, 논제|
+thorn|n. 가시|
+thoughtless|adj. 생각 없는, 경솔한|
+thrift|n. 절약, 검약|
+thrifty|adj. 절약하는, 검소한|
+throng|n. 인파, 군중, v. 모여들다|
+thwart|v. 좌절시키다, 방해하다|
+tidal|adj. 조수의|tidal wave=해일
+timeless|adj. 영원한, 시대를 초월한|
+tolerable|adj. 참을 수 있는, 꽤 괜찮은|
+topography|n. 지형|
+torment|n. 고통, 고뇌, v. 괴롭히다|
+torrent|n. 급류, 빗발침|
+toxin|n. 독소|
+traction|n. 견인력, 정지 마찰력, 인기|
+trade-off|n. 거래, 균형, 상충 관계|
+trajectory|n. 궤도, 궤적|
+tranquil|adj. 고요한, 평온한|
+tranquility|n. 평온, 고요|
+transcend|v. 초월하다, 넘어서다|
+transcribe|v. 글로 옮기다, 전사하다|
+transcript|n. 기록, 성적 증명서|
+transient|adj. 일시적인, 덧없는|
+transitional|adj. 과도기의, 전이의|
+transitory|adj. 일시적인|
+transmitter|n. 송신기, 전달자|
+transparency|n. 투명성|
+traverse|v. 가로지르다, 횡단하다|
+treacherous|adj. 위험한, 배반하는|
+treason|n. 반역죄|
+tremor|n. 떨림, 진동, 미진|
+trespass|v. 무단 침입하다|
+tribal|adj. 부족의|
+tributary|n. 지류|
+trickle|v. 똑똑 떨어지다, 조금씩 오다, n. 실개천, 소량|
+trilogy|n. 3부작|
+trim|v. 다듬다, 잘라 내다, 줄이다, adj. 깔끔한|
+triple|adj. 3배의, v. 3배가 되다|
+triumphant|adj. 승리한, 의기양양한|
+trivia|n. 하찮은 것들, 잡학|
+tropic|n. 회귀선, (pl.) 열대 지방|
+truce|n. 휴전|
+tumble|v. 굴러떨어지다, 폭락하다|
+tumor|n. 종양|
+tumult|n. 소란, 소동|
+turbulence|n. 난기류, 격동|
+turbulent|adj. 격동의, 난기류의|
+turmoil|n. 혼란, 소란|
+turnover|n. 이직률, 매출액|
+tyrant|n. 폭군|
+ubiquitous|adj. 어디에나 있는, 아주 흔한|
+ulterior|adj. 숨은, 이면의|ulterior motive=숨은 동기
+unanimous|adj. 만장일치의|
+unanimously|adv. 만장일치로|
+unattainable|adj. 도달할 수 없는|
+unbiased|adj. 편견 없는|
+uncanny|adj. 이상한, 묘한|
+unconditional|adj. 무조건의|
+unconventional|adj. 관습에 얽매이지 않는, 독특한|
+underestimate|v. 과소평가하다|
+underline|v. 밑줄을 긋다, 강조하다|
+underpin|v. 뒷받침하다|
+underprivileged|adj. 혜택을 받지 못한|
+underscore|v. 강조하다, 밑줄을 긋다|
+understate|v. 축소해서 말하다|
+underwater|adj. 물속의, adv. 물속에서|
+underway|adj. 진행 중인|
+undeniable|adj. 부인할 수 없는|
+undesirable|adj. 바람직하지 않은|
+undue|adj. 지나친, 부당한|
+unearth|v. 발굴하다, 찾아내다|
+unease|n. 불안|
+uneasy|adj. 불안한, 불편한|
+unemployed|adj. 실직한|
+unequal|adj. 불평등한|
+unethical|adj. 비윤리적인|
+uneven|adj. 고르지 않은, 불균형한|
+unforeseen|adj. 예측하지 못한|
+unforgettable|adj. 잊을 수 없는|
+unification|n. 통일, 통합|
+unify|v. 통합하다, 통일하다|
+unilateral|adj. 일방적인|
+uninhabited|adj. 사람이 살지 않는|
+unintended|adj. 의도하지 않은|
+uniqueness|n. 독특함|
+universality|n. 보편성|
+unlock|v. 열다, 드러내다|
+unparalleled|adj. 비할 데 없는|
+unpredictable|adj. 예측할 수 없는|
+unravel|v. 풀다, 해명하다|
+unreasonable|adj. 불합리한, 터무니없는|
+unrest|n. 불안, 동요|
+unrivaled|adj. 무적의, 비할 데 없는|
+unsettle|v. 불안하게 하다|
+unsustainable|adj. 지속 불가능한|
+untapped|adj. 아직 이용되지 않은|
+unveil|v. 공개하다, 발표하다|
+unwarranted|adj. 부당한, 불필요한|
+unwittingly|adv. 무심코, 자신도 모르게|
+upbringing|n. 양육, 가정 교육|
+upcoming|adj. 다가오는|
+upheaval|n. 격변, 대변동|
+uphill|adj. 오르막의, 힘든|
+uplift|v. 고양시키다, 들어 올리다|
+uproar|n. 대소동, 소란|
+uproot|v. 뿌리째 뽑다, 근절하다|
+upward|adj. 위쪽으로의, adv. 위쪽으로|
+urbanization|n. 도시화|
+usher|v. 안내하다, (새 시대를) 열다, n. 안내원|usher in=~의 도래를 알리다
+usurp|v. 빼앗다, 찬탈하다|
+utensil|n. 도구, 기구|
+utilitarian|adj. 실용적인, 공리주의의|
+utmost|adj. 최고의, 극도의, n. 최대한|do one's utmost=최선을 다하다
+utopia|n. 이상향, 유토피아|
+vaccinate|v. 예방 접종하다|
+vaccination|n. 예방 접종|
+vacuum|n. 진공, 공백, v. 진공청소기로 청소하다|
+vagueness|n. 모호함|
+valiant|adj. 용감한|
+validate|v. 입증하다, 승인하다|
+vandalism|n. 공공 기물 파손|
+vanity|n. 허영심, 자만심|
+vantage point|n. 유리한 위치, 관점|
+variability|n. 변동성, 가변성|
+variance|n. 변화, 차이, 불일치|at variance with=~와 다른
+vascular|adj. 혈관의|
+vegetative|adj. 식물의, 식물인간 상태의|
+velocity|n. 속도|
+vendor|n. 행상인, 판매자|
+veneer|n. 겉치장, 허식|
+vengeance|n. 복수|
+venom|n. 독, 악의|
+ventilate|v. 환기하다|
+ventilation|n. 환기|
+verbally|adv. 말로, 구두로|
+verge|n. 가장자리, 직전|on the verge of=막 ~하려는 참에
+verification|n. 확인, 검증|
+versatile|adj. 다재다능한, 다용도의|
+versatility|n. 다재다능, 다용도|
+vertebrate|n. 척추동물|
+veto|n. 거부권, v. 거부하다|
+viable|adj. 실행 가능한, 생존 가능한|
+vibrancy|n. 활기|
+vicinity|n. 부근, 근처|in the vicinity of=~의 부근에
+vicious|adj. 잔인한, 악의적인|vicious cycle=악순환
+vigilant|adj. 경계하는, 조심하는|
+vigor|n. 활력, 정력|
+vindicate|v. 정당성을 입증하다|
+vintage|adj. 오래되어 가치 있는, 고전적인|
+violator|n. 위반자|
+virtuous|adj. 덕이 있는, 고결한|virtuous cycle=선순환
+visibility|n. 눈에 잘 보임, 가시성|
+visionary|adj. 선견지명이 있는, n. 선지자|
+visualize|v. 시각화하다, 마음속에 그리다|
+vitality|n. 활력, 생명력|
+vocational|adj. 직업의|
+vogue|n. 유행|in vogue=유행하는
+void|n. 빈 공간, 공허감, adj. 무효의|
+volatile|adj. 변덕스러운, 불안정한, 휘발성의|
+voracious|adj. 왕성한, 게걸스러운|
+vouch|v. 보증하다|vouch for=~을 보증하다
+vow|n. 맹세, v. 맹세하다|
+vulnerability|n. 취약성|
+wade|v. (물속을) 걸어서 건너다|
+waive|v. 포기하다, 철회하다|
+wane|v. 줄어들다, 약해지다, n. 감소|
+ward|n. 병동, 피보호자, v. 막다|ward off=막다, 피하다
+warfare|n. 전쟁, 전투|
+warrant|v. 정당화하다, 보증하다, n. 영장, 보증|
+wary|adj. 경계하는, 조심하는|be wary of=~을 경계하다
+wasteful|adj. 낭비하는|
+watershed|n. 분수령, 전환점|
+waver|v. 흔들리다, 망설이다|
+weary|adj. 지친, 싫증 난|
+whereby|adv. 그것에 의하여|
+whim|n. 변덕, 일시적 기분|
+wholesale|adj. 도매의, 대규모의|
+wholesome|adj. 건전한, 건강에 좋은|
+wicked|adj. 사악한, 짓궂은|
+wither|v. 시들다, 말라 죽다|
+woe|n. 고통, 비통|
+workaholic|n. 일 중독자|
+worldly|adj. 세속적인, 세상 물정에 밝은|
+worthless|adj. 가치 없는|
+wrath|n. 분노|
+wrench|v. 비틀다, n. 렌치, 비통|
+wretched|adj. 비참한, 형편없는|
+xenophobia|n. 외국인 혐오|
+yearn|v. 갈망하다|yearn for=~을 갈망하다
+zeal|n. 열의, 열성|
+zealous|adj. 열성적인|
+zenith|n. 정점, 절정|
+zest|n. 열정, 풍미|
+acne|n. 여드름|
+acorn|n. 도토리|
+actress|n. 여배우|
+airfare|n. 항공 요금|
+aisle|n. 통로|
+alcoholic|adj. 알코올의, n. 알코올 중독자|
+alligator|n. 악어|
+almond|n. 아몬드|
+amusement park|n. 놀이공원|
+ankle|n. 발목|
+antelope|n. 영양|
+apron|n. 앞치마|
+archer|n. 궁수|
+armchair|n. 안락의자|
+armor|n. 갑옷|
+artwork|n. 미술품|
+asthma|n. 천식|
+avocado|n. 아보카도|
+backpack|n. 배낭|
+backyard|n. 뒷마당|
+bacon|n. 베이컨|
+badge|n. 배지, 휘장|
+badminton|n. 배드민턴|
+balloon|n. 풍선|
+banana|n. 바나나|
+bandage|n. 붕대, v. 붕대를 감다|
+barbecue|n. 바비큐|
+barber|n. 이발사|
+barley|n. 보리|
+baseball|n. 야구|
+basketball|n. 농구|
+bat|n. 박쥐, 방망이|
+bathtub|n. 욕조|
+beak|n. 부리|
+bedtime|n. 잠잘 시간|
+beehive|n. 벌집|
+beetle|n. 딱정벌레|
+beggar|n. 거지|
+bellybutton|n. 배꼽|
+berry|n. 산딸기류 열매|
+bin|n. 쓰레기통, 통|
+binoculars|n. 쌍안경|
+blackboard|n. 칠판|
+blender|n. 믹서기|
+blouse|n. 블라우스|
+boarding pass|n. 탑승권|
+bookcase|n. 책장|
+bookmark|n. 책갈피|
+bookstore|n. 서점|
+boot|n. 부츠, 장화|
+bracelet|n. 팔찌|
+braid|n. 땋은 머리|
+branch office|n. 지점|
+brisk|adj. 활발한, 상쾌한|
+broccoli|n. 브로콜리|
+broom|n. 빗자루|
+bruise|n. 멍, 타박상, v. 멍이 들다|
+bucket|n. 양동이|
+buffet|n. 뷔페|
+bull|n. 황소|
+bulletin board|n. 게시판|
+bunny|n. 토끼|
+burger|n. 햄버거|
+butcher|n. 정육점 주인|
+butter|n. 버터|
+cabbage|n. 양배추|
+cactus|n. 선인장|
+calf|n. 송아지, 종아리|
+calorie|n. 칼로리, 열량|
+camel|n. 낙타|
+campfire|n. 모닥불|
+canteen|n. 구내식당, 수통|
+canvas|n. 캔버스, 화폭|
+capsule|n. 캡슐|
+carpenter|n. 목수|
+carrot|n. 당근|
+cashier|n. 계산원|
+cassette|n. 카세트|
+ceramic|adj. 도자기의, n. 도자기|
+chalk|n. 분필|
+champagne|n. 샴페인|
+chant|n. 구호, 성가, v. 구호를 외치다|
+checkout|n. 계산대, 퇴실|
+cherry|n. 체리|
+chick|n. 병아리|
+chili|n. 고추|
+chimney|n. 굴뚝|
+chopsticks|n. 젓가락|
+cinema|n. 영화관|
+cinnamon|n. 계피|
+clam|n. 조개|
+claw|n. 발톱|
+cleaner|n. 청소부, 세제|
+closet|n. 벽장, 옷장|
+cockroach|n. 바퀴벌레|
+coconut|n. 코코넛|
+collar|n. 옷깃, 목걸이|
+comb|n. 빗, v. 빗질하다|
+comet|n. 혜성|
+comic book|n. 만화책|
+compost|n. 퇴비|
+cone|n. 원뿔, 콘|
+convenience store|n. 편의점|
+cookbook|n. 요리책|
+cooker|n. 요리 기구|
+copper|n. 구리|
+cord|n. 끈, 전선|
+cosmetics|n. 화장품|
+couch|n. 소파|
+countertop|n. 조리대|
+crab|n. 게|
+cradle|n. 요람|
+crane|n. 학, 기중기|
+crayon|n. 크레용|
+crib|n. 아기 침대|
+cricket|n. 귀뚜라미, 크리켓|
+crispy|adj. 바삭바삭한|
+crocodile|n. 악어|
+crosswalk|n. 횡단보도|
+crumb|n. 빵 부스러기|
+crust|n. 빵 껍질, 지각|
+cub|n. (곰·사자 등의) 새끼|
+cucumber|n. 오이|
+cupboard|n. 찬장|
+curly|adj. 곱슬곱슬한|
+cushion|n. 쿠션, 방석|
+customs|n. 세관|
+dandelion|n. 민들레|
+dash|v. 돌진하다, n. 돌진|
+daylight|n. 햇빛, 낮|
+dental floss|n. 치실|
+departure lounge|n. 출국 라운지|
+desert island|n. 무인도|
+detour|n. 우회로, v. 우회하다|
+dew|n. 이슬|
+diaper|n. 기저귀|
+dice|n. 주사위|
+diploma|n. 졸업장, 학위|
+dishwasher|n. 식기세척기|
+dizziness|n. 현기증|
+dodge|v. 피하다, 회피하다|
+dolphin|n. 돌고래|
+donkey|n. 당나귀|
+doorbell|n. 초인종|
+dough|n. 밀가루 반죽|
+doughnut|n. 도넛|
+dove|n. 비둘기|
+downstairs|adv. 아래층으로, 아래층에|
+dragon|n. 용|
+dragonfly|n. 잠자리|
+dresser|n. 서랍장|
+driveway|n. 진입로|
+drizzle|n. 이슬비, v. 이슬비가 내리다|
+drugstore|n. 약국|
+duck|n. 오리|
+dumpling|n. 만두|
+dusk|n. 땅거미, 황혼|
+dustbin|n. 쓰레기통|
+eardrum|n. 고막|
+earphone|n. 이어폰|
+earring|n. 귀걸이|
+eel|n. 장어|
+eggplant|n. 가지|
+electrician|n. 전기 기사|
+elementary school|n. 초등학교|
+embroidery|n. 자수|
+eraser|n. 지우개|
+escalator|n. 에스컬레이터|
+eyebrow|n. 눈썹|
+eyelash|n. 속눈썹|
+eyelid|n. 눈꺼풀|
+fairy tale|n. 동화|
+fairground|n. 축제 마당|
+fairway|n. 페어웨이|
+farmland|n. 농지|
+faucet|n. 수도꼭지|
+fern|n. 양치식물|
+ferry|n. 연락선, 여객선|
+festive|adj. 축제의, 흥겨운|
+fingernail|n. 손톱|
+fingerprint|n. 지문|
+firefighter|n. 소방관|
+fireplace|n. 벽난로|
+firework|n. 불꽃놀이|
+fist|n. 주먹|
+flashlight|n. 손전등|
+flea|n. 벼룩|
+flea market|n. 벼룩시장|
+flipper|n. 지느러미발, 오리발|
+flowerpot|n. 화분|
+fluffy|adj. 솜털 같은, 푹신한|
+flute|n. 플루트|
+foggy|adj. 안개 낀|
+footstep|n. 발소리, 발자국|
+fox|n. 여우|
+freezer|n. 냉동고|
+fridge|n. 냉장고|
+frost|n. 서리|
+fry|v. 튀기다, 볶다|
+frying pan|n. 프라이팬|
+fuzzy|adj. 솜털이 보송보송한, 흐릿한|
+gadget|n. 기기, 도구|
+garlic|n. 마늘|
+gasoline|n. 휘발유|
+gill|n. 아가미|
+ginger|n. 생강|
+giraffe|n. 기린|
+glider|n. 글라이더|
+glossy|adj. 광택이 나는|
+goat|n. 염소|
+goggles|n. 보호 안경, 물안경|
+goldfish|n. 금붕어|
+golf|n. 골프|
+goose|n. 거위|
+gorilla|n. 고릴라|
+gown|n. 가운, 드레스|
+grape|n. 포도|
+grapefruit|n. 자몽|
+grasshopper|n. 메뚜기|
+gravel|n. 자갈|
+gravy|n. 육즙 소스|
+grill|n. 석쇠, v. 굽다|
+grocer|n. 식료품 상인|
+grill pan|n. 그릴 팬|
+gum|n. 껌, 잇몸|
+gymnasium|n. 체육관|
+gymnastics|n. 체조|
+haircut|n. 이발|
+hairdresser|n. 미용사|
+hairpin|n. 머리핀|
+hallway|n. 복도|
+ham|n. 햄|
+hamster|n. 햄스터|
+handbag|n. 핸드백|
+handkerchief|n. 손수건|
+handshake|n. 악수|
+hanger|n. 옷걸이|
+hardworking|adj. 근면한, 열심히 일하는|
+harp|n. 하프|
+hay|n. 건초|
+hazelnut|n. 헤이즐넛|
+headset|n. 헤드셋|
+hedgehog|n. 고슴도치|
+heel|n. 뒤꿈치, 굽|
+helicopter|n. 헬리콥터|
+helmet|n. 헬멧|
+hen|n. 암탉|
+hiccup|n. 딸꾹질|
+hiker|n. 도보 여행자|
+hippo|n. 하마|
+hive|n. 벌집|
+hockey|n. 하키|
+homeroom|n. 학급 조회 시간, 담임반|
+homesick|adj. 향수병에 걸린|
+hometown|n. 고향|
+honeybee|n. 꿀벌|
+hoodie|n. 후드 티|
+hoof|n. 발굽|
+horn|n. 뿔, 경적|
+hose|n. 호스|
+hut|n. 오두막|
+ice cream|n. 아이스크림|
+icicle|n. 고드름|
+igloo|n. 이글루|
+ill-mannered|adj. 버릇없는|
+instant noodles|n. 라면|
+ivory|n. 상아|
+ivy|n. 담쟁이덩굴|
+jacket|n. 재킷|
+janitor|n. 수위, 관리인|
+jeans|n. 청바지|
+jellyfish|n. 해파리|
+jogging|n. 조깅|
+jug|n. 주전자, 단지|
+jungle|n. 정글, 밀림|
+kangaroo|n. 캥거루|
+kettle|n. 주전자|
+kiosk|n. 키오스크, 매점|
+kite|n. 연|
+kitten|n. 새끼 고양이|
+knob|n. 손잡이|
+koala|n. 코알라|
+ladle|n. 국자|
+ladybug|n. 무당벌레|
+lamb|n. 어린 양, 양고기|
+landlady|n. 여주인|
+lantern|n. 랜턴, 등불|
+laptop|n. 노트북 컴퓨터|
+lawnmower|n. 잔디 깎는 기계|
+leash|n. 목줄|
+leftover|n. 남은 음식, adj. 남은|
+lemon|n. 레몬|
+lemonade|n. 레모네이드|
+leopard|n. 표범|
+lettuce|n. 상추|
+librarian|n. 사서|
+lid|n. 뚜껑|
+lifeguard|n. 인명 구조원|
+lighthouse|n. 등대|
+lily|n. 백합|
+limestone|n. 석회암|
+lizard|n. 도마뱀|
+lobster|n. 바닷가재|
+locker|n. 사물함|
+lollipop|n. 막대 사탕|
+lotion|n. 로션|
+lottery|n. 복권|
+lounge|n. 휴게실|
+lullaby|n. 자장가|
+lumber|n. 목재|
+mailbox|n. 우편함|
+makeup|n. 화장, 구성|
+mango|n. 망고|
+mansion|n. 대저택|
+maple|n. 단풍나무|
+mascot|n. 마스코트|
+mat|n. 매트, 깔개|
+mattress|n. 매트리스|
+meadow|n. 목초지, 초원|
+meatball|n. 미트볼|
+melon|n. 멜론|
+microwave|n. 전자레인지|
+midday|n. 정오|
+mint|n. 박하|
+mitten|n. 벙어리장갑|
+mole|n. 두더지, 점|
+mop|n. 대걸레, v. 닦다|
+moth|n. 나방|
+motorcycle|n. 오토바이|
+mug|n. 머그잔|
+mushroom|n. 버섯|
+mustache|n. 콧수염|
+napkin|n. 냅킨|
+navel|n. 배꼽|
+necklace|n. 목걸이|
+necktie|n. 넥타이|
+nightingale|n. 나이팅게일|
+noodle|n. 국수|
+oak|n. 참나무|
+oatmeal|n. 오트밀|
+octopus|n. 문어|
+orange|n. 오렌지|
+ostrich|n. 타조|
+otter|n. 수달|
+owl|n. 올빼미, 부엉이|
+ox|n. 황소|
+oyster|n. 굴|
+pajamas|n. 잠옷|
+pancake|n. 팬케이크|
+panda|n. 판다|
+pants|n. 바지|
+parachute|n. 낙하산|
+parrot|n. 앵무새|
+pasta|n. 파스타|
+pavement|n. 인도, 보도|
+paw|n. (동물의) 발|
+pea|n. 완두콩|
+peach|n. 복숭아|
+peacock|n. 공작|
+peanut|n. 땅콩|
+pear|n. 배|
+pebble|n. 조약돌|
+pedal|n. 페달|
+pelican|n. 펠리칸|
+penguin|n. 펭귄|
+pharmacist|n. 약사|
+pickle|n. 피클, 절임|
+pie|n. 파이|
+pigeon|n. 비둘기|
+pillow|n. 베개|
+pine|n. 소나무|
+pineapple|n. 파인애플|
+pizza|n. 피자|
+playground|n. 운동장, 놀이터|
+plumber|n. 배관공|
+pocketbook|n. 지갑, 핸드백|
+polar bear|n. 북극곰|
+pony|n. 조랑말|
+popcorn|n. 팝콘|
+porch|n. 현관|
+pork|n. 돼지고기|
+porridge|n. 죽|
+postcard|n. 엽서|
+postman|n. 우체부|
+potter|n. 도공|
+poultry|n. 가금류|
+pumpkin|n. 호박|
+puppet|n. 꼭두각시, 인형|
+purse|n. 지갑, 핸드백|
+quilt|n. 누비이불|
+rabbit|n. 토끼|
+raccoon|n. 너구리|
+racket|n. 라켓, 소음|
+raft|n. 뗏목|
+raincoat|n. 비옷|
+raindrop|n. 빗방울|
+raisin|n. 건포도|
+razor|n. 면도기|
+receptionist|n. 접수원|
+reindeer|n. 순록|
+rhino|n. 코뿔소|
+ribbon|n. 리본|
+roast|v. 굽다, n. 구운 고기|
+rooster|n. 수탉|
+rug|n. 깔개, 양탄자|
+sack|n. 자루, 부대|
+saddle|n. 안장|
+salad|n. 샐러드|
+salmon|n. 연어|
+sandal|n. 샌들|
+sandwich|n. 샌드위치|
+sausage|n. 소시지|
+saw|n. 톱|
+scarf|n. 스카프, 목도리|
+scarecrow|n. 허수아비|
+scooter|n. 스쿠터|
+scorpion|n. 전갈|
+screwdriver|n. 드라이버|
+seafood|n. 해산물|
+seagull|n. 갈매기|
+seashell|n. 조개껍데기|
+seaweed|n. 해초, 김|
+shark|n. 상어|
+shampoo|n. 샴푸|
+shellfish|n. 조개류|
+shoelace|n. 신발 끈|
+shrimp|n. 새우|
+sidewalk|n. 인도, 보도|
+skateboard|n. 스케이트보드|
+ski|n. 스키, v. 스키를 타다|
+skirt|n. 치마|
+skull|n. 두개골|
+skyscraper|n. 고층 건물|
+sled|n. 썰매|
+sleeve|n. 소매|
+slipper|n. 슬리퍼|
+snail|n. 달팽이|
+sneakers|n. 운동화|
+snowman|n. 눈사람|
+soccer|n. 축구|
+sofa|n. 소파|
+soy sauce|n. 간장|
+soybean|n. 콩, 대두|
+sparrow|n. 참새|
+spider|n. 거미|
+spinach|n. 시금치|
+sponge|n. 스펀지|
+squirrel|n. 다람쥐|
+stapler|n. 스테이플러|
+starfish|n. 불가사리|
+steak|n. 스테이크|
+stew|n. 스튜, 찌개|
+sticker|n. 스티커|
+stool|n. 의자, 등받이 없는 의자|
+stove|n. 난로, 가스레인지|
+strawberry|n. 딸기|
+sunburn|n. 햇볕에 탐|
+sunflower|n. 해바라기|
+sunglasses|n. 선글라스|
+sunrise|n. 일출|
+sunscreen|n. 자외선 차단제|
+sunset|n. 일몰|
+surfing|n. 파도타기|
+swan|n. 백조|
+sweater|n. 스웨터|
+swimsuit|n. 수영복|
+tadpole|n. 올챙이|
+tangerine|n. 귤|
+teapot|n. 찻주전자|
+teaspoon|n. 찻숟가락|
+teddy bear|n. 곰 인형|
+thermos|n. 보온병|
+thumbtack|n. 압정|
+tights|n. 타이츠|
+toaster|n. 토스터|
+toddler|n. 걸음마를 배우는 아이|
+toothache|n. 치통|
+toothbrush|n. 칫솔|
+toothpaste|n. 치약|
+torch|n. 횃불, 손전등|
+towel|n. 수건|
+tractor|n. 트랙터|
+trailer|n. 트레일러, 예고편|
+trampoline|n. 트램펄린|
+treadmill|n. 러닝머신|
+trousers|n. 바지|
+trumpet|n. 트럼펫|
+tulip|n. 튤립|
+tuna|n. 참치|
+turkey|n. 칠면조|
+tweezers|n. 핀셋|
+typhoon|n. 태풍|
+umpire|n. 심판|
+underwear|n. 속옷|
+unicorn|n. 유니콘|
+vacuum cleaner|n. 진공청소기|
+vase|n. 꽃병|
+vending machine|n. 자판기|
+vest|n. 조끼|
+vet|n. 수의사|
+veterinarian|n. 수의사|
+vinegar|n. 식초|
+vineyard|n. 포도밭|
+volleyball|n. 배구|
+vulture|n. 독수리, 대머리수리|
+waist|n. 허리|
+waitress|n. 여자 종업원|
+walnut|n. 호두|
+wardrobe|n. 옷장|
+washing machine|n. 세탁기|
+wasp|n. 말벌|
+waterfall|n. 폭포|
+watermelon|n. 수박|
+whisker|n. 수염|
+windmill|n. 풍차|
+windshield|n. 앞 유리|
+woodpecker|n. 딱따구리|
+yogurt|n. 요구르트|
+zebra|n. 얼룩말|
+zipper|n. 지퍼|
+abandonment|n. 버림, 포기, 유기|
+abnormally|adv. 비정상적으로|
+abuser|n. 남용자, 학대자|
+acceleration|n. 가속, 촉진|
+accelerator|n. 가속 장치, 액셀|
+accession|n. 취임, 가입, 접근|
+accordance|n. 일치, 조화|in accordance with=~에 따라서
+achievable|adj. 성취할 수 있는|
+acidic|adj. 산성의, 신|
+acidity|n. 산성, 산도|
+acknowledgement|n. 인정, 감사|
+actuality|n. 실제, 현실|
+acutely|adv. 극심하게, 예민하게|
+adapter|n. 어댑터, 각색자|
+additionally|adv. 게다가, 추가로|
+adjustable|adj. 조절 가능한|
+admiral|n. 해군 대장, 제독|
+adoptive|adj. 입양의|
+adorable|adj. 사랑스러운|
+adoration|n. 흠모, 숭배|
+advancement|n. 발전, 진보, 승진|
+adventurous|adj. 모험심이 강한, 모험적인|
+adversely|adv. 불리하게, 역으로|
+advertiser|n. 광고주|
+adviser|n. 조언자, 고문|
+advisor|n. 조언자, 고문|
+aesthetically|adv. 미적으로|
+affectionately|adv. 애정을 담아|
+affective|adj. 정서적인, 감정의|
+affiliation|n. 제휴, 소속|
+affirmation|n. 확언, 긍정|
+affliction|n. 고통, 고난|
+aggregation|n. 집합, 집성|
+aggressively|adv. 공격적으로, 적극적으로|
+agitation|n. 동요, 불안, 선동|
+airy|adj. 바람이 잘 통하는, 가벼운|
+alcoholism|n. 알코올 중독|
+alignment|n. 정렬, 제휴|
+allegation|n. (증거 없는) 주장, 혐의|
+allocation|n. 할당, 배분|
+allotment|n. 할당, 분배|
+alphabetical|adj. 알파벳순의|
+alternately|adv. 번갈아|
+alternatively|adv. 그 대신에, 대안으로|
+amazement|n. 놀라움|
+amazingly|adv. 놀랍게도|
+amendment|n. 개정, 수정|
+amplification|n. 증폭, 확대|
+analyzer|n. 분석기|
+anecdotal|adj. 일화의, 입증되지 않은|
+angelic|adj. 천사 같은|
+angrily|adv. 화가 나서|
+animation|n. 애니메이션, 생기|
+annexation|n. 합병|
+annihilation|n. 전멸|
+announcer|n. 아나운서|
+annoyance|n. 짜증, 성가심|
+anonymously|adv. 익명으로|
+antagonistic|adj. 적대적인|
+appreciative|adj. 감사하는, 감상할 줄 아는|
+apprenticeship|n. 견습 기간, 수습|
+appropriation|n. 도용, 책정|
+aptly|adv. 적절하게|
+archery|n. 양궁, 궁술|
+architectural|adj. 건축의, 건축학의|
+archival|adj. 기록 보관의|
+aristocratic|adj. 귀족의, 귀족적인|
+arousal|n. 각성, 흥분|
+artificially|adv. 인위적으로|
+assassination|n. 암살|
+attacker|n. 공격자|
+attainable|adj. 달성 가능한|
+attractiveness|n. 매력|
+attributable|adj. ~에 기인하는|be attributable to=~ 때문이다
+audition|n. 오디션|
+auditor|n. 회계 감사관|
+augmentation|n. 증가, 증대|
+austerity|n. 긴축, 내핍|
+authorization|n. 허가, 승인|
+authorship|n. 저작자, 원저자|
+awkwardly|adv. 어색하게, 서투르게|
+awkwardness|n. 어색함|
+baseless|adj. 근거 없는|
+battleship|n. 전함|
+bearer|n. 운반인, 소지자|
+beautifully|adv. 아름답게|
+believable|adj. 믿을 수 있는|
+believer|n. 신자, 믿는 사람|
+betrayal|n. 배신|
+betterment|n. 개선, 향상|
+biologically|adv. 생물학적으로|
+bitterness|n. 쓴맛, 비통함, 원한|
+blackness|n. 암흑, 검음|
+blatantly|adv. 노골적으로|
+blindly|adv. 맹목적으로|
+blindness|n. 실명, 맹목|
+blocker|n. 차단제, 방해물|
+boiler|n. 보일러|
+boldly|adv. 대담하게|
+bombardment|n. 폭격, 퍼부음|
+bomber|n. 폭격기, 폭탄 테러범|
+bony|adj. 뼈가 앙상한|
+borrower|n. 차용인|
+bouncy|adj. 잘 튀는, 활기찬|
+boundless|adj. 무한한|
+boyhood|n. 소년 시절|
+bravely|adv. 용감하게|
+breaker|n. 차단기, 파괴자|
+breathless|adj. 숨이 가쁜, 숨 막힐 듯한|
+breeder|n. 사육사, 번식시키는 사람|
+breezy|adj. 산들바람이 부는, 쾌활한|
+bridal|adj. 신부의|
+brightly|adv. 밝게|
+brightness|n. 밝기, 빛남|
+brilliance|n. 탁월함, 광채|
+brilliantly|adv. 훌륭하게, 찬란하게|
+broadcaster|n. 방송인, 방송사|
+broadly|adv. 대체로, 넓게|broadly speaking=대체로 말하면
+brotherhood|n. 형제애, 동포애|
+browser|n. 브라우저, 구경하는 사람|
+brutally|adv. 잔인하게|
+bubbly|adj. 거품이 이는, 쾌활한|
+builder|n. 건축업자|
+bullish|adj. (시장이) 상승세의, 낙관적인|
+bumpy|adj. 울퉁불퉁한, 순탄치 않은|
+burner|n. 버너|
+buyer|n. 구매자|
+calculator|n. 계산기|
+calibration|n. 눈금 조정|
+caller|n. 전화 건 사람, 방문객|
+callous|adj. 냉담한, 무신경한|
+calmly|adv. 침착하게, 조용히|
+campaigner|n. 운동가|
+camper|n. 야영객, 캠핑카|
+cancerous|adj. 암의|
+capitalist|n. 자본가, adj. 자본주의의|
+capitalize|v. 대문자로 쓰다, 이용하다, 자본화하다|capitalize on=~을 이용하다
+casually|adv. 무심코, 가볍게, 평상복으로|
+catastrophic|adj. 대재앙의, 비극적인|
+causation|n. 인과 관계|
+cautiously|adv. 조심스럽게|
+centrally|adv. 중앙에, 중심적으로|
+certification|n. 증명, 인증, 자격증|
+challenger|n. 도전자|
+championship|n. 선수권 대회, 챔피언십|
+characterization|n. 성격 묘사, 특징 부여|
+cheaply|adv. 싸게|
+cheery|adj. 쾌활한, 명랑한|
+chemically|adv. 화학적으로|
+chiefly|adv. 주로|
+childish|adj. 유치한|
+childless|adj. 아이가 없는|
+chilly|adj. 쌀쌀한, 냉랭한|
+choral|adj. 합창의|
+citation|n. 인용, 표창|
+cleanly|adv. 깨끗하게|
+cleanser|n. 세척제, 클렌저|
+clearance|n. 정리, 허가, 재고 정리|
+cleverly|adv. 영리하게|
+climber|n. 등산가|
+clinically|adv. 임상적으로|
+closeness|n. 친밀함, 가까움|
+clueless|adj. 아무것도 모르는|
+coherence|n. 일관성|
+collaborator|n. 협력자, 공동 작업자|
+collector|n. 수집가|
+colonization|n. 식민지화|
+coloration|n. 착색, 배색|
+colorful|adj. 다채로운, 화려한|
+colorless|adj. 무색의, 단조로운|
+columnist|n. 칼럼니스트|
+comfortably|adv. 편안하게|
+comical|adj. 웃기는, 우스꽝스러운|
+commander|n. 지휘관, 사령관|
+commandment|n. 계율|
+commemoration|n. 기념, 기념식|
+commemorative|adj. 기념하는|
+commencement|n. 시작, 졸업식|
+commendable|adj. 칭찬할 만한|
+commendation|n. 칭찬, 표창|
+commercially|adv. 상업적으로|
+commissioner|n. 위원, 국장|
+companionship|n. 동료애, 우정|
+comparatively|adv. 비교적|
+competency|n. 능력, 역량|
+competitively|adv. 경쟁적으로|
+competitiveness|n. 경쟁력|
+compilation|n. 편집, 모음집|
+complacency|n. 안주, 자기만족|
+completeness|n. 완전함|
+complication|n. 복잡한 문제, 합병증|
+computational|adj. 계산의, 컴퓨터를 이용한|
+condemnation|n. 비난|
+condensation|n. 응결, 압축|
+conditional|adj. 조건부의|
+conductive|adj. 전도성의|
+confidentiality|n. 기밀성, 비밀 유지|
+confidently|adv. 자신 있게|
+confrontational|adj. 대립적인|
+congregation|n. 신도들, 모임|
+connective|adj. 연결하는|
+connector|n. 연결 장치|
+conqueror|n. 정복자|
+consolation|n. 위로, 위안|
+consolidation|n. 통합, 강화|
+constituency|n. 선거구, 유권자|
+containment|n. 억제, 봉쇄|
+contender|n. 경쟁자, 도전자|
+contentment|n. 만족|
+contingency|n. 만일의 사태, 우발 사건|
+continually|adv. 계속해서, 거듭|
+continuation|n. 계속, 연장|
+contractor|n. 계약자, 도급업자|
+contributor|n. 기여자, 기고가, 원인|
+conveniently|adv. 편리하게|
+conventionally|adv. 관례적으로|
+conversational|adj. 대화의, 구어의|
+converter|n. 변환기|
+conveyor|n. 컨베이어, 운반 장치|
+convincingly|adv. 설득력 있게|
+coordinator|n. 진행자, 조정자|
+copious|adj. 엄청난, 풍부한|
+correctional|adj. 교정의|
+corrective|adj. 바로잡는, 교정의|
+correctly|adv. 바르게, 정확하게|
+correctness|n. 정확성, 올바름|
+countless|adj. 셀 수 없이 많은|
+courtship|n. 구애, 연애 기간|
+cowardly|adj. 겁 많은, 비겁한|
+craftsmanship|n. 손재주, 솜씨|
+craziness|n. 광기, 정신없음|
+creamy|adj. 크림 같은, 부드러운|
+creatively|adv. 창의적으로|
+creditor|n. 채권자|
+criminally|adv. 형사상, 범죄적으로|
+cubic|adj. 입방의, 세제곱의|
+culturally|adv. 문화적으로|
+cursor|n. 커서|
+customization|n. 맞춤 제작|
+cyclic|adj. 순환하는, 주기적인|
+dancer|n. 무용수, 춤추는 사람|
+dangerously|adv. 위험하게|
+dealership|n. 대리점|
+dearly|adv. 대단히, 비싼 대가를 치르고|
+debatable|adj. 논쟁의 여지가 있는|
+decency|n. 품위, 예의|
+decorative|adj. 장식용의|
+defender|n. 수비수, 옹호자|
+defenseless|adj. 무방비의|
+defensively|adv. 방어적으로|
+degeneration|n. 퇴화, 퇴보|
+degenerative|adj. 퇴행성의|
+degradation|n. 저하, 악화, 비하|
+deletion|n. 삭제|
+deliberation|n. 숙고, 심의|
+delicately|adv. 섬세하게, 우아하게|
+deliverance|n. 구출, 해방|
+delusional|adj. 망상의|
+democratically|adv. 민주적으로|
+densely|adv. 빽빽하게|
+departmental|adj. 부서의|
+dependable|adj. 믿을 수 있는|
+dependency|n. 의존, 종속|
+depiction|n. 묘사|
+deployment|n. 배치, 전개|
+deportation|n. 국외 추방|
+deposition|n. 퇴적, 진술 녹취|
+depreciation|n. 가치 하락, 감가상각|
+depressive|adj. 우울한, 우울증의|
+derivation|n. 파생, 유래|
+designation|n. 지정, 명칭|
+destroyer|n. 파괴자, 구축함|
+detachment|n. 분리, 무심함, 거리를 둠|
+detectable|adj. 감지할 수 있는|
+detector|n. 탐지기|
+deterioration|n. 악화, 저하|
+devastation|n. 황폐화, 대대적인 파괴|
+developer|n. 개발자, 개발업자|
+developmental|adj. 발달의, 개발의|
+devotional|adj. 헌신적인, 종교적인|
+dial|n. 다이얼, 눈금판, v. 전화를 걸다|
+differentiation|n. 차별화, 구별|
+digestive|adj. 소화의|
+digitally|adv. 디지털로|
+diligence|n. 근면, 성실|
+diligently|adv. 부지런히, 성실하게|
+dilution|n. 희석|
+dimensional|adj. 차원의|
+diner|n. 식사하는 사람, 작은 식당|
+directional|adj. 방향의|
+directive|n. 지시, 명령, adj. 지시하는|
+directory|n. 명부, 안내서, 디렉터리|
+disable|v. 무력하게 하다, 장애를 입히다, 비활성화하다|
+disappearance|n. 사라짐, 실종|
+disapproval|n. 반감, 못마땅함|
+discreetly|adv. 신중하게, 조심스럽게|
+disgraceful|adj. 수치스러운|
+dishonest|adj. 부정직한|
+dismissal|n. 해고, 묵살|
+dismissive|adj. 무시하는, 경멸적인|
+disorderly|adj. 무질서한, 난폭한|
+dispatcher|n. 배차 담당자, 발송자|
+dispenser|n. 자동판매기, 디스펜서|
+dispersal|n. 분산, 확산|
+dispersion|n. 분산, 흩어짐|
+disrespectful|adj. 무례한|
+disruptive|adj. 지장을 주는, 파괴적인|
+dissemination|n. 보급, 전파|
+dissimilar|adj. 다른, 같지 않은|
+distillation|n. 증류, 정수|
+distributor|n. 유통업자, 배급사|
+diver|n. 잠수부, 다이빙 선수|
+diversification|n. 다양화|
+divisional|adj. 부서의, 분할의|
+divisive|adj. 분열을 초래하는|
+doable|adj. 할 수 있는|
+doctoral|adj. 박사의|
+documentation|n. 문서화, 증빙 서류|
+domestically|adv. 국내에서, 가정적으로|
+domination|n. 지배, 우세|
+doubly|adv. 두 배로, 이중으로|
+doubtless|adv. 틀림없이|
+downloadable|adj. 다운로드할 수 있는|
+dreamer|n. 몽상가|
+dreamy|adj. 꿈같은, 몽환적인|
+drinker|n. 술꾼, 마시는 사람|
+duality|n. 이중성|
+dusty|adj. 먼지투성이의|
+dynamically|adv. 역동적으로|
+earthly|adj. 세속적인, 지상의|
+earthy|adj. 흙의, 소박한|
+economically|adv. 경제적으로|
+effortless|adj. 힘이 들지 않는, 수월한|
+effortlessly|adv. 쉽게, 힘들이지 않고|
+elective|adj. 선거의, 선택의, n. 선택 과목|
+electrically|adv. 전기로|
+electronically|adv. 전자적으로|
+elegance|n. 우아함, 고상함|
+elemental|adj. 기본적인, 자연력의|
+elevation|n. 높이, 고도, 승진|
+emancipation|n. 해방|
+eminence|n. 명성, 탁월|
+emphatically|adv. 단호하게, 강조하여|
+empowerment|n. 권한 부여|
+emptiness|n. 공허함|
+emulation|n. 모방, 경쟁|
+enactment|n. 제정, 상연|
+endlessly|adv. 끝없이|
+enforceable|adj. 시행할 수 있는|
+enhancement|n. 향상, 강화|
+enlargement|n. 확대|
+enrichment|n. 풍부하게 함, 농축|
+entertainer|n. 연예인|
+enthusiastically|adv. 열정적으로|
+entitlement|n. 자격, 권리|
+entrepreneurship|n. 기업가 정신|
+environmentally|adv. 환경적으로|environmentally friendly=환경친화적인
+episodic|adj. 삽화적인, 간헐적인|
+equivalence|n. 같음, 등가|
+eradication|n. 근절, 박멸|
+erroneously|adv. 잘못되게, 틀리게|
+escalation|n. 확대, 증가|
+estimation|n. 추정, 평가|
+eternally|adv. 영원히|
+ethically|adv. 윤리적으로|
+ethnically|adv. 민족적으로|
+eventful|adj. 다사다난한, 중대한|
+eviction|n. 퇴거|
+evidently|adv. 분명히, 보아하니|
+examiner|n. 시험관, 검사관|
+exceptionally|adv. 유난히, 예외적으로|
+excessively|adv. 지나치게|
+excitedly|adv. 흥분하여|
+exclusivity|n. 독점권, 배타성|
+exemption|n. 면제|
+experimentally|adv. 실험적으로|
+experimentation|n. 실험|
+exporter|n. 수출업자, 수출국|
+expressive|adj. 표현력이 있는, 표현하는|
+expressly|adv. 분명히, 특별히|
+extensively|adv. 광범위하게|
+extermination|n. 박멸, 몰살|
+externally|adv. 외부적으로|
+extraction|n. 추출, 발췌, 혈통|
+extraordinarily|adv. 엄청나게, 비상하게|
+extremity|n. 극단, 말단, (pl.) 손발|
+faintly|adv. 희미하게|
+fairness|n. 공정성|
+faithfully|adv. 충실하게|
+faithfulness|n. 충실함|
+falsely|adv. 거짓으로, 잘못하여|
+familiarity|n. 친숙함, 익숙함|
+famously|adv. 유명하게|
+fanatical|adj. 광적인, 열광적인|
+fantastically|adv. 환상적으로|
+fatally|adv. 치명적으로|
+fateful|adj. 운명적인|
+faulty|adj. 결함이 있는|
+favorably|adv. 호의적으로, 유리하게|
+fearful|adj. 두려워하는, 무서운|
+fearless|adj. 두려움 없는|
+federally|adv. 연방 정부에 의해|
+fellowship|n. 유대감, 연구비, 협회|
+femininity|n. 여성스러움|
+fertilization|n. 수정, 비옥화|
+fictional|adj. 허구의, 소설의|
+fiercely|adv. 맹렬하게|
+finalist|n. 결승 진출자|
+financially|adv. 재정적으로|
+finder|n. 발견자|
+finely|adv. 섬세하게, 잘게|
+firstly|adv. 첫째로|
+flagship|n. 주력 상품, 기함, adj. 대표적인|
+fluorescence|n. 형광|
+flyer|n. 전단지, 비행사|
+folder|n. 폴더, 서류철|
+fondly|adv. 다정하게|
+fondness|n. 좋아함, 애정|
+foolishness|n. 어리석음|
+forceful|adj. 강력한, 단호한|
+formality|n. 형식, 형식적 절차|
+formulation|n. 공식화, 형성|
+foundational|adj. 기초적인|
+fractional|adj. 극소의, 분수의|
+frantically|adv. 미친 듯이|
+freshly|adv. 갓, 새로|
+freshness|n. 신선함|
+frosty|adj. 서리가 내린, 쌀쌀한|
+fullness|n. 충만, 포만감|
+functionality|n. 기능성|
+functionally|adv. 기능적으로|
+furiously|adv. 맹렬히, 격노하여|
+gambler|n. 도박꾼|
+generalization|n. 일반화|
+generational|adj. 세대의|
+generator|n. 발전기, 생성기|
+generously|adv. 관대하게, 후하게|
+genetically|adv. 유전적으로|
+genuinely|adv. 진정으로|
+ghostly|adj. 유령 같은|
+gladly|adv. 기꺼이|
+globally|adv. 세계적으로|
+governance|n. 통치, 관리|
+governmental|adj. 정부의|
+gracefully|adv. 우아하게|
+graciously|adv. 품위 있게, 상냥하게|
+graphical|adj. 그래픽의, 도표의|
+grassy|adj. 풀이 무성한|
+gravely|adv. 심각하게|
+greatness|n. 위대함|
+grinder|n. 분쇄기|
+grossly|adv. 지독히, 크게|
+grower|n. 재배자|
+guitarist|n. 기타 연주자|
+hairy|adj. 털이 많은|
+handler|n. 조련사, 취급자|
+happily|adv. 행복하게, 다행히|
+hardness|n. 단단함, 경도|
+harmonious|adj. 조화로운|
+harshly|adv. 가혹하게|
+hasty|adj. 성급한, 서두른|
+hateful|adj. 혐오스러운|
+healer|n. 치료사|
+heartless|adj. 무정한|
+hearty|adj. 따뜻한, 푸짐한|
+heater|n. 히터, 난방기|
+heavenly|adj. 천국의, 멋진|
+helper|n. 조력자|
+herbal|adj. 약초의, 허브의|
+highness|n. 높음, 전하|
+hilly|adj. 언덕이 많은|
+historically|adv. 역사적으로|
+holder|n. 소유자, 받침|
+holiness|n. 신성함|
+homelessness|n. 노숙|
+hopefully|adv. 바라건대, 희망을 갖고|
+hopelessly|adv. 절망적으로|
+horizontally|adv. 수평으로|
+horribly|adv. 지독하게|
+hospitalization|n. 입원|
+hourly|adj. 매시간의, adv. 매시간|
+hugely|adv. 대단히, 엄청나게|
+humanist|n. 인문주의자|
+humbly|adv. 겸손하게|
+hydration|n. 수분 공급|
+icy|adj. 얼음같이 찬, 쌀쌀한|
+ideally|adv. 이상적으로|
+ignition|n. 점화, 시동 장치|
+illegally|adv. 불법적으로|
+illumination|n. 조명, 깨달음|
+illustrative|adj. 실례가 되는, 설명하는|
+illustrator|n. 삽화가|
+imaginable|adj. 상상할 수 있는|
+immersion|n. 몰두, 담금|
+immersive|adj. 몰입형의|
+immortality|n. 불멸|
+impairment|n. 장애, 손상|
+imperfect|adj. 불완전한|
+implantation|n. 착상, 이식|
+implicitly|adv. 암시적으로, 절대적으로|
+importantly|adv. 중요하게|
+importation|n. 수입|
+importer|n. 수입업자, 수입국|
+impractical|adj. 비현실적인, 실용적이지 않은|
+imprisonment|n. 투옥, 감금|
+improperly|adv. 부적절하게|
+improvisation|n. 즉흥|
+inactivity|n. 활동하지 않음, 무활동|
+inappropriately|adv. 부적절하게|
+inauguration|n. 취임식, 개시|
+incidental|adj. 부수적인|
+incompetence|n. 무능|
+inconsiderate|adj. 사려 깊지 못한|
+inconsistency|n. 모순, 불일치|
+incorporation|n. 통합, 법인 설립|
+indecent|adj. 외설적인, 부적절한|
+indefinite|adj. 무기한의, 불확실한|
+indictment|n. 기소, 비난|
+indirect|adj. 간접적인|
+indirectly|adv. 간접적으로|
+indistinct|adj. 희미한, 분명하지 않은|
+individuality|n. 개성|
+ineligible|adj. 자격이 없는|
+inexplicably|adv. 설명할 수 없게|
+infallible|adj. 결코 틀리지 않는|
+infestation|n. 들끓음, 만연|
+inflatable|adj. 공기를 넣어 부풀리는|
+informally|adv. 비공식적으로|
+informational|adj. 정보의|
+infringement|n. 위반, 침해|
+inhalation|n. 흡입|
+inherently|adv. 본질적으로|
+inhibitor|n. 억제제|
+inhuman|adj. 비인간적인|
+initiation|n. 개시, 입문|
+innovator|n. 혁신가|
+inorganic|adj. 무기물의|
+inpatient|n. 입원 환자|
+insanely|adv. 미친 듯이|
+insanity|n. 정신 이상, 미친 짓|
+insertion|n. 삽입|
+inspector|n. 조사관, 검사관|
+inspirational|adj. 영감을 주는|
+installment|n. 할부금, 1회분|
+instructional|adj. 교육용의|
+insurer|n. 보험사|
+intelligently|adv. 지적으로, 현명하게|
+intensely|adv. 강렬하게, 몹시|
+interestingly|adv. 흥미롭게도|
+intermittently|adv. 간헐적으로|
+internally|adv. 내부적으로|
+internationally|adv. 국제적으로|
+interpretive|adj. 해석의, 설명적인|
+interrogation|n. 심문|
+interviewer|n. 면접관, 인터뷰 진행자|
+intimately|adv. 친밀하게, 밀접하게|
+intimidation|n. 위협, 협박|
+intolerant|adj. 편협한, 과민증이 있는|
+intoxication|n. 중독, 취함|
+intrinsically|adv. 본질적으로|
+intuitively|adv. 직관적으로|
+inventive|adj. 창의적인, 독창적인|
+investigative|adj. 조사의, 수사의|
+investigator|n. 조사관, 수사관|
+ironically|adv. 아이러니하게도, 반어적으로|
+irrespective|adj. ~에 관계없이|irrespective of=~에 관계없이
+issuer|n. 발행인|
+jobless|adj. 실직한|
+jointly|adv. 공동으로|
+joker|n. 농담하는 사람, 조커|
+journalistic|adj. 언론의, 저널리즘의|
+joyful|adj. 기쁜, 즐거운|
+joyous|adj. 기쁜|
+judgement|n. 판단, 판결|
+judgmental|adj. 비판적인, 판단하는|
+juicy|adj. 즙이 많은, 흥미진진한|
+keenly|adv. 날카롭게, 예민하게, 열심히|
+keeper|n. 관리인, 지키는 사람|
+killer|n. 살인자, 죽이는 것|
+lastly|adv. 마지막으로|
+latency|n. 잠복, 지연 시간|
+laughable|adj. 웃기는, 터무니없는|
+launcher|n. 발사 장치|
+lawful|adj. 합법적인|
+lawless|adj. 무법의|
+laziness|n. 게으름|
+leafy|adj. 잎이 무성한|
+leaky|adj. 새는|
+lecturer|n. 강사|
+legality|n. 합법성|
+legalize|v. 합법화하다|
+legally|adv. 법적으로, 합법적으로|
+legislator|n. 입법자, 국회의원|
+legitimately|adv. 합법적으로, 정당하게|
+leisurely|adj. 느긋한, 여유로운, adv. 느긋하게|
+lender|n. 대출 기관, 빌려주는 사람|
+lighten|v. 가볍게 하다, 밝게 하다|
+lightly|adv. 가볍게, 약간|
+likeable|adj. 호감이 가는|
+likeness|n. 닮음, 유사성|
+limitless|adj. 무한한|
+liner|n. 정기선, 안감|
+liquidity|n. 유동성|
+lobbyist|n. 로비스트|
+locality|n. 지역, 장소|
+locally|adv. 지역적으로, 현지에서|
+logically|adv. 논리적으로|
+loosely|adv. 느슨하게, 대략|
+loser|n. 패자|
+lovable|adj. 사랑스러운|
+lover|n. 애호가, 연인|
+lowly|adj. 낮은, 비천한|
+luckily|adv. 다행히도, 운 좋게|
+lyrical|adj. 서정적인|
+madly|adv. 미친 듯이, 몹시|
+madness|n. 광기, 미친 짓|
+magically|adv. 마법처럼|
+manageable|adj. 관리할 수 있는|
+manhood|n. 성년, 남자다움|
+manic|adj. 조증의, 광적인|
+manipulative|adj. 조종하는, 교묘하게 다루는|
+manly|adj. 남자다운|
+manually|adv. 손으로, 수동으로|
+marginally|adv. 약간, 미미하게|
+marker|n. 표시, 마커|
+marketable|adj. 시장성이 있는|
+masculinity|n. 남성성|
+massively|adv. 대규모로, 엄청나게|
+masterful|adj. 능수능란한|
+materially|adv. 물질적으로, 상당히|
+mathematically|adv. 수학적으로|
+maximal|adj. 최대의|
+mechanically|adv. 기계적으로|
+medalist|n. 메달 수상자|
+mediation|n. 중재, 조정|
+mediator|n. 중재자|
+medically|adv. 의학적으로|
+merciful|adj. 자비로운|
+metaphorical|adj. 은유적인|
+methodical|adj. 체계적인, 꼼꼼한|
+meticulously|adv. 꼼꼼하게|
+microscopic|adj. 미세한, 현미경으로 보이는|
+mighty|adj. 강력한, 거대한|
+mildly|adv. 약간, 부드럽게|
+militarily|adv. 군사적으로|
+milky|adj. 우유 같은, 우윳빛의|
+mindfulness|n. 마음 챙김, 유념|
+mindless|adj. 아무 생각 없는, 지각없는|
+minimally|adv. 최소한으로|
+miserably|adv. 비참하게|
+mitigation|n. 완화, 경감|
+mixer|n. 믹서, 혼합기|
+mobilization|n. 동원|
+moderately|adv. 적당히, 중간 정도로|
+moderator|n. 사회자, 중재자|
+modernity|n. 현대성|
+momentarily|adv. 잠시, 곧|
+moody|adj. 기분 변화가 심한, 우울한|
+morally|adv. 도덕적으로|
+motherhood|n. 어머니임, 모성|
+motivational|adj. 동기를 부여하는|
+motorist|n. 운전자|
+mountainous|adj. 산이 많은|
+mouthful|n. 한 입 가득|
+movable|adj. 움직일 수 있는|
+mover|n. 이삿짐 운송업자, 발의자|
+municipality|n. 지방 자치 단체|
+murderer|n. 살인자|
+murderous|adj. 살인의, 살인적인|
+musically|adv. 음악적으로|
+mysteriously|adv. 신비롭게, 이상하게|
+mythical|adj. 신화적인, 가공의|
+nameless|adj. 이름 없는|
+narration|n. 서술, 내레이션|
+narrowly|adv. 간신히, 좁게|
+nationally|adv. 전국적으로|
+nativity|n. 탄생|
+neatly|adv. 깔끔하게|
+needless|adj. 불필요한|needless to say=말할 필요도 없이
+negatively|adv. 부정적으로|
+negativity|n. 부정적인 성향|
+negotiator|n. 협상가|
+nervously|adv. 초조하게|
+nervousness|n. 긴장, 초조|
+neutrality|n. 중립|
+nicely|adv. 멋지게, 친절하게|
+nightly|adj. 매일 밤의, adv. 매일 밤|
+nominally|adv. 명목상|
+normalize|v. 정상화하다|
+noticeably|adv. 눈에 띄게|
+notification|n. 통지, 알림|
+notoriously|adv. 악명 높게|
+observable|adj. 관찰할 수 있는|
+observance|n. 준수, 축하 행사|
+observational|adj. 관찰의|
+obsessive|adj. 강박적인, 집착하는|
+obtainable|adj. 얻을 수 있는|
+occupational|adj. 직업의|
+oceanic|adj. 대양의|
+oddly|adv. 이상하게|
+offender|n. 범죄자, 위반자|
+oily|adj. 기름기 많은|
+opener|n. 따개, 개막 경기|
+openness|n. 개방성, 솔직함|
+operative|adj. 작동하는, 효력 있는, n. 공작원|
+optimization|n. 최적화|
+orally|adv. 구두로, 입으로|
+orbital|adj. 궤도의|
+orderly|adj. 정돈된, 질서 있는|
+ordinarily|adv. 보통, 대개|
+organically|adv. 유기적으로, 유기농으로|
+organizer|n. 조직자, 주최자|
+overboard|adv. 배 밖으로|go overboard=지나치게 하다
+overcast|adj. 구름이 뒤덮인, 흐린|
+overland|adj. 육로의, adv. 육로로|
+overthrow|v. 전복시키다, n. 전복|
+overtly|adv. 공공연히|
+overuse|n. 남용, v. 남용하다|
+overwhelmingly|adv. 압도적으로|
+painfully|adv. 고통스럽게, 몹시|
+painless|adj. 고통 없는|
+parenthood|n. 부모임|
+passionately|adv. 열정적으로|
+passively|adv. 수동적으로|
+pastor|n. 목사|
+payable|adj. 지불해야 하는|
+payer|n. 지불인|
+peacefully|adv. 평화롭게|
+penal|adj. 형벌의|
+penetration|n. 침투, 관통|
+periodical|n. 정기 간행물|
+periodically|adv. 주기적으로|
+perpetually|adv. 끊임없이, 영구히|
+persistently|adv. 끈질기게|
+petal|n. 꽃잎|
+photographic|adj. 사진의|
+photography|n. 사진술, 사진 촬영|
+picky|adj. 까다로운|
+pious|adj. 경건한, 독실한|
+pitiful|adj. 측은한, 한심한|
+placement|n. 배치, 취업 알선|
+plainly|adv. 분명히, 솔직히|
+planter|n. 화분, 농장주|
+playable|adj. 연주할 수 있는, 경기할 수 있는|
+pleasantly|adv. 즐겁게, 상냥하게|
+plentiful|adj. 풍부한|
+poetic|adj. 시적인|
+polarity|n. 양극성, 극성|
+politely|adv. 공손하게|
+politically|adv. 정치적으로|
+popularly|adv. 일반적으로, 대중적으로|
+portal|n. 입구, 포털|
+portrayal|n. 묘사|
+positional|adj. 위치의|
+positivity|n. 긍정성|
+possessive|adj. 소유욕이 강한, 소유의|
+postal|adj. 우편의|
+postponement|n. 연기|
+potency|n. 효능, 힘|
+powerfully|adv. 강력하게|
+powerless|adj. 무력한|
+precedence|n. 우선함|take precedence over=~보다 우선하다
+predatory|adj. 포식성의, 약탈하는|
+predictably|adv. 예상대로|
+predictive|adj. 예측의|
+predictor|n. 예측 변수, 예언자|
+preferable|adj. 더 나은, 선호되는|
+pregnancy|n. 임신|
+prematurely|adv. 너무 이르게, 조기에|
+presenter|n. 발표자, 진행자|
+preventable|adj. 예방할 수 있는|
+priesthood|n. 성직|
+primal|adj. 원시의, 근본적인|
+principally|adv. 주로|
+printer|n. 프린터, 인쇄업자|
+privately|adv. 개인적으로, 은밀히|
+privatization|n. 민영화|
+probation|n. 수습 기간, 보호 관찰|
+procedural|adj. 절차상의|
+procession|n. 행렬, 행진|
+processor|n. 처리기, 가공업자|
+procurement|n. 조달|
+professionalism|n. 전문성|
+professionally|adv. 전문적으로, 직업적으로|
+profoundly|adv. 깊이, 극심하게|
+progressively|adv. 점진적으로|
+projection|n. 예상, 투사, 영사|
+projector|n. 영사기, 프로젝터|
+prominence|n. 두드러짐, 명성|
+prominently|adv. 두드러지게|
+promoter|n. 기획자, 촉진자|
+propagation|n. 전파, 번식|
+prophetic|adj. 예언적인|
+protector|n. 보호자, 보호 장치|
+protester|n. 시위자|
+proudly|adv. 자랑스럽게|
+providence|n. 섭리, 신의 뜻|
+provider|n. 제공자, 공급자|
+prudence|n. 신중, 사려 분별|
+psychic|adj. 초자연적인, 정신의, n. 심령술사|
+psychologically|adv. 심리적으로|
+publicist|n. 홍보 담당자|
+punishable|adj. 처벌할 수 있는|
+purchaser|n. 구매자|
+purification|n. 정화|
+purposefully|adv. 목적을 갖고, 의도적으로|
+purposely|adv. 고의로|
+quarterly|adj. 분기별의, adv. 분기마다|
+quotation|n. 인용, 견적|
+racially|adv. 인종적으로|
+radiance|n. 광채, 빛남|
+radiator|n. 난방기, 라디에이터|
+radically|adv. 근본적으로, 급진적으로|
+rainy|adj. 비가 오는|
+ranger|n. 공원 관리인, 경비대원|
+rarity|n. 희귀함, 희귀한 것|
+ratification|n. 비준|
+ration|n. 배급량, v. 배급하다|
+rationally|adv. 이성적으로|
+reactive|adj. 반응을 보이는, 반동적인|
+reactor|n. 원자로, 반응기|
+readable|adj. 읽기 쉬운|
+readership|n. 독자 수, 독자층|
+realistically|adv. 현실적으로|
+reappear|v. 다시 나타나다|
+rearrange|v. 재배열하다|
+reassurance|n. 안심시키는 말, 안도|
+rebuild|v. 재건하다|
+recapture|v. 탈환하다, 되찾다|
+recognizable|adj. 알아볼 수 있는|
+reconnect|v. 다시 연결하다|
+reconsider|v. 재고하다|
+recorder|n. 녹음기, 기록자|
+recreate|v. 재현하다|
+recreational|adj. 오락의, 레크리에이션의|
+recruiter|n. 채용 담당자|
+recruitment|n. 모집, 채용|
+redeemer|n. 구원자|
+redesign|v. 재설계하다|
+redundancy|n. 불필요한 중복, 정리 해고|
+refill|v. 다시 채우다, n. 리필|
+reflector|n. 반사판|
+reformation|n. 개혁|
+reformer|n. 개혁가|
+regenerative|adj. 재생의|
+regularity|n. 규칙성|
+regulator|n. 조절 장치, 규제 기관|
+reimbursement|n. 상환, 변제|
+reinvent|v. 재창조하다, 쇄신하다|
+relatable|adj. 공감대를 형성하는|
+relational|adj. 관계의|
+relativity|n. 상대성, 상대성 이론|
+relentlessly|adv. 끈질기게, 가차 없이|
+reliably|adv. 믿을 수 있게|
+reliever|n. 완화제, 구원 투수|
+religiously|adv. 종교적으로, 꼬박꼬박|
+reluctance|n. 꺼림, 마지못해 함|
+reluctantly|adv. 마지못해|
+remake|v. 다시 만들다, n. 리메이크|
+remotely|adv. 원격으로, 조금도|
+removable|adj. 제거할 수 있는|
+rename|v. 이름을 다시 짓다|
+renewal|n. 갱신, 재개, 부활|
+rental|n. 임대, 임대료, adj. 임대의|
+reopen|v. 다시 열다|
+repay|v. 갚다, 보답하다|
+replay|n. 재생, 재시합, v. 재생하다|
+reset|v. 재설정하다|
+residency|n. 거주, 레지던트 기간|
+respectfully|adv. 공손하게|
+responsibly|adv. 책임감 있게|
+restart|v. 재개하다|
+restrictive|adj. 제한하는|
+restructure|v. 구조 조정하다|
+resurrection|n. 부활|
+retailer|n. 소매상|
+retainer|n. 보유자, 수임료|
+rethink|v. 재고하다|
+reunite|v. 재회하다, 재결합하다|
+reuse|v. 재사용하다, n. 재사용|
+reviewer|n. 평론가, 검토자|
+revisit|v. 다시 방문하다, 재검토하다|
+revolver|n. 리볼버 권총|
+rewrite|v. 다시 쓰다|
+rhythmic|adj. 리듬이 있는, 율동적인|
+richly|adv. 풍부하게, 화려하게|
+richness|n. 풍부함|
+rider|n. 타는 사람|
+ridiculously|adv. 터무니없이|
+rightful|adj. 정당한, 합법적인|
+rightly|adv. 정당하게, 올바르게|
+rigorously|adv. 엄격하게|
+romantically|adv. 낭만적으로|
+rosy|adj. 장밋빛의, 희망적인|
+rotational|adj. 회전의, 교대의|
+routinely|adv. 일상적으로|
+sadly|adv. 슬프게, 유감스럽게도|
+salty|adj. 짠|
+sampler|n. 견본품, 샘플러|
+saturation|n. 포화|
+saver|n. 절약하는 사람, 예금자|
+scandalous|adj. 수치스러운, 충격적인|
+scenic|adj. 경치가 좋은|
+scholarly|adj. 학구적인, 학문적인|
+scientifically|adv. 과학적으로|
+scorer|n. 득점자|
+seasonal|adj. 계절적인, 계절의|
+secondly|adv. 둘째로|
+secretive|adj. 비밀스러운|
+secretly|adv. 비밀리에|
+securely|adv. 안전하게, 단단히|
+seeker|n. 추구하는 사람|
+selector|n. 선택 장치, 선발 위원|
+selfishness|n. 이기심|
+selfless|adj. 이타적인, 사심 없는|
+seller|n. 판매자|
+seniority|n. 연공서열, 연장자임|
+senseless|adj. 무의미한, 의식이 없는|
+sensor|n. 감지기, 센서|
+seriousness|n. 심각성, 진지함|
+server|n. 서버, 시중드는 사람|
+settler|n. 정착민|
+severance|n. 단절, 해고|severance pay=퇴직금
+sexism|n. 성차별|
+sexist|adj. 성차별적인|
+shadowy|adj. 그늘진, 정체불명의|
+shady|adj. 그늘진, 수상한|
+shameful|adj. 수치스러운|
+shameless|adj. 뻔뻔한|
+sharpen|v. 날카롭게 하다, 깎다|
+sharpness|n. 날카로움, 선명함|
+shiny|adj. 빛나는, 반짝거리는|
+shockingly|adv. 충격적으로|
+shooter|n. 사수, 총격범|
+shorten|v. 짧게 하다, 단축하다|
+sickly|adj. 병약한|
+sickness|n. 질병, 메스꺼움|
+silently|adv. 조용히, 침묵하여|
+silvery|adj. 은빛의|
+simulator|n. 모의 장치|
+sinful|adj. 죄 많은|
+singularity|n. 특이성, 특이점|
+situational|adj. 상황의|
+skier|n. 스키 타는 사람|
+sleeper|n. 잠자는 사람, 침대차|
+sleepless|adj. 잠 못 이루는|
+slippery|adj. 미끄러운|
+smelly|adj. 냄새 나는|
+smoker|n. 흡연자|
+smoothly|adv. 순조롭게, 부드럽게|
+snowy|adj. 눈이 많이 내리는|
+sober|adj. 술 취하지 않은, 냉철한|
+socialization|n. 사회화|
+socially|adv. 사회적으로|
+soften|v. 부드럽게 하다, 완화하다|
+softly|adv. 부드럽게, 조용히|
+solemnly|adv. 엄숙하게|
+solicitation|n. 간청, 권유|
+solicitor|n. 사무 변호사|
+solidly|adv. 견고하게|
+sonic|adj. 음의, 음파의|
+sorely|adv. 몹시, 절실히|
+soreness|n. 쓰라림, 통증|
+soulful|adj. 감정이 풍부한|
+spaceship|n. 우주선|
+sparsely|adv. 드문드문|
+specialization|n. 전문화, 전공|
+specially|adv. 특별히|
+specificity|n. 특수성, 구체성|
+spectacularly|adv. 극적으로, 볼 만하게|
+speechless|adj. 말문이 막힌|
+speedy|adj. 빠른, 신속한|
+spirituality|n. 영성, 정신성|
+spiritually|adv. 정신적으로, 영적으로|
+spoiler|n. 스포일러, 망치는 사람|
+sponsorship|n. 후원|
+spontaneously|adv. 자발적으로, 즉흥적으로|
+sporty|adj. 스포츠를 좋아하는, 경쾌한|
+spotless|adj. 티끌 하나 없는|
+sprinter|n. 단거리 주자|
+squarely|adv. 정면으로, 분명히|
+stabilization|n. 안정화|
+stainless|adj. 녹슬지 않는, 흠 없는|
+stalker|n. 스토커|
+stallion|n. 종마|
+standardization|n. 표준화|
+starter|n. 시작하는 사람, 전채 요리|
+statehood|n. 국가로서의 지위|
+sterilization|n. 살균, 불임 수술|
+sticky|adj. 끈적거리는, 곤란한|
+stiffness|n. 뻣뻣함|
+stony|adj. 돌이 많은, 냉담한|
+stormy|adj. 폭풍우가 몰아치는, 격렬한|
+straighten|v. 똑바르게 하다|straighten out=바로잡다
+strangely|adv. 이상하게|
+strategically|adv. 전략적으로|
+stressful|adj. 스트레스가 많은|
+stretcher|n. 들것|
+striker|n. 공격수, 파업 참가자|
+strikingly|adv. 눈에 띄게|
+structurally|adv. 구조적으로|
+stuffy|adj. 답답한, 숨 막히는, 코가 막힌|
+stupidity|n. 어리석음|
+substantially|adv. 상당히, 크게|
+subtly|adv. 미묘하게|
+successively|adv. 연속적으로|
+sufficiency|n. 충분함|
+sufficiently|adv. 충분히|
+sugary|adj. 설탕이 든, 달콤한|
+suggestive|adj. 연상시키는, 시사하는|
+suicidal|adj. 자살하고 싶어 하는|
+suitably|adv. 적합하게|
+superbly|adv. 훌륭하게|
+supervisory|adj. 감독의|
+supplemental|adj. 보충의|
+suppression|n. 진압, 억제|
+supremely|adv. 지극히, 최고로|
+surveyor|n. 측량사, 조사관|
+suspiciously|adv. 수상쩍게, 의심스럽게|
+sweaty|adj. 땀에 젖은|
+sweetly|adv. 상냥하게, 달콤하게|
+sweetness|n. 달콤함, 다정함|
+swiftly|adv. 신속하게|
+symbolism|n. 상징주의, 상징성|
+synchronization|n. 동기화|
+systematically|adv. 체계적으로|
+systemic|adj. 체계의, 전신의|
+taker|n. 받는 사람, 응시자|
+tasteful|adj. 고상한, 세련된|
+tasteless|adj. 맛없는, 무례한|
+tasty|adj. 맛있는|
+taxable|adj. 과세 대상인|
+technically|adv. 기술적으로, 엄밀히 말하면|
+technologically|adv. 기술적으로|
+teller|n. 은행원, 이야기하는 사람|
+tenderness|n. 상냥함, 연함|
+tentatively|adv. 잠정적으로, 머뭇거리며|
+terminally|adv. 말기로|
+terrorist|n. 테러리스트|
+thankfully|adv. 다행스럽게도|
+theoretically|adv. 이론적으로|
+thickness|n. 두께, 굵기|
+thinly|adv. 얇게, 드문드문|
+thriller|n. 스릴러|
+tightly|adv. 단단히, 빽빽하게|
+tireless|adj. 지칠 줄 모르는|
+tonal|adj. 음조의, 색조의|
+tonic|n. 강장제, 토닉|
+topical|adj. 시사적인, 국소의|
+touchy|adj. 과민한, 다루기 까다로운|
+toughness|n. 강인함, 단단함|
+township|n. 군구, 소도시|
+toxicity|n. 독성|
+tracker|n. 추적 장치, 추적자|
+trader|n. 무역업자, 상인|
+tragically|adv. 비극적으로|
+trainee|n. 수습생, 훈련생|
+transferable|adj. 양도 가능한, 이동 가능한|
+transformational|adj. 변화시키는|
+transformer|n. 변압기|
+transplantation|n. 이식|
+transporter|n. 운송 차량, 운송업자|
+treasurer|n. 회계 담당자|
+treasury|n. 재무부, 국고, 보고|
+tremendously|adv. 엄청나게|
+trendy|adj. 유행하는, 최신 유행의|
+tricky|adj. 까다로운, 교묘한|
+trustee|n. 피신탁인, 이사|
+truthful|adj. 진실한|
+unacceptable|adj. 받아들일 수 없는|
+unattractive|adj. 매력 없는|
+unavailable|adj. 이용할 수 없는|
+unbroken|adj. 깨지지 않은, 연속된|
+unclean|adj. 더러운|
+unclear|adj. 불분명한|
+uncomfortably|adv. 불편하게|
+uncommon|adj. 흔하지 않은|
+unconditionally|adv. 무조건적으로|
+unconsciously|adv. 무의식적으로|
+unconstitutional|adj. 위헌의|
+undeniably|adv. 부인할 수 없게|
+understandable|adj. 이해할 수 있는|
+understatement|n. 절제된 표현|
+unexpectedly|adv. 뜻밖에, 예상외로|
+unfairly|adv. 불공평하게|
+unfaithful|adj. 불성실한, 바람을 피우는|
+unfavorable|adj. 불리한, 호의적이지 않은|
+unfit|adj. 부적합한, 건강하지 않은|
+unfriendly|adj. 불친절한, 비우호적인|
+ungrateful|adj. 고마워할 줄 모르는|
+unhappiness|n. 불행|
+unhealthy|adj. 건강에 해로운, 건강하지 못한|
+uniformity|n. 균일성, 획일성|
+uniformly|adv. 균일하게|
+unilaterally|adv. 일방적으로|
+unimportant|adj. 중요하지 않은|
+unintentional|adj. 고의가 아닌|
+uniquely|adv. 독특하게, 유일하게|
+universally|adv. 보편적으로|
+unjust|adj. 부당한|
+unlucky|adj. 운이 없는|
+unnatural|adj. 부자연스러운|
+unnecessarily|adv. 불필요하게|
+unofficial|adj. 비공식적인|
+unorthodox|adj. 정통이 아닌, 색다른|
+unpopular|adj. 인기 없는|
+unproductive|adj. 비생산적인|
+unprofessional|adj. 전문가답지 않은|
+unreal|adj. 비현실적인|
+unrealistic|adj. 비현실적인|
+unreliable|adj. 믿을 수 없는|
+unsafe|adj. 안전하지 않은|
+unsatisfactory|adj. 만족스럽지 못한|
+unstable|adj. 불안정한|
+unsuccessful|adj. 성공하지 못한|
+unsuitable|adj. 부적합한|
+unsure|adj. 확신하지 못하는|
+untimely|adj. 때 이른, 시기가 적절치 않은|
+untrue|adj. 사실이 아닌|
+unusually|adv. 대단히, 평소와 달리|
+unwelcome|adj. 반갑지 않은|
+unwell|adj. 몸이 안 좋은|
+unwillingness|n. 꺼림|
+unwise|adj. 현명하지 못한|
+unworthy|adj. 가치 없는, 자격 없는|
+urgency|n. 긴급, 긴박|
+urgently|adv. 급히, 긴급하게|
+usable|adj. 사용할 수 있는|
+usefulness|n. 유용성|
+utilization|n. 이용, 활용|
+vacancy|n. 빈자리, 공석|
+vaguely|adv. 막연하게, 희미하게|
+validation|n. 확인, 인정|
+valuation|n. 평가, 가치 산정|
+variously|adv. 다양하게|
+vastly|adv. 대단히, 엄청나게|
+venomous|adj. 독이 있는, 악의에 찬|
+vertically|adv. 수직으로|
+victorious|adj. 승리한|
+viewership|n. 시청자 수|
+vigilance|n. 경계, 조심|
+vigorously|adv. 활발하게, 힘차게|
+violently|adv. 격렬하게, 폭력적으로|
+violinist|n. 바이올리니스트|
+visibly|adv. 눈에 띄게|
+visitation|n. 방문, 면회|
+visualization|n. 시각화|
+visually|adv. 시각적으로|
+vividly|adv. 생생하게|
+volatility|n. 변동성, 휘발성|
+voluntarily|adv. 자발적으로|
+voucher|n. 상품권, 쿠폰|
+waiver|n. 포기, 면제 서류|
+wanderer|n. 방랑자|
+warmly|adv. 따뜻하게|
+warranty|n. 품질 보증서|
+watchful|adj. 지켜보는, 경계하는|
+watery|adj. 물기가 많은, 묽은|
+wavy|adj. 물결 모양의, 곱슬곱슬한|
+weakly|adv. 약하게|
+wearable|adj. 착용할 수 있는|
+wearer|n. 착용자|
+weaver|n. 직공, 베 짜는 사람|
+weirdly|adv. 이상하게|
+wellness|n. 건강, 웰니스|
+whiteness|n. 흰색, 흼|
+wildly|adv. 거칠게, 몹시|
+willful|adj. 고의적인, 고집 센|
+windy|adj. 바람이 부는|
+wisely|adv. 현명하게|
+wishful|adj. 갈망하는|wishful thinking=희망 사항
+wonderfully|adv. 훌륭하게, 놀랍게|
+workable|adj. 실행 가능한|
+wrongful|adj. 부당한, 불법의|
+wrongly|adv. 잘못되게, 부당하게|
+youthful|adj. 젊은, 젊음이 넘치는|
+alphabetically|adv. 알파벳순으로|
+auditory|adj. 청각의|
+capitalization|n. 대문자 사용, 자본화|
+conductivity|n. 전도성, 전도율|
+connectivity|n. 연결성|
+constitutionally|adv. 헌법상, 체질적으로|
+excellency|n. 각하|
+forcefully|adv. 강력하게|
+hastily|adv. 급히, 서둘러|
+lawfully|adv. 합법적으로|
+legalization|n. 합법화|
+liquidation|n. 청산|
+needlessly|adv. 불필요하게|
+preferably|adv. 되도록이면|
+repayment|n. 상환|
+reusable|adj. 재사용할 수 있는|
+rightfully|adv. 정당하게|
+seasonally|adv. 계절에 따라|
+tirelessly|adv. 지칠 줄 모르고|
+truthfully|adv. 진실하게|
+unbelievable|adj. 믿기 어려운, 놀라운|
+undercover|adj. 비밀리에 하는, 위장의|
+understandably|adv. 당연하게도|
+unimaginable|adj. 상상도 할 수 없는|
+unintentionally|adv. 무심코, 고의 아니게|
+unlawful|adj. 불법적인|
+unsuccessfully|adv. 실패하여|
+willfully|adv. 고의로|

@@ -1,4 +1,4 @@
-const C = 'voca-v12';
+const C = 'voca-v14';
 const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './dict.txt'];
 
 self.addEventListener('install', e => {
@@ -37,4 +37,13 @@ self.addEventListener('fetch', e => {
       }))
     );
   }
+});
+
+// 알림을 누르면 앱을 열거나 앞으로 가져옴
+self.addEventListener('notificationclick', e => {
+  e.notification.close();
+  e.waitUntil(self.clients.matchAll({ type:'window', includeUncontrolled:true }).then(cs => {
+    for (const c of cs) if ('focus' in c) return c.focus();
+    return self.clients.openWindow('./');
+  }));
 });
