@@ -523,8 +523,34 @@ async function aiLookup(chunk){
     return r;
   });
 }
+/* ---- 내장 사전 (dict.txt): 수능·내신 핵심 단어, 즉시 검색 ---- */
+let DICT = null, dictP = null;
+function loadDict(){
+  if (!dictP) dictP = fetch('dict.txt').then(r => r.ok ? r.text() : '').then(t => {
+    const m = new Map();
+    for (const line of t.split('\n')){
+      if (!line) continue;
+      const [w, ko, id] = line.split('|');
+      m.set(w, { ko, idioms:(id||'').split(';').filter(x=>x.includes('=')).map(x => { const k = x.indexOf('='); return { p:x.slice(0,k).trim(), m:x.slice(k+1).trim() }; }) });
+    }
+    return DICT = m;
+  }).catch(() => DICT = new Map());
+  return dictP;
+}
+async function dictGet(w){
+  const d = DICT || await loadDict(); const e = d.get(w); if (!e) return null;
+  return { word:w, ko:e.ko, pos:posFromKo(e.ko), idioms:e.idioms, syn:[], ant:[], phonetic:'', audio:'', found:true, dict:true };
+}
+/* 내장 사전 결과에 발음·유의어·반의어를 덧붙임 */
+async function enrich(r){
+  const [E, sy, an] = await Promise.all([fetchEn(r.word).catch(()=>null), fetchRel(r.word,'syn').catch(()=>[]), fetchRel(r.word,'ant').catch(()=>[])]);
+  r.phonetic = E?.phonetic || r.phonetic || ''; r.audio = E?.audio || r.audio || '';
+  r.syn = (sy.length ? sy : (E?.syn||[])).slice(0,6); r.ant = uniq([...an, ...(E?.ant||[])]).slice(0,6);
+  r.enriched = true; return r;
+}
 async function lookup(word){
   const w = word.trim().toLowerCase().replace(/\s+/g,' '); if (!w) return null;
+  const dr = await dictGet(w); if (dr) return dr;
   if (aiKey()){
     if (LC[w]?.ai) return LC[w];
     try { return (await aiLookup([w]))[0]; }
@@ -534,9 +560,14 @@ async function lookup(word){
 }
 /* 여러 단어 한꺼번에: AI는 15개씩 묶어서 요청 */
 async function lookupBatch(words, onProg){
-  const res = new Map(), todo = [];
-  for (const w of words){ if (aiKey() ? LC[w]?.ai : LC[w]) res.set(w, LC[w]); else todo.push(w); }
-  let done = words.length - todo.length; onProg(done);
+  const res = new Map(), todo = [], hits = [];
+  for (const w of words){
+    const dr = await dictGet(w);
+    if (dr){ res.set(w, dr); hits.push(dr); }
+    else if (aiKey() ? LC[w]?.ai : LC[w]) res.set(w, LC[w]); else todo.push(w);
+  }
+  let done = words.length - todo.length - hits.length; onProg(done);
+  for (let i = 0; i < hits.length; i += 6){ if (Bulk.stop) break; await Promise.all(hits.slice(i, i+6).map(enrich)); done += Math.min(6, hits.length - i); onProg(done); }
   if (aiKey()){
     for (let i = 0; i < todo.length; i += 15){
       if (Bulk.stop) break;
@@ -646,13 +677,13 @@ function resultCard(r){
     ${ex.length ? `<p class="muted small">이미 추가됨: ${ex.map(w=>esc(bookName(w.bookId))).join(', ')} · <a href="#" data-act="openWord" data-id="${ex[0].id}">저장된 뜻 고치기</a></p>` : ''}
     <div class="row" style="margin-top:14px"><select id="addBook" class="grow">${bookOptions(UI.lastBook)}</select>
     <button class="btn" data-act="editFromSearch">✏️ 고쳐서 추가</button><button class="btn primary" data-act="addFromSearch">추가</button></div>
-    ${r.ai ? '' : `<p class="muted small">${aiKey() ? '' : '⚙️ 설정에서 AI 사전을 연결하면 더 정확한 뜻이 나와요.'}</p>`}</section>`;
+    <p class="muted small">${r.dict ? '📘 내장 사전' : r.ai ? '🤖 AI 사전' : aiKey() ? '' : '⚙️ 설정에서 AI 사전을 연결하면 더 정확한 뜻이 나와요.'}</p></section>`;
 }
 async function doSearch(w){
   w = (w||'').trim().toLowerCase(); if (!w) return;
   UI.q = w; UI.searching = true; UI.result = null; render();
   const seq = UI.seq = (UI.seq||0) + 1;
-  try { const r = await lookup(w); if (seq !== UI.seq) return; UI.result = r; UI.recent = [w, ...UI.recent.filter(x=>x!==w)].slice(0,15); localStorage.setItem('voca-recent', JSON.stringify(UI.recent)); }
+  try { const r = await lookup(w); if (seq !== UI.seq) return; UI.result = r; if (r?.dict && !r.enriched) enrich(r).then(() => { if (UI.result === r && UI.tab === 'search') render(); }); UI.recent = [w, ...UI.recent.filter(x=>x!==w)].slice(0,15); localStorage.setItem('voca-recent', JSON.stringify(UI.recent)); }
   catch(e){ toast('인터넷 연결을 확인해 주세요'); }
   UI.searching = false; if (UI.tab==='search') render();
 }
@@ -730,6 +761,7 @@ async function formLookup(){
   try {
     const r = await lookup(w); if (!F) return;
     fillForm(r, false);
+    if (r?.dict && !r.enriched) enrich(r).then(() => { if (F && $('#fWord')?.value.trim().toLowerCase() === r.word){ F.phonetic = r.phonetic; F.audio = r.audio; const sy = $('#fSyn'), an = $('#fAnt'); if (sy && !sy.value.trim()) sy.value = r.syn.join(', '); if (an && !an.value.trim()) an.value = r.ant.join(', '); } });
     $('#fStatus').textContent = r.found || r.ko ? (r.ko ? '자동으로 채웠어요. 필요하면 고쳐 주세요.' : '영어 정보만 찾았어요. 뜻을 직접 적어 주세요.') : '사전에 없는 단어예요. 직접 입력할 수 있어요.';
   } catch(e){ if (F) $('#fStatus').textContent = '인터넷 연결이 없어 자동 입력을 못 했어요. 직접 입력해 주세요.'; }
 }
@@ -912,7 +944,7 @@ function viewSettings(){
   <label class="row between">틀린 단어 자동 즐겨찾기<input id="setAutoFav" type="checkbox" ${S.settings.autoFav?'checked':''}></label>
   <div class="lbl">데이터</div>
   <div class="row"><button class="btn grow" data-act="exportData">백업 내보내기</button><button class="btn grow" data-act="importData">백업 가져오기</button></div>
-  <p class="muted small">뜻: 선택한 AI (키가 없으면 위키낱말사전) · 발음: Free Dictionary API · 유의어/반의어: AI 또는 Datamuse</p>
+  <p class="muted small">뜻: 내장 사전(약 5,000단어) → 없으면 선택한 AI → 위키낱말사전 · 발음: Free Dictionary API · 유의어/반의어: AI 또는 Datamuse</p>
   <button class="btn full" data-act="closeModal">닫기</button>`;
 }
 
@@ -1120,6 +1152,7 @@ document.addEventListener('touchend', e => {
 
 render();
 Sync.init();
+loadDict();
 if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script>
 </body>
