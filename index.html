@@ -230,7 +230,7 @@ function grade(id, ok){
 }
 
 /* ---------- 사전 ---------- */
-let LC = {}; try { LC = JSON.parse(localStorage.getItem('voca-cache3')) || {}; } catch(e) {}
+let LC = {}; try { LC = JSON.parse(localStorage.getItem('voca-cache4')) || {}; } catch(e) {}
 async function fetchEn(w){
   const res = await fetch('https://api.dictionaryapi.dev/api/v2/entries/en/' + encodeURIComponent(w));
   if (res.status === 404) return null;
@@ -282,17 +282,6 @@ async function translate(q, w, max){
     if ((m.segment||'').trim().toLowerCase() === q.toLowerCase()) add(m.translation);
   return out.slice(0, max);
 }
-/* 품사마다 그 품사로 쓰일 때의 뜻을 따로 번역: 명사는 "the ~", 동사는 "to ~" */
-async function fetchKo(w, pos){
-  const ps = (pos||[]).filter(p=>POS_AB[p]).slice(0,3);
-  if (!ps.length) return (await translate(w, w, 3)).join(', ');
-  const qs = ps.map(p => p==='명사' ? `the ${w}` : p==='동사' ? `to ${w}` : w);
-  const rs = await Promise.allSettled(qs.map((q,i) => translate(q, w, i===0 ? 3 : 2)));
-  if (rs.every(r=>r.status==='rejected')) throw new Error('network');
-  const parts = [];
-  ps.forEach((p,i) => { const v = rs[i].status==='fulfilled' ? rs[i].value : []; if (v.length) parts.push(`${POS_AB[p]} ${v.join(', ')}`); });
-  return parts.join(', ');
-}
 /* 유의어·반의어: Datamuse(WordNet)에서 가져와 자주 쓰는 단어 순으로 정렬 */
 async function fetchRel(w, rel){
   const res = await fetch(`https://api.datamuse.com/words?rel_${rel}=${encodeURIComponent(w)}&md=f&max=40`);
@@ -302,23 +291,76 @@ async function fetchRel(w, rel){
     .filter(x => x.w !== w && x.f >= 0.5).sort((a,b) => b.f - a.f).map(x => x.w);
 }
 const uniq = a => [...new Set(a)];
+
+/* ---- 영어 위키낱말사전(Wiktionary)의 번역표에서 품사별 한국어 뜻 가져오기 ---- */
+const WK_POS = {Noun:'명사',Verb:'동사',Adjective:'형용사',Adverb:'부사',Pronoun:'대명사',Preposition:'전치사',Conjunction:'접속사',Interjection:'감탄사',Determiner:'한정사',Article:'관사',Numeral:'수사'};
+async function wikiText(page){
+  const res = await fetch(`https://en.wiktionary.org/w/api.php?action=parse&page=${encodeURIComponent(page)}&prop=wikitext&format=json&formatversion=2&redirects=1&origin=*`);
+  if (!res.ok) throw new Error(res.status);
+  const d = await res.json();
+  if (d.error) return '';
+  return d.parse?.wikitext || '';
+}
+function englishPart(wt){
+  const m = wt.match(/^==\s*English\s*==\s*$/m); if (!m) return '';
+  const rest = wt.slice(m.index + m[0].length);
+  const n = rest.search(/^==[^=].*==\s*$/m);
+  return n < 0 ? rest : rest.slice(0, n);
+}
+function koTerms(line){
+  const out = [];
+  for (const m of line.matchAll(/\{\{(?:t|tt|t\+|tt\+|t-check|t\+check)\|ko\|([^|}]+)/g)){
+    let t = m[1].replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, '$1').replace(/\([^)]*\)/g, '').replace(/[\u4e00-\u9fff]/g, '').trim();
+    if (t && !/[a-z]/i.test(t) && !out.includes(t)) out.push(t);
+  }
+  return out;
+}
+function parseTrans(text, map, subs){
+  let pos = null;
+  for (const line of text.split('\n')){
+    const h = line.match(/^(={3,6})\s*([^=]+?)\s*\1\s*$/);
+    if (h){
+      const name = h[2].trim();
+      if (WK_POS[name]) pos = WK_POS[name];
+      else if (/^(Etymology|Pronunciation|Proper noun)/.test(name)) pos = null;
+      continue;
+    }
+    const sub = line.match(/\{\{see translation subpage(?:\|([^|}]+))?/);
+    if (sub){ const p = WK_POS[sub[1]?.trim()] || pos; if (p) subs.add(p); continue; }
+    if (pos && /^\*+:?\s*Korean\s*:/.test(line)){
+      const arr = map.get(pos) || []; for (const t of koTerms(line)) if (!arr.includes(t)) arr.push(t); map.set(pos, arr);
+    } else if (pos && !map.has(pos) && /^(#|\{\{trans-top)/.test(line)) map.set(pos, map.get(pos) || []);
+  }
+}
+async function fetchWiki(w){
+  const wt = await wikiText(w); const en = englishPart(wt); if (!en) return null;
+  const map = new Map(), subs = new Set();
+  parseTrans(en, map, subs);
+  if (subs.size){
+    try { const st = englishPart(await wikiText(w + '/translations')) ; const m2 = new Map(); parseTrans(st, m2, new Set());
+      for (const [p, arr] of m2){ const a = map.get(p) || []; for (const t of arr) if (!a.includes(t)) a.push(t); map.set(p, a); } } catch(e){}
+  }
+  const pos = [...map.keys()];
+  const parts = [...map].filter(([p,a]) => a.length).map(([p,a]) => `${POS_AB[p]} ${a.slice(0,8).join(', ')}`);
+  return { pos, ko: parts.join(', ') };
+}
 async function lookup(word){
   const w = word.trim().toLowerCase(); if (!w) return null;
   if (LC[w]) return LC[w];
   const relP = Promise.allSettled([fetchRel(w,'syn'), fetchRel(w,'ant')]);
-  let E = null, enFail = false;
-  try { E = await fetchEn(w); } catch(e){ enFail = true; }
-  let K = '', koFail = false;
-  try { K = await fetchKo(w, E?.pos); } catch(e){ koFail = true; }
-  if (enFail && koFail) throw new Error('network');
+  const [en, wk] = await Promise.allSettled([fetchEn(w), fetchWiki(w)]);
+  const E = en.status==='fulfilled' ? en.value : null, W = wk.status==='fulfilled' ? wk.value : null;
+  let K = W?.ko || '';
+  // 위키낱말사전에 한국어 뜻이 없을 때만 번역기로 대표 뜻을 가져와요 (품사 표시 없이)
+  if (!K){ try { K = (await translate(w, w, 3)).join(', '); } catch(e){ if (en.status==='rejected' && wk.status==='rejected') throw new Error('network'); } }
   const [sy, an] = await relP;
   const SY = sy.status==='fulfilled' ? sy.value : [], AN = an.status==='fulfilled' ? an.value : [];
   const syn = (SY.length ? SY : (E?.syn||[])).slice(0,6);
   const ant = uniq([...AN, ...(E?.ant||[])]).slice(0,6);
-  const r = { word:w, ko:K, phonetic:E?.phonetic||'', audio:E?.audio||'', pos:E?.pos||[], syn, ant, found:!!E };
+  const r = { word:w, ko:K, phonetic:E?.phonetic||'', audio:E?.audio||'', pos:(W?.pos?.length ? W.pos : E?.pos)||[], syn, ant, found:!!(E || W?.ko) };
   if (E || K){
     LC[w] = r; const ks = Object.keys(LC); if (ks.length > 500) delete LC[ks[0]];
-    localStorage.setItem('voca-cache3', JSON.stringify(LC));
+    localStorage.setItem('voca-cache4', JSON.stringify(LC));
   }
   return r;
 }
@@ -666,7 +708,7 @@ function viewSettings(){
   <label class="row between">틀린 단어 자동 즐겨찾기<input id="setAutoFav" type="checkbox" ${S.settings.autoFav?'checked':''}></label>
   <div class="lbl">데이터</div>
   <div class="row"><button class="btn grow" data-act="exportData">백업 내보내기</button><button class="btn grow" data-act="importData">백업 가져오기</button></div>
-  <p class="muted small">사전: Free Dictionary API · 유의어/반의어: Datamuse · 한국어 뜻: MyMemory 번역</p>
+  <p class="muted small">한국어 뜻: 위키낱말사전(Wiktionary) · 발음·품사: Free Dictionary API · 유의어/반의어: Datamuse</p>
   <button class="btn full" data-act="closeModal">닫기</button>`;
 }
 
@@ -756,7 +798,21 @@ const A = {
   closeBook: () => { UI.book = null; render(); },
   bookMenu: d => openModal(`<h3>단어장 관리</h3><label>이름<input id="rnName" value="${esc(S.books[d.id].name)}" maxlength="40"></label>
     <div class="row" style="margin-top:12px"><button class="btn danger" data-act="deleteBook" data-id="${d.id}">단어장 삭제</button><span class="grow"></span>
-    <button class="btn" data-act="closeModal">취소</button><button class="btn primary" data-act="renameBook" data-id="${d.id}">저장</button></div>`),
+    <button class="btn" data-act="closeModal">취소</button><button class="btn primary" data-act="renameBook" data-id="${d.id}">저장</button></div>
+    <div class="lbl">뜻 다시 찾기</div><p class="muted small">이 단어장 모든 단어의 뜻·품사·유의어·반의어를 사전에서 새로 가져와요. 직접 고친 뜻도 바뀌어요. 즐겨찾기와 학습 기록은 그대로예요.</p>
+    <button class="btn full" id="rfGo" data-act="refreshBook" data-id="${d.id}">전부 다시 찾기</button><div id="rfStatus" class="muted small" style="margin-top:8px"></div>`),
+  refreshBook: async d => {
+    const ws = wordsOf(d.id); if (!ws.length) return toast('단어가 없어요');
+    Bulk.stop = false; $('#rfGo').disabled = true; let n = 0;
+    for (const w of ws){
+      if (Bulk.stop) return;
+      $('#rfStatus').textContent = `${n+1} / ${ws.length} 처리 중… (${w.word})`;
+      try { const r = await lookup(w.word); if (r && (r.ko || r.found)){ Object.assign(w, { ko:r.ko || w.ko, pos:r.pos, syn:r.syn, ant:r.ant, phonetic:r.phonetic || w.phonetic, audio:r.audio || w.audio }); touch(w); } } catch(e){}
+      n++; if (n % 5 === 0) save();
+      await new Promise(ok=>setTimeout(ok, 250));
+    }
+    save(); $('#rfStatus').textContent = `✅ ${n}개 단어의 뜻을 새로 가져왔어요`; $('#rfGo').disabled = false;
+  },
   renameBook: d => { const n = $('#rnName').value.trim(); if (!n) return; Object.assign(S.books[d.id], { name:n }); touch(S.books[d.id]); save(); closeModal(); },
   deleteBook: d => {
     const ws = wordsOf(d.id);
