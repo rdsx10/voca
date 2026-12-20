@@ -369,8 +369,19 @@ async function lookupFree(word){
 }
 /* ---- AI 사전 (Gemini): 내신·수능 기준 품사별 뜻 ---- */
 const AI_POS = {n:'명사',pron:'대명사',v:'동사',adj:'형용사',adv:'부사',prep:'전치사',conj:'접속사'};
-const aiKey = () => (S.settings.geminiKey||'').trim();
-const aiModel = () => (S.settings.geminiModel||'').trim() || 'gemini-flash-latest';
+/* AI 제공자: gemini 또는 groq(빠름) */
+const PROV = {
+  cerebras:  { name:'Cerebras',   label:'Cerebras (빠름)', keyF:'cerebrasKey', modelF:'cerebrasModel', model:'gpt-oss-120b', site:'cloud.cerebras.ai',
+               url:'https://api.cerebras.ai/v1/chat/completions', effort:'reasoning_effort' },
+  openrouter:{ name:'OpenRouter', label:'OpenRouter', keyF:'openrouterKey', modelF:'openrouterModel', model:'openai/gpt-oss-120b:free', site:'openrouter.ai/keys',
+               url:'https://openrouter.ai/api/v1/chat/completions', effort:'reasoning' },
+  groq:      { name:'Groq',       label:'Groq', keyF:'groqKey', modelF:'groqModel', model:'openai/gpt-oss-120b', site:'console.groq.com/keys',
+               url:'https://api.groq.com/openai/v1/chat/completions', effort:'reasoning_effort' },
+  gemini:    { name:'Gemini',     label:'Gemini', keyF:'geminiKey', modelF:'geminiModel', model:'gemini-flash-latest', site:'aistudio.google.com' }
+};
+const aiProv = () => PROV[S.settings.aiProvider] ? S.settings.aiProvider : 'gemini';
+const aiKey = () => (S.settings[PROV[aiProv()].keyF]||'').trim();
+const aiModel = () => (S.settings[PROV[aiProv()].modelF]||'').trim() || PROV[aiProv()].model;
 const sleep = ms => new Promise(ok=>setTimeout(ok, ms));
 function aiPrompt(words){
   return `너는 한국 고등학생이 내신과 수능(모의고사)을 준비할 때 쓰는 영한사전이야.
@@ -418,7 +429,32 @@ function thinkCfg(){
   return m==='level' ? { thinkingLevel:'minimal' } : m==='budget' ? { thinkingBudget:0 } : null;
 }
 function nextThink(){ const m = localStorage.getItem(thinkKey()) || 'level'; const i = THINK.indexOf(m); if (i < THINK.length-1){ localStorage.setItem(thinkKey(), THINK[i+1]); return true; } return false; }
+const dropped = {};   // 서비스가 지원하지 않는 옵션은 기억했다가 빼고 보내요
+async function chatCall(words, retry = true){
+  const P = PROV[aiProv()], model = aiModel(), key = aiProv() + ':' + model;
+  const off = dropped[key] || (dropped[key] = {});
+  const body = { model, temperature:0.1,
+    messages:[{ role:'user', content: aiPrompt(words) + '\n\n응답은 반드시 {"items": [위 형식의 항목 배열]} 형태의 JSON 객체 하나로만 해.' }] };
+  if (!off.format) body.response_format = { type:'json_object' };
+  if (!off.effort && /gpt-oss|o\d|reason/i.test(model)){ if (P.effort === 'reasoning') body.reasoning = { effort:'low' }; else body.reasoning_effort = 'low'; }
+  const headers = { 'Content-Type':'application/json', 'Authorization':'Bearer ' + aiKey() };
+  if (aiProv() === 'openrouter'){ headers['HTTP-Referer'] = location.origin; headers['X-Title'] = 'Voca'; }
+  const res = await fetch(P.url, { method:'POST', headers, body:JSON.stringify(body) });
+  if (res.status === 400 || res.status === 422){
+    const t = await res.clone().text();
+    if ((body.reasoning || body.reasoning_effort) && /reason/i.test(t)){ off.effort = true; return chatCall(words, retry); }
+    if (body.response_format && /response_format|json/i.test(t)){ off.format = true; return chatCall(words, retry); }
+  }
+  if (res.status === 429 && retry){ const ra = Math.min(30, +(res.headers.get('retry-after')||8)); toast('AI 사용량이 많아 잠시 기다리는 중…'); await sleep(ra*1000); return chatCall(words, false); }
+  if (!res.ok){ let m = ''; try { m = (await res.json()).error?.message || ''; } catch(e){} const err = new Error(m || ('HTTP ' + res.status)); err.status = res.status; throw err; }
+  const d = await res.json();
+  let txt = (d.choices?.[0]?.message?.content || '').trim().replace(/^```(?:json)?\s*/,'').replace(/\s*```$/,'');
+  const a = txt.indexOf('{'), b = txt.lastIndexOf('}'); if (a > 0 || (b >= 0 && b < txt.length-1)) txt = txt.slice(a, b+1);
+  const obj = JSON.parse(txt);
+  return Array.isArray(obj) ? obj : (obj.items || obj.entries || [obj]);
+}
 async function aiCall(words, retry = true){
+  if (aiProv() !== 'gemini') return chatCall(words, retry);
   const gc = { temperature:0.1, responseMimeType:'application/json' };
   if (!noSchema) gc.responseSchema = AI_SCHEMA;
   const tc = thinkCfg(); if (tc) gc.thinkingConfig = tc;
@@ -440,7 +476,7 @@ async function aiCall(words, retry = true){
 }
 function aiErrMsg(e){
   const st = e.status;
-  return st===400 || st===403 ? 'AI 키가 올바르지 않거나 사용할 수 없어요. 설정에서 키를 확인해 주세요'
+  return st===400 || st===401 || st===403 ? 'AI 키가 올바르지 않거나 사용할 수 없어요. 설정에서 키를 확인해 주세요'
     : st===404 ? 'AI 모델을 찾지 못했어요. 설정의 모델 이름을 확인해 주세요'
     : st===429 ? 'AI 무료 사용 한도를 넘었어요. 잠시 후 다시 시도해 주세요'
     : 'AI 사전 연결 실패: ' + (e.message || '네트워크 오류');
@@ -863,18 +899,20 @@ function viewSettings(){
   ${!FIREBASE_CONFIG ? '<p class="muted small">아직 Firebase 설정값이 없어서 이 기기에만 저장되고 있어요.</p>'
     : u ? `<p>${esc(u.email||u.displayName||'로그인됨')}<br><span class="muted small">${syncText()}</span></p><button class="btn" data-act="logout">로그아웃</button>`
     : '<p class="muted small">같은 구글 계정으로 로그인하면 폰과 태블릿이 자동으로 동기화돼요.</p><button class="btn primary full" data-act="login">구글로 로그인</button>'}
-  <div class="lbl">AI 사전 (Gemini)</div>
+  <div class="lbl">AI 사전</div>
   <p class="muted small">API 키를 넣으면 내신·수능 기준으로 품사별 뜻과 숙어를 정리해요. 키는 내 계정 데이터에만 저장돼요.</p>
-  <input id="setKey" type="password" placeholder="Gemini API 키 붙여넣기" value="${esc(aiKey())}" autocomplete="off" autocapitalize="off" spellcheck="false">
+  <div class="seg" style="margin-bottom:8px">${['cerebras','openrouter','gemini','groq'].map(p=>`<button class="${aiProv()===p?'on':''}" data-act="setProv" data-v="${p}" style="font-size:13px">${PROV[p].label}</button>`).join('')}</div>
+  <p class="muted small">키 만드는 곳: ${PROV[aiProv()].site}</p>
+  <input id="setKey" type="password" placeholder="${PROV[aiProv()].name} API 키 붙여넣기" value="${esc(aiKey())}" autocomplete="off" autocapitalize="off" spellcheck="false">
   <div class="row" style="margin-top:8px"><button class="btn grow" data-act="testAI">연결 테스트</button></div>
   <div id="aiStatus" class="muted small" style="margin-top:6px">${aiKey() ? '키가 저장되어 있어요.' : '키가 없으면 무료 사전을 써요 (정확도 낮음).'}</div>
-  <details style="margin-top:8px"><summary class="muted small">고급: 모델 이름 (느리면 gemini-flash-lite-latest)</summary><input id="setModel" placeholder="gemini-flash-latest" value="${esc(S.settings.geminiModel||'')}" autocapitalize="off" spellcheck="false" style="margin-top:6px"></details>
+  <details style="margin-top:8px"><summary class="muted small">고급: 모델 이름${aiProv()==='gemini' ? ' (느리면 gemini-flash-lite-latest)' : ''}</summary><input id="setModel" placeholder="${PROV[aiProv()].model}" value="${esc(S.settings[PROV[aiProv()].modelF]||'')}" autocapitalize="off" spellcheck="false" style="margin-top:6px"></details>
   <div class="lbl">학습</div>
   <label class="row between">하루 목표 단어 수<input id="setGoal" type="number" min="5" max="500" inputmode="numeric" value="${S.settings.goal}" style="width:90px;margin:0"></label>
   <label class="row between">틀린 단어 자동 즐겨찾기<input id="setAutoFav" type="checkbox" ${S.settings.autoFav?'checked':''}></label>
   <div class="lbl">데이터</div>
   <div class="row"><button class="btn grow" data-act="exportData">백업 내보내기</button><button class="btn grow" data-act="importData">백업 가져오기</button></div>
-  <p class="muted small">뜻: Gemini AI (키가 없으면 위키낱말사전) · 발음: Free Dictionary API · 유의어/반의어: AI 또는 Datamuse</p>
+  <p class="muted small">뜻: 선택한 AI (키가 없으면 위키낱말사전) · 발음: Free Dictionary API · 유의어/반의어: AI 또는 Datamuse</p>
   <button class="btn full" data-act="closeModal">닫기</button>`;
 }
 
@@ -961,10 +999,12 @@ const A = {
     F = { isNew:true, again:false, phonetic:r.phonetic, audio:r.audio, looked:r.word };
     openModal(wordForm({ ...r, bookId, fav:false }, true));
   },
+  setProv: d => { S.settings.aiProvider = d.v; touch(S.settings); save(); $('#sheet').innerHTML = viewSettings(); },
   testAI: async () => {
     if (!aiKey()) return toast('먼저 API 키를 붙여넣어 주세요');
     $('#aiStatus').textContent = '테스트 중…';
-    try { const r = await aiLookup(['process']); $('#aiStatus').textContent = `✅ 연결 성공 · process → ${r[0].ko}`; }
+    const t0 = Date.now(); delete LC['process'];
+    try { const r = await aiLookup(['process']); $('#aiStatus').textContent = `✅ 연결 성공 (${((Date.now()-t0)/1000).toFixed(1)}초) · process → ${r[0].ko}`; }
     catch(e){ $('#aiStatus').textContent = '❌ ' + aiErrMsg(e); }
   },
   newBook: () => openModal(`<h3>새 단어장</h3><form data-form="newBook"><input id="nbName" placeholder="예: 토익 Day 1" maxlength="40"></form>
@@ -1051,8 +1091,8 @@ document.addEventListener('change', e => {
   if (id==='sSrc') UI.setup.src = e.target.value;
   if (id==='addBook') UI.lastBook = e.target.value;
   if (id==='setGoal'){ const g = Math.max(5, Math.min(500, +e.target.value||20)); S.settings.goal = g; touch(S.settings); save(); }
-  if (id==='setKey'){ S.settings.geminiKey = e.target.value.trim(); touch(S.settings); save(); $('#aiStatus').textContent = S.settings.geminiKey ? '키를 저장했어요. 연결 테스트를 눌러 확인해 보세요.' : '키를 지웠어요.'; }
-  if (id==='setModel'){ S.settings.geminiModel = e.target.value.trim(); touch(S.settings); save(); }
+  if (id==='setKey'){ S.settings[PROV[aiProv()].keyF] = e.target.value.trim(); touch(S.settings); save();  $('#aiStatus').textContent = aiKey() ? '키를 저장했어요. 연결 테스트를 눌러 확인해 보세요.' : '키를 지웠어요.'; }
+  if (id==='setModel'){ S.settings[PROV[aiProv()].modelF] = e.target.value.trim(); touch(S.settings); save(); }
   if (id==='setAutoFav'){ S.settings.autoFav = e.target.checked; touch(S.settings); save(); }
   if (id==='importFile'){
     const file = e.target.files[0]; if (!file) return;
