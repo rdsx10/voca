@@ -1,4 +1,4 @@
-const C = 'voca-v6';
+const C = 'voca-v7';
 const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
@@ -20,7 +20,7 @@ self.addEventListener('fetch', e => {
   if (u.origin === location.origin) {
     if (e.request.mode === 'navigate') {
       e.respondWith(
-        fetch(e.request)
+        fetch(e.request, { cache:'no-store' })
           .then(r => { const cp = r.clone(); caches.open(C).then(c => c.put('./index.html', cp)); return r; })
           .catch(() => caches.match('./index.html'))
       );

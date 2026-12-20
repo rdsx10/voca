@@ -233,7 +233,7 @@ function grade(id, ok){
 }
 
 /* ---------- 사전 ---------- */
-let LC = {}; try { LC = JSON.parse(localStorage.getItem('voca-cache5')) || {}; } catch(e) {}
+let LC = {}; try { LC = JSON.parse(localStorage.getItem('voca-cache6')) || {}; } catch(e) {}
 async function fetchEn(w){
   const res = await fetch('https://api.dictionaryapi.dev/api/v2/entries/en/' + encodeURIComponent(w));
   if (res.status === 404) return null;
@@ -363,7 +363,7 @@ async function lookupFree(word){
   const r = { word:w, ko:K, phonetic:E?.phonetic||'', audio:E?.audio||'', pos:(W?.pos?.length ? W.pos : E?.pos)||[], syn, ant, found:!!(E || W?.ko) };
   if (E || K){
     LC[w] = r; const ks = Object.keys(LC); if (ks.length > 500) delete LC[ks[0]];
-    localStorage.setItem('voca-cache5', JSON.stringify(LC));
+    localStorage.setItem('voca-cache6', JSON.stringify(LC));
   }
   return r;
 }
@@ -388,14 +388,35 @@ function aiPrompt(words){
 6. 표제어 자체가 숙어나 구(띄어쓰기 포함)이면 senses와 idioms는 []로 두고, phrase_ko에 뜻을 넣어.
 7. syn, ant에는 수능 수준에서 자주 쓰는 유의어·반의어 영어 단어를 최대 4개씩 넣어. 없으면 [].
 8. 영어 단어가 아니거나 철자가 틀렸으면 senses와 phrase_ko를 []로 둬.
+9. 각 뜻은 반드시 그 품사에 맞는 한국어 형태여야 해:
+   - n(명사): '과정', '도움' (끝이 '~다'로 끝나면 안 됨)
+   - v(동사): '처리하다', '좋아하다' (반드시 '~다'로 끝남)
+   - adj(형용사): '중요한', '행복한'처럼 '~ㄴ/~한' 형태
+   - adv(부사): '잘', '빨리', '충분히', '아주'처럼 '~게/~히/~이' 등 부사 형태 ('~다'로 끝나면 안 됨)
+   - prep(전치사)·conj(접속사): '~와 같은', '~처럼', '~ 때문에', '~하는 동안'처럼 '~'를 붙여서
+10. 다른 표제어와 섞지 말고, word에는 받은 표제어를 철자 그대로 써.
+
+예시:
+[{"word":"like","senses":[{"pos":"v","ko":["좋아하다","원하다"]},{"pos":"prep","ko":["~와 같은","~처럼"]},{"pos":"conj","ko":["~처럼","마치 ~인 것처럼"]},{"pos":"adj","ko":["비슷한"]},{"pos":"n","ko":["비슷한 것","좋아하는 것"]}],"idioms":[{"phrase":"feel like -ing","ko":"~하고 싶다"},{"phrase":"look like","ko":"~처럼 보이다"}],"phrase_ko":[],"syn":["enjoy","similar"],"ant":["dislike","unlike"]},
+ {"word":"well","senses":[{"pos":"adv","ko":["잘","충분히","훨씬"]},{"pos":"adj","ko":["건강한"]},{"pos":"n","ko":["우물"]}],"idioms":[{"phrase":"as well as","ko":"~뿐만 아니라"}],"phrase_ko":[],"syn":["properly"],"ant":["badly"]}]
 
 표제어: ${JSON.stringify(words)}`;
 }
+const AI_SCHEMA = { type:'ARRAY', items:{ type:'OBJECT', properties:{
+  word:{ type:'STRING' },
+  senses:{ type:'ARRAY', items:{ type:'OBJECT', properties:{ pos:{ type:'STRING', enum:['n','pron','v','adj','adv','prep','conj'] }, ko:{ type:'ARRAY', items:{ type:'STRING' } } }, required:['pos','ko'] } },
+  idioms:{ type:'ARRAY', items:{ type:'OBJECT', properties:{ phrase:{ type:'STRING' }, ko:{ type:'STRING' } }, required:['phrase','ko'] } },
+  phrase_ko:{ type:'ARRAY', items:{ type:'STRING' } }, syn:{ type:'ARRAY', items:{ type:'STRING' } }, ant:{ type:'ARRAY', items:{ type:'STRING' } }
+}, required:['word','senses','idioms','phrase_ko','syn','ant'] } };
+let noSchema = false;
 async function aiCall(words, retry = true){
+  const gc = { temperature:0.1, responseMimeType:'application/json' };
+  if (!noSchema) gc.responseSchema = AI_SCHEMA;
   const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(aiModel())}:generateContent`, {
     method:'POST', headers:{ 'Content-Type':'application/json', 'x-goog-api-key':aiKey() },
-    body: JSON.stringify({ contents:[{ role:'user', parts:[{ text:aiPrompt(words) }] }], generationConfig:{ temperature:0.2, responseMimeType:'application/json' } })
+    body: JSON.stringify({ contents:[{ role:'user', parts:[{ text:aiPrompt(words) }] }], generationConfig:gc })
   });
+  if (res.status === 400 && !noSchema){ const t = await res.clone().text(); if (/schema/i.test(t)){ noSchema = true; return aiCall(words, retry); } }
   if (res.status === 429 && retry){ toast('AI 사용량이 많아 잠시 기다리는 중…'); await sleep(20000); return aiCall(words, false); }
   if (!res.ok){ let m = ''; try { m = (await res.json()).error?.message || ''; } catch(e){} const err = new Error(m || ('HTTP ' + res.status)); err.status = res.status; throw err; }
   const d = await res.json();
@@ -417,7 +438,13 @@ function aiToEntry(a){
     const p = String(sn.pos||'').toLowerCase().replace(/\.$/,'');
     if (!AI_POS[p]) continue;
     const arr = groups.get(p) || [];
-    for (const k of sn.ko || []){ const c = clean(k); if (c && !arr.includes(c)) arr.push(c); }
+    for (const k of sn.ko || []){
+      const c = clean(k); if (!c || arr.includes(c)) continue;
+      const endsDa = /다$/.test(c.replace(/\([^)]*\)$/,'').trim());
+      if (p==='v' && !endsDa) continue;            // 동사 뜻은 '~다'
+      if ((p==='n' || p==='adv') && endsDa) continue; // 명사·부사 뜻이 '~다'면 잘못된 것
+      arr.push(c);
+    }
     groups.set(p, arr);
   }
   const parts = [...groups].filter(([,a]) => a.length).map(([p,a]) => `${p}. ${a.slice(0,8).join(', ')}`);
@@ -428,12 +455,12 @@ function aiToEntry(a){
 }
 function cachePut(w, r){
   LC[w] = r; const ks = Object.keys(LC); if (ks.length > 800) delete LC[ks[0]];
-  try { localStorage.setItem('voca-cache5', JSON.stringify(LC)); } catch(e){}
+  try { localStorage.setItem('voca-cache6', JSON.stringify(LC)); } catch(e){}
 }
 async function aiLookup(chunk){
   const [ai, ens] = await Promise.all([aiCall(chunk), Promise.all(chunk.map(w => w.includes(' ') ? null : fetchEn(w).catch(()=>null)))]);
   return chunk.map((w, i) => {
-    const a = ai.find(x => String(x?.word||'').trim().toLowerCase() === w) || ai[i];
+    const a = ai.find(x => String(x?.word||'').trim().toLowerCase() === w) || (ai.length === chunk.length && !String(ai[i]?.word||'').trim() ? ai[i] : null);
     const e = aiToEntry(a), E = ens[i];
     const r = { word:w, ko:e.ko, pos:e.pos, idioms:e.idioms, syn:e.syn, ant:e.ant, phonetic:E?.phonetic||'', audio:E?.audio||'', found:!!e.ko, ai:true };
     if (r.ko) cachePut(w, r);
@@ -568,7 +595,8 @@ function resultCard(r){
 async function doSearch(w){
   w = (w||'').trim().toLowerCase(); if (!w) return;
   UI.q = w; UI.searching = true; UI.result = null; render();
-  try { UI.result = await lookup(w); UI.recent = [w, ...UI.recent.filter(x=>x!==w)].slice(0,15); localStorage.setItem('voca-recent', JSON.stringify(UI.recent)); }
+  const seq = UI.seq = (UI.seq||0) + 1;
+  try { const r = await lookup(w); if (seq !== UI.seq) return; UI.result = r; UI.recent = [w, ...UI.recent.filter(x=>x!==w)].slice(0,15); localStorage.setItem('voca-recent', JSON.stringify(UI.recent)); }
   catch(e){ toast('인터넷 연결을 확인해 주세요'); }
   UI.searching = false; if (UI.tab==='search') render();
 }
@@ -677,22 +705,30 @@ function openWordForm(id){
 const Bulk = { stop:false };
 function bulkForm(){
   return `<h3>여러 개 추가</h3>
-  <p class="muted small">한 줄에 하나씩, 또는 쉼표로 구분해서 붙여 넣으세요. 뜻은 자동으로 채워져요.</p>
+  <p class="muted small">한 줄에 하나씩, 또는 쉼표로 구분해서 붙여 넣으세요. 뜻은 자동으로 채워져요.<br>프린트처럼 <b>process 과정, 처리하다</b> 식으로 뜻을 같이 쓰면 적힌 뜻을 그대로 저장해요.</p>
   <label>단어장<select id="bBook" style="margin-top:4px">${bookOptions(UI.book||UI.lastBook)}</select></label>
-  <textarea id="bText" rows="8" placeholder="apple&#10;borrow&#10;curious" autocapitalize="off" spellcheck="false" style="margin-top:10px"></textarea>
+  <textarea id="bText" rows="8" placeholder="apple&#10;borrow&#10;process 과정, 처리하다" autocapitalize="off" spellcheck="false" style="margin-top:10px"></textarea>
   <div id="bStatus" class="muted small" style="margin-top:8px"></div>
   <div class="row" style="margin-top:12px"><button class="btn grow" data-act="closeModal">닫기</button><button class="btn primary grow" id="bGo" data-act="bulkGo">추가하기</button></div>`;
 }
 async function bulkGo(){
   const bookId = $('#bBook').value;
-  const items = [...new Set($('#bText').value.split(/[\n,]+/).map(x=>x.trim().toLowerCase().replace(/\s+/g,' ')).filter(x=>/^[a-z][a-z'~. -]*$/.test(x)))];
+  const given = new Map(); const raw = [];
+  for (const line of $('#bText').value.split('\n')){
+    const k = line.search(/[가-힣~]/);
+    if (k > 0 && /[a-z]/i.test(line.slice(0,k))){   // "process 과정, 처리하다" 처럼 뜻이 같이 있는 줄
+      const w = line.slice(0,k).replace(/[\s:=\-–—\/|.]+$/,'').trim().toLowerCase().replace(/\s+/g,' ');
+      if (w){ raw.push(w); given.set(w, line.slice(k).trim()); }
+    } else raw.push(...line.split(','));
+  }
+  const items = [...new Set(raw.map(x=>x.trim().toLowerCase().replace(/\s+/g,' ')).filter(x=>/^[a-z][a-z'~. -]*$/.test(x)))];
   if (!items.length) return toast('영어 단어를 입력해 주세요');
   Bulk.stop = false; $('#bGo').disabled = true;
   let added = 0, skipped = 0; const noMean = [];
   const fresh = items.filter(w => { if (wordsOf(bookId).some(x=>x.word===w)){ skipped++; return false; } return true; });
   const found = await lookupBatch(fresh, n => { if ($('#bStatus')) $('#bStatus').textContent = `${n} / ${fresh.length} 뜻 찾는 중…`; });
   if (Bulk.stop) return;
-  for (const w of fresh){ const r = found.get(w) || { word:w }; newWord(bookId, r); added++; if (!r.ko) noMean.push(w); }
+  for (const w of fresh){ const r = { ...(found.get(w) || { word:w }) }; if (given.has(w)){ r.ko = given.get(w); r.pos = hasAb(r.ko) ? posFromKo(r.ko) : []; } newWord(bookId, r); added++; if (!r.ko) noMean.push(w); }
   save(); UI.lastBook = bookId;
   if (Bulk.stop) return;
   $('#bGo').disabled = false; $('#bText').value = '';
