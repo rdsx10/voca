@@ -1,4 +1,4 @@
-const C = 'voca-v8';
+const C = 'voca-v9';
 const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {

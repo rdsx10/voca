@@ -233,7 +233,7 @@ function grade(id, ok){
 }
 
 /* ---------- 사전 ---------- */
-let LC = {}; try { LC = JSON.parse(localStorage.getItem('voca-cache6')) || {}; } catch(e) {}
+let LC = {}; try { LC = JSON.parse(localStorage.getItem('voca-cache7')) || {}; } catch(e) {}
 async function fetchEn(w){
   const res = await fetch('https://api.dictionaryapi.dev/api/v2/entries/en/' + encodeURIComponent(w));
   if (res.status === 404) return null;
@@ -363,7 +363,7 @@ async function lookupFree(word){
   const r = { word:w, ko:K, phonetic:E?.phonetic||'', audio:E?.audio||'', pos:(W?.pos?.length ? W.pos : E?.pos)||[], syn, ant, found:!!(E || W?.ko) };
   if (E || K){
     LC[w] = r; const ks = Object.keys(LC); if (ks.length > 500) delete LC[ks[0]];
-    localStorage.setItem('voca-cache6', JSON.stringify(LC));
+    localStorage.setItem('voca-cache7', JSON.stringify(LC));
   }
   return r;
 }
@@ -391,10 +391,11 @@ function aiPrompt(words){
 9. 각 뜻은 반드시 그 품사에 맞는 한국어 형태여야 해:
    - n(명사): '과정', '도움' (끝이 '~다'로 끝나면 안 됨)
    - v(동사): '처리하다', '좋아하다' (반드시 '~다'로 끝남)
-   - adj(형용사): '중요한', '행복한'처럼 '~ㄴ/~한' 형태
+   - adj(형용사): '중요한', '행복한', '공정한'처럼 반드시 '~ㄴ/~한/~은' 형태 ('~하다'로 쓰지 마)
    - adv(부사): '잘', '빨리', '충분히', '아주'처럼 '~게/~히/~이' 등 부사 형태 ('~다'로 끝나면 안 됨)
    - prep(전치사)·conj(접속사): '~와 같은', '~처럼', '~ 때문에', '~하는 동안'처럼 '~'를 붙여서
 10. 다른 표제어와 섞지 말고, word에는 받은 표제어를 철자 그대로 써.
+11. 파생어의 뜻을 넣지 마. 예: extinguish는 동사뿐이라 'v. 끄다, 소멸시키다'만 있고, '소화기'는 extinguisher의 뜻이므로 넣으면 안 돼. 영어사전에 그 품사로 실제 등재된 경우만 써.
 
 예시:
 [{"word":"like","senses":[{"pos":"v","ko":["좋아하다","원하다"]},{"pos":"prep","ko":["~와 같은","~처럼"]},{"pos":"conj","ko":["~처럼","마치 ~인 것처럼"]},{"pos":"adj","ko":["비슷한"]},{"pos":"n","ko":["비슷한 것","좋아하는 것"]}],"idioms":[{"phrase":"feel like -ing","ko":"~하고 싶다"},{"phrase":"look like","ko":"~처럼 보이다"}],"phrase_ko":[],"syn":["enjoy","similar"],"ant":["dislike","unlike"]},
@@ -444,7 +445,7 @@ function aiErrMsg(e){
     : st===429 ? 'AI 무료 사용 한도를 넘었어요. 잠시 후 다시 시도해 주세요'
     : 'AI 사전 연결 실패: ' + (e.message || '네트워크 오류');
 }
-function aiToEntry(a){
+function aiToEntry(a, allowed){
   const clean = t => String(t||'').trim().replace(/[.。]$/,'');
   const groups = new Map();
   for (const sn of a?.senses || []){
@@ -456,9 +457,15 @@ function aiToEntry(a){
       const endsDa = /다$/.test(c.replace(/\([^)]*\)$/,'').trim());
       if (p==='v' && !endsDa) continue;            // 동사 뜻은 '~다'
       if ((p==='n' || p==='adv') && endsDa) continue; // 명사·부사 뜻이 '~다'면 잘못된 것
-      arr.push(c);
+      const c2 = p==='adj' ? c.replace(/하다$/, '한') : c;
+      if (!arr.includes(c2)) arr.push(c2);
     }
     groups.set(p, arr);
+  }
+  // 영어사전(Free Dictionary)에 있는 품사만 남김. 예: extinguish는 동사뿐 → AI가 만든 명사 뜻은 버림
+  if (allowed && allowed.length){
+    const ok = [...groups.keys()].filter(p => allowed.includes(AI_POS[p]));
+    if (ok.length) for (const p of [...groups.keys()]) if (!ok.includes(p)) groups.delete(p);
   }
   const parts = [...groups].filter(([,a]) => a.length).map(([p,a]) => `${p}. ${a.slice(0,8).join(', ')}`);
   const ko = parts.length ? parts.join(', ') : (a?.phrase_ko || []).map(clean).filter(Boolean).join(', ');
@@ -468,13 +475,13 @@ function aiToEntry(a){
 }
 function cachePut(w, r){
   LC[w] = r; const ks = Object.keys(LC); if (ks.length > 800) delete LC[ks[0]];
-  try { localStorage.setItem('voca-cache6', JSON.stringify(LC)); } catch(e){}
+  try { localStorage.setItem('voca-cache7', JSON.stringify(LC)); } catch(e){}
 }
 async function aiLookup(chunk){
   const [ai, ens] = await Promise.all([aiCall(chunk), Promise.all(chunk.map(w => w.includes(' ') ? null : fetchEn(w).catch(()=>null)))]);
   return chunk.map((w, i) => {
     const a = ai.find(x => String(x?.word||'').trim().toLowerCase() === w) || (ai.length === chunk.length && !String(ai[i]?.word||'').trim() ? ai[i] : null);
-    const e = aiToEntry(a), E = ens[i];
+    const E = ens[i], e = aiToEntry(a, E?.pos);
     const r = { word:w, ko:e.ko, pos:e.pos, idioms:e.idioms, syn:e.syn, ant:e.ant, phonetic:E?.phonetic||'', audio:E?.audio||'', found:!!e.ko, ai:true };
     if (r.ko) cachePut(w, r);
     return r;
