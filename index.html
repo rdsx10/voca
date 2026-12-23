@@ -193,6 +193,7 @@ function merge(a, b){
     }
   }
   r.settings = ((b.settings?.updatedAt||0) > (a.settings?.updatedAt||0) ? b.settings : a.settings) || r.settings;
+  if (a.routine || b.routine) r.routine = ((b.routine?.updatedAt||0) > (a.routine?.updatedAt||0) ? b.routine : a.routine);
   return r;
 }
 
@@ -617,6 +618,65 @@ function render(){
 function softRender(){ if (UI.study || $('#modal').classList.contains('open')) UI.dirty = true; else render(); }
 
 /* 홈 */
+/* ---- 데일리 루틴: 매일 N개씩 빈출 단어 자동 선정 ---- */
+const LEVELS = { basic:'기초', core:'수능 핵심', advanced:'고난도' };
+let RLIST = null, rlP = null;
+function loadRoutine(){
+  if (!rlP) rlP = fetch('routine.txt').then(r => r.ok ? r.text() : '').then(t => {
+    const L = { basic:[], core:[], advanced:[] }; let cur = 'core';
+    for (const line of t.split('\n')){ if (!line) continue; if (line[0]==='#'){ cur = line.slice(1); continue; } (L[cur] = L[cur] || []).push(line); }
+    return RLIST = L;
+  }).catch(() => RLIST = { basic:[], core:[], advanced:[] });
+  return rlP;
+}
+const routineN = () => S.settings.routineN ?? 20;
+const routineLevel = () => S.settings.routineLevel || 'core';
+function R(){ return S.routine || (S.routine = { pos:{}, days:{}, known:[], done:{}, updatedAt:0 }); }
+async function ensureToday(){
+  const n = routineN(); if (!n) return null;
+  const r = R(), k = today();
+  if (r.days[k] && r.days[k].level === routineLevel() && r.days[k].words.length >= n) return r.days[k];
+  const L = (await loadRoutine())[routineLevel()] || [];
+  const have = new Set(activeWords().map(w=>w.word)), known = new Set(r.known);
+  const prev = r.days[k]?.level === routineLevel() ? r.days[k].words : [];
+  const words = [...prev]; let pos = r.pos[routineLevel()] || 0;
+  while (words.length < n && pos < L.length){ const w = L[pos++]; if (!have.has(w) && !known.has(w) && !words.includes(w)) words.push(w); }
+  r.pos[routineLevel()] = pos; r.days[k] = { level:routineLevel(), words };
+  for (const d of Object.keys(r.days)) if (d < dkey(new Date(Date.now() - 60*DAY))) delete r.days[d];
+  touch(r); save();
+  return r.days[k];
+}
+async function routineToBook(list){
+  if (!S.books.routine || S.books.routine.deleted) S.books.routine = touch({ id:'routine', name:'📅 데일리 루틴', createdAt:Date.now() });
+  const ids = [];
+  for (const w of list){
+    let ex = activeWords().find(x => x.word === w);
+    if (!ex){ const r = await dictGet(w) || { word:w }; ex = S.words[newWord('routine', r)]; }
+    ids.push(ex.id);
+  }
+  save(); return ids;
+}
+function viewRoutineCard(){
+  const n = routineN(); if (!n) return '';
+  const d = R().days[today()];
+  if (!d){ ensureToday().then(() => { if (UI.tab==='home' && !UI.study) render(); }); return '<section class="card muted">📅 오늘의 루틴 준비 중…</section>'; }
+  const done = R().done[today()] === d.level;
+  const preview = d.words.slice(0, 6).map(w => `<span class="chip">${esc(w)}</span>`).join('');
+  return `<section class="card">
+    <div class="row between"><div><b>📅 오늘의 루틴</b> <span class="muted small">${LEVELS[d.level]} · ${d.words.length}개</span></div>${done ? '<span class="streak">✅ 완료</span>' : ''}</div>
+    <div class="chips" style="margin-top:8px">${preview}${d.words.length > 6 ? `<span class="muted small" style="align-self:center">외 ${d.words.length-6}개</span>` : ''}</div>
+    <div class="row" style="margin-top:12px"><button class="btn grow" data-act="routineList">단어 보기</button>
+      <button class="btn grow" data-act="routineStart" data-m="flash">플래시카드</button><button class="btn primary grow" data-act="routineStart" data-m="mc">퀴즈</button></div>
+  </section>`;
+}
+async function routineListView(){
+  const d = await ensureToday(); if (!d) return;
+  const rows = await Promise.all(d.words.map(async w => { const e = await dictGet(w); return `<div class="wrow"><div class="grow"><b>${esc(w)}</b><div class="muted small">${esc(e ? koText(e) : '')}</div></div>
+    <button class="btn" style="padding:6px 10px;font-size:13px" data-act="routineKnown" data-w="${esc(w)}">알아요</button></div>`; }));
+  openModal(`<h3>📅 오늘의 루틴 (${LEVELS[d.level]})</h3><p class="muted small">이미 아는 단어는 "알아요"를 누르면 빼고 다음 단어로 채워요.</p>${rows.join('')}
+    <button class="btn full" data-act="closeModal">닫기</button>`);
+}
+
 /* ---- 알림: 캘린더 반복 일정 + 앱 안 알림 ---- */
 const remTime = () => S.settings.remindAt || '';         // 'HH:MM'
 const remDays = () => S.settings.remindDays || 'daily';  // daily | weekdays
@@ -671,7 +731,9 @@ function downloadIcs(){
 function viewHome(){
   const tn = dayN(today()), goal = S.settings.goal||20, due = dueWords().length, all = activeWords();
   let N=0, C=0; for (const d in S.log) for (const k in S.log[d]){ N+=S.log[d][k].n; C+=S.log[d][k].c; }
-  return `${reminderBanner()}<section class="card">
+  const alarmTip = remTime() ? `<p class="muted small center" style="margin:4px 0">⏰ 공부 알림: ${remDays()==='weekdays'?'평일':'매일'} ${esc(remTime())} · <a href="#" data-act="settings">변경</a></p>`
+    : `<button class="card item" data-act="settings" style="border-style:dashed"><div><b>⏰ 공부 알림 설정하기</b><div class="muted small">⚙️ 설정 → ⏰ 공부 알림에서 시간을 정해요</div></div><span class="muted">›</span></button>`;
+  return `${reminderBanner()}${viewRoutineCard()}${alarmTip}<section class="card">
     <div class="row between"><div><div class="muted small">오늘 학습</div><div class="big">${tn}<span class="muted" style="font-size:18px"> / ${goal}</span></div></div>
     <div class="streak">🔥 ${streak()}일 연속</div></div>
     <div class="bar"><i style="width:${Math.min(100, tn/goal*100)}%"></i></div>
@@ -918,7 +980,7 @@ function answer(ok){
 }
 function nextQ(){
   const st = UI.study; if (!st) return;
-  st.i++; if (st.i >= st.queue.length) st.done = true; else prepQ();
+  st.i++; if (st.i >= st.queue.length){ st.done = true; if (st.routine){ R().done[today()] = routineLevel(); touch(R()); save(); } } else prepQ();
   render();
 }
 function viewSession(){
@@ -990,6 +1052,10 @@ function viewSettings(){
   <div class="row" style="margin-top:8px"><button class="btn grow" data-act="testAI">연결 테스트</button></div>
   <div id="aiStatus" class="muted small" style="margin-top:6px">${aiKey() ? '키가 저장되어 있어요.' : '키가 없으면 무료 사전을 써요 (정확도 낮음).'}</div>
   <details style="margin-top:8px"><summary class="muted small">고급: 모델 이름${aiProv()==='gemini' ? ' (느리면 gemini-flash-lite-latest)' : ''}</summary><input id="setModel" placeholder="${PROV[aiProv()].model}" value="${esc(S.settings[PROV[aiProv()].modelF]||'')}" autocapitalize="off" spellcheck="false" style="margin-top:6px"></details>
+  <div class="lbl">📅 데일리 루틴</div>
+  <div class="row"><label class="row grow" style="margin:0;color:var(--ink)">하루 새 단어<input id="setRN" type="number" min="0" max="200" inputmode="numeric" value="${routineN()}" style="width:80px;margin:0 0 0 8px"></label>
+    <select id="setRL" style="width:auto">${Object.entries(LEVELS).map(([k,v])=>`<option value="${k}" ${routineLevel()===k?'selected':''}>${v}</option>`).join('')}</select></div>
+  <p class="muted small">매일 정한 개수만큼 내장 사전에서 시험 빈출 단어를 골라 줘요. 0으로 하면 꺼져요. 외운 단어는 '📅 데일리 루틴' 단어장에 쌓이고 복습 일정에 들어가요.</p>
   <div class="lbl">⏰ 공부 알림</div>
   <div class="row"><input id="setRemAt" type="time" value="${esc(remTime() || '21:00')}" style="width:auto">
     <select id="setRemDays" style="width:auto"><option value="daily" ${remDays()==='daily'?'selected':''}>매일</option><option value="weekdays" ${remDays()==='weekdays'?'selected':''}>평일만</option></select>
@@ -1002,7 +1068,7 @@ function viewSettings(){
   <label class="row between">틀린 단어 자동 즐겨찾기<input id="setAutoFav" type="checkbox" ${S.settings.autoFav?'checked':''}></label>
   <div class="lbl">데이터</div>
   <div class="row"><button class="btn grow" data-act="exportData">백업 내보내기</button><button class="btn grow" data-act="importData">백업 가져오기</button></div>
-  <p class="muted small">뜻: 내장 사전(약 5,000단어) → 없으면 선택한 AI → 위키낱말사전 · 발음: Free Dictionary API · 유의어/반의어: AI 또는 Datamuse</p>
+  <p class="muted small">뜻: 내장 사전(약 10,000개) → 없으면 선택한 AI → 위키낱말사전 · 발음: Free Dictionary API · 유의어/반의어: AI 또는 Datamuse</p>
   <button class="btn full" data-act="closeModal">닫기</button>`;
 }
 
@@ -1102,6 +1168,22 @@ const A = {
     toast(r === 'granted' ? '알림을 허용했어요' : '알림이 차단되어 있어요. 크롬 설정에서 허용해 주세요');
     if ($('#setGoal')) $('#sheet').innerHTML = viewSettings();
   },
+  routineList: () => routineListView(),
+  routineKnown: async d => {
+    const r = R(), day = r.days[today()]; if (!day) return;
+    if (!r.known.includes(d.w)) r.known.push(d.w);
+    day.words = day.words.filter(x => x !== d.w); touch(r); save();
+    await ensureToday(); routineListView(); toast(`'${d.w}' 뺐어요`);
+  },
+  routineStart: async d => {
+    const day = await ensureToday(); if (!day || !day.words.length) return toast('오늘의 단어가 없어요');
+    const ids = await routineToBook(day.words);
+    let q = shuffle(ids);
+    if (d.m === 'mc' && activeWords().filter(w=>w.ko).length < 4) return toast('객관식은 뜻이 있는 단어가 4개 이상 필요해요');
+    if (d.m !== 'flash') q = q.filter(id => S.words[id]?.ko);
+    UI.study = { mode:d.m, dir:'en', queue:q, i:0, ok:0, ng:0, wrong:[], retry:[], flipped:false, ans:null, hint:false, done:false, routine:true };
+    prepQ(); render(); window.scrollTo(0,0);
+  },
   testAI: async () => {
     if (!aiKey()) return toast('먼저 API 키를 붙여넣어 주세요');
     $('#aiStatus').textContent = '테스트 중…';
@@ -1200,6 +1282,11 @@ document.addEventListener('change', e => {
     S.settings.remindDays = $('#setRemDays').value; touch(S.settings); save();
     toast(S.settings.remindAt ? `알림을 ${S.settings.remindDays==='weekdays'?'평일 ':'매일 '}${S.settings.remindAt}로 설정했어요` : '알림을 껐어요');
   }
+  if (id==='setRN' || id==='setRL'){
+    S.settings.routineN = Math.max(0, Math.min(200, parseInt($('#setRN').value)||0)); S.settings.routineLevel = $('#setRL').value; touch(S.settings);
+    const day = R().days[today()]; if (day && (day.level !== routineLevel() || day.words.length > routineN())){ if (day.level === routineLevel()) day.words = day.words.slice(0, routineN()); else delete R().days[today()]; touch(R()); }
+    save(); toast(S.settings.routineN ? `매일 ${LEVELS[routineLevel()]} ${S.settings.routineN}개씩` : '데일리 루틴을 껐어요');
+  }
   if (id==='setAutoFav'){ S.settings.autoFav = e.target.checked; touch(S.settings); save(); }
   if (id==='importFile'){
     const file = e.target.files[0]; if (!file) return;
@@ -1228,6 +1315,7 @@ document.addEventListener('touchend', e => {
 render();
 Sync.init();
 loadDict();
+loadRoutine();
 setTimeout(checkReminder, 1500);
 if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script>
